@@ -1,0 +1,145 @@
+{
+  "symbol": "NVDA",
+  "name": "NVIDIA Corporation / 英伟达",
+  "research_date": "2026-12-07",
+  "currency": "USD",
+  "sources": {
+    "q3_fy27": {
+      "title": "NVIDIA FY2027 Q3业绩公告及未经审计报表",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "published_at": "2026-11-17",
+      "period_end": "2026-10-25",
+      "retrieved_at": "2026-12-07"
+    },
+    "nt10q": {
+      "title": "SEC Form 12b-25 / NT 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "published_at": "2026-12-04",
+      "retrieved_at": "2026-12-07"
+    },
+    "call": {
+      "title": "FY2027 Q3业绩电话会，FY2028增长展望",
+      "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+      "published_at": "2026-11-17",
+      "retrieved_at": "2026-12-07"
+    },
+    "quote": {
+      "title": "NVDA历史股价，12月4日完整收盘",
+      "url": "https://finance.yahoo.com/quote/NVDA/history/",
+      "retrieved_at": "2026-12-07"
+    },
+    "quote_check": {
+      "title": "StockAnalysis历史价格交叉核对",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "retrieved_at": "2026-12-07"
+    }
+  },
+  "financial_status": "使用11月17日未经审计业绩公告；12月4日SEC延迟申报通知披露内控重大缺陷及额外复核。公司称此前历史报表尚未因这些缺陷产生错报，但内控相关有效性结论不应继续依赖。不能将公告等同已完成最新10-Q复核。",
+  "financials": [
+    {
+      "metric": "revenue",
+      "value": 115844000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "data_center_revenue",
+      "value": 107600000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter_rounded",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "net_profit",
+      "value": 65287000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "operating_income",
+      "value": 77520000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "diluted_eps",
+      "value": 2.7,
+      "unit": "USD/share",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "operating_cashflow",
+      "value": 48253000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "reported_free_cashflow",
+      "value": 43777000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "sbc",
+      "value": 2088000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "quarter",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "accounts_receivable",
+      "value": 81033000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "stock",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "inventory",
+      "value": 39724000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "stock",
+      "source": "q3_fy27"
+    },
+    {
+      "metric": "nine_month_revenue",
+      "value": 293681000000.0,
+      "unit": "USD",
+      "period_end": "2026-10-25",
+      "period_type": "nine_months",
+      "source": "q3_fy27"
+    }
+  ],
+  "guidance": {
+    "q4_fy27_revenue_usd": 130000000000.0,
+    "tolerance": 0.03,
+    "gross_margin_range": [
+      0.71,
+      0.72
+    ],
+    "source": "q3_fy27",
+    "additional_week": true,
+    "fy28_revenue_growth": 0.75,
+    "fy28_growth_source": "call"
+  },
+  "research_files": {
+    "valuation_inputs": "data/companies/NVDA/valuation-inputs.json",
+    "report": "output/NVDA-valuation/report.html"
+  },
+  "run_command": "python3 -m quant.growth"
+}

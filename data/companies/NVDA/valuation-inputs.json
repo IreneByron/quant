@@ -1,0 +1,171 @@
+{
+  "symbol": "NVDA",
+  "currency": "USD",
+  "research_date": "2026-12-07",
+  "sources": {
+    "q3_fy27": {
+      "title": "NVIDIA FY2027 Q3业绩公告及未经审计报表",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "published_at": "2026-11-17",
+      "period_end": "2026-10-25",
+      "retrieved_at": "2026-12-07"
+    },
+    "nt10q": {
+      "title": "SEC Form 12b-25 / NT 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "published_at": "2026-12-04",
+      "retrieved_at": "2026-12-07"
+    },
+    "call": {
+      "title": "FY2027 Q3业绩电话会，FY2028增长展望",
+      "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+      "published_at": "2026-11-17",
+      "retrieved_at": "2026-12-07"
+    },
+    "quote": {
+      "title": "NVDA历史股价，12月4日完整收盘",
+      "url": "https://finance.yahoo.com/quote/NVDA/history/",
+      "retrieved_at": "2026-12-07"
+    },
+    "quote_check": {
+      "title": "StockAnalysis历史价格交叉核对",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "retrieved_at": "2026-12-07"
+    }
+  },
+  "financial_status": "使用11月17日未经审计业绩公告；12月4日SEC延迟申报通知披露内控重大缺陷及额外复核。公司称此前历史报表尚未因这些缺陷产生错报，但内控相关有效性结论不应继续依赖。不能将公告等同已完成最新10-Q复核。",
+  "anchor": {
+    "quarter_revenue_guide_usd": 130000000000.0,
+    "quarter_weeks": 14,
+    "kind": "management_Q4_FY27_guidance_midpoint_normalised_for_extra_week",
+    "source": "q3_fy27"
+  },
+  "share_count_proxy": {
+    "value": 24186000000.0,
+    "as_of": "2026-10-25",
+    "kind": "FY27Q3 weighted-average diluted shares; constant forecast proxy",
+    "source": "q3_fy27"
+  },
+  "quote": {
+    "as_of": "2026-12-04 16:00 America/New_York",
+    "price_usd": 138.81,
+    "source": "quote",
+    "crosscheck": "quote_check"
+  },
+  "equity_bridge": {
+    "as_of": "2026-10-25",
+    "cash_usd": 29089000000.0,
+    "marketable_debt_securities_usd": 24423000000.0,
+    "marketable_equity_usd": 44219000000.0,
+    "nonmarketable_securities_usd": 65528000000.0,
+    "debt_usd": 32371000000.0,
+    "operating_cash_reserve_usd": 10000000000.0,
+    "marketable_equity_haircut": 0.2,
+    "nonmarketable_haircut": 0.5,
+    "source": "q3_fy27",
+    "lease_treatment": "operating expenses, no second lease debt deduction"
+  },
+  "sensitivity": {
+    "discount_rates": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "terminal_growth_rates": [
+      0.025,
+      0.03,
+      0.035
+    ]
+  },
+  "pe_crosscheck": {
+    "multiples": [
+      12,
+      14,
+      16
+    ],
+    "net_interest_expense_pretax_usd": 2000000000.0,
+    "kind": "analyst assumptions; not peer observed"
+  },
+  "scenarios": [
+    {
+      "name": "bear",
+      "revenue_growth": [
+        0.1,
+        0.08,
+        0.06,
+        0.04,
+        0.03
+      ],
+      "gaap_operating_margins": [
+        0.53,
+        0.5,
+        0.47,
+        0.45,
+        0.43
+      ],
+      "discount_rate": 0.13,
+      "terminal_growth": 0.025,
+      "incremental_sales_to_capital": 2,
+      "terminal_roic": 0.15,
+      "tax_rate": 0.18
+    },
+    {
+      "name": "base",
+      "revenue_growth": [
+        0.3,
+        0.18,
+        0.15,
+        0.1,
+        0.07
+      ],
+      "gaap_operating_margins": [
+        0.6,
+        0.58,
+        0.56,
+        0.54,
+        0.52
+      ],
+      "discount_rate": 0.11,
+      "terminal_growth": 0.03,
+      "incremental_sales_to_capital": 3,
+      "terminal_roic": 0.2,
+      "tax_rate": 0.18
+    },
+    {
+      "name": "bull",
+      "revenue_growth": [
+        0.5,
+        0.25,
+        0.2,
+        0.15,
+        0.1
+      ],
+      "gaap_operating_margins": [
+        0.64,
+        0.63,
+        0.61,
+        0.59,
+        0.57
+      ],
+      "discount_rate": 0.1,
+      "terminal_growth": 0.035,
+      "incremental_sales_to_capital": 4,
+      "terminal_roic": 0.25,
+      "tax_rate": 0.18
+    }
+  ],
+  "limitations": [
+    "收入、毛利和现金流采用公司业绩公告，而不是已核实完成的Q3 10-Q。12月4日通知包含额外复核，若后续改变数据，本估值必须重算；不把内控审计意见失去依赖等同财务报表审计意见整体失效或已确认造假。",
+    "未来五年为从估值时点起的滚动12个月近似，现金流按年末折现，不等同FY2028至FY2032精确财政年度。Q4指引含额外一周，按14周归一到52周；不是简单乘4。",
+    "增长率、利润率、折现率、销售资本比、长期ROIC、证券折扣和PE均为研究假设，未做统计置信区间或可比公司完整校准。基准首年收入约6277亿美元低于按管理层FY2028同比75%展望推算的约7414亿美元，但滚动期与财政年度口径不同，不能直接称为同比下调百分比。",
+    "GAAP经营利润率包含股权激励费用，DCF不把SBC加回，并保持当前季度加权摊薄股数代理不变；不再同时假设回购自动减少股数。未来摊薄和SBC实际成本仍可能变化。",
+    "再投资=收入增量/增量销售资本比，覆盖净资本开支和经营营运资金的简化需求。资本承诺、预付款、客户融资及对生态公司的投资支出可能超出这一代理；不能因fabless就忽略这些支出。",
+    "终值现金流使用NOPAT×(1-g/ROIC)，扣除维持长期增长所需再投资；基准终值占比仍高，长期竞争力及利润率判断主导估值。",
+    "权益桥接把现金和债务证券视为可用资产，扣100亿美元经营现金及债务；上市股权折20%、非上市投资折50%。未单独估算所有税费、受限资金、投资重叠或战略承诺，权益桥接是带假设的近似。",
+    "经营租赁按经营成本处理，预测GAAP经营利润保留租金成本，不再额外扣一次经营租赁负债。公开股权/非上市投资的公允价值收益不作为经营NOPAT增长来源。",
+    "PE交叉检查用首年NOPAT减假设20亿美元税前净利息费用的税后额作为经营净利润代理，不是正式GAAP净利润预测；不再扣净债务或加投资桥接，以免重复计算。",
+    "季度经营现金流482.53亿美元明显低于净利润652.87亿美元，应关注应收、库存和回款；已实现季度FCF不是未来DCF现金流的保证。",
+    "基准贴现率11%、压力13%、乐观10%是风险情景，不是已用当前beta/ERP估计的精确WACC。没有额外叠加一个未经依据的治理折扣；治理、出口管制及客户资本开支风险通过情景体现。",
+    "股价采用12月4日138.81美元完整收盘参考，12月7日美股完整收盘在研究时点尚不可用；不使用搜索结果中未来时点收盘。当前股数使用FY27Q3加权摊薄241.86亿股代理，不是精确即时已发行股数。"
+  ]
+}

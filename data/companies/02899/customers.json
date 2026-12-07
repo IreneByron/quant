@@ -1,0 +1,173 @@
+{
+  "company": "02899.HK",
+  "research_date": "2026-12-07",
+  "sources": {
+    "annual_2025": {
+      "title": "紫金矿业2025年年报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700802.pdf",
+      "published_at": "2026-04-27",
+      "period_end": "2025-12-31",
+      "retrieved_at": "2026-12-07",
+      "sections": [
+        "Sales model (printed p.59)",
+        "Major customers and suppliers (printed p.61)",
+        "Notes: information on a major customer"
+      ]
+    },
+    "kamoa_offtake_2025": {
+      "title": "Ivanhoe: 2024产量及2025指引，含卡莫阿铜阳极板承购安排",
+      "url": "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-provides-2024-production-results-2025-production-guidance/",
+      "published_at": "2025-01-08",
+      "retrieved_at": "2026-12-07",
+      "section": "Kamoa-Kakula signs offtake agreement and advanced payment facility for copper anodes produced by the on-site smelter"
+    }
+  },
+  "entities": [
+    {
+      "id": "sge",
+      "name": "上海黄金交易所",
+      "name_en": "Shanghai Gold Exchange",
+      "role": "exchange_sales_channel_and_disclosed_customer",
+      "relationship": "external_channel",
+      "source": "annual_2025",
+      "product_scope": "国内标准金锭；年报主要客户注释涉及矿产品及冶炼产品分部",
+      "mine_scope": null,
+      "ultimate_end_user": false,
+      "notes": "公司列示的交易及销售渠道，不等同一家最终消费这些黄金的企业。"
+    },
+    {
+      "id": "trafigura",
+      "name": "托克",
+      "name_en": "Trafigura",
+      "role": "commodity_trader_customer",
+      "relationship": "external",
+      "source": "annual_2025",
+      "product_scope": null,
+      "mine_scope": null,
+      "ultimate_end_user": null,
+      "notes": "2025年报明确列为主要客户，但该处没有披露具体矿山、产品及单独销售金额。"
+    },
+    {
+      "id": "citic_metal",
+      "name": "中信金属",
+      "name_en": "CITIC Metal Limited",
+      "role": "offtaker",
+      "relationship": "external_to_zijin",
+      "source": "kamoa_offtake_2025",
+      "product_scope": "铜阳极板",
+      "mine_scope": "kamoa",
+      "ultimate_end_user": null,
+      "notes": "承购方不等于最终冶炼厂或终端工业客户；法律实体名称保留公告写法。"
+    },
+    {
+      "id": "gold_mountains_international",
+      "name": "Gold Mountains International Mining Company Limited",
+      "role": "offtaker",
+      "relationship": "zijin_subsidiary",
+      "source": "kamoa_offtake_2025",
+      "product_scope": "铜阳极板",
+      "mine_scope": "kamoa",
+      "ultimate_end_user": false,
+      "notes": "对卡莫阿项目而言是承购方；对紫金集团而言属于旗下主体，不能当作独立外部终端需求。"
+    },
+    {
+      "id": "fujian_zijin_trading",
+      "name": "福建紫金矿业贸易有限公司及其子公司",
+      "name_en": "Fujian Zijin Mining Trading Co., Ltd. and subsidiaries",
+      "role": "group_sales_organizer",
+      "relationship": "group_entity",
+      "source": "annual_2025",
+      "product_scope": "金铜锌精矿、粗铜、阴极铜、锌锭等",
+      "mine_scope": null,
+      "ultimate_end_user": false,
+      "notes": "统筹销售主体，不自动等同外部客户。"
+    },
+    {
+      "id": "gold_mountains_hk",
+      "name": "Gold Mountains (H.K.)",
+      "role": "overseas_gold_sales_channel",
+      "relationship": "wholly_owned_group_entity",
+      "source": "annual_2025",
+      "product_scope": "海外黄金",
+      "mine_scope": null,
+      "ultimate_end_user": false,
+      "notes": "年报列示海外黄金销售渠道；不要在缺少法人识别信息时自动与其他Gold Mountains实体合并。"
+    },
+    {
+      "id": "zijin_gold_intl_subsidiaries",
+      "name": "紫金黄金国际旗下子公司",
+      "role": "overseas_gold_sales_channel_transition",
+      "relationship": "controlled_subgroup",
+      "source": "annual_2025",
+      "product_scope": "海外矿产金",
+      "mine_scope": null,
+      "ultimate_end_user": false,
+      "notes": "年报描述海外矿产金销售将逐步由相关主体承接；不代表全部转移已完成。"
+    }
+  ],
+  "customer_metrics": [
+    {
+      "metric": "top_five_customer_sales",
+      "value_cny": 138770990000,
+      "share_of_annual_sales_pct": 39.75,
+      "period": "2025FY",
+      "scope": "Zijin consolidated group",
+      "source": "annual_2025"
+    },
+    {
+      "metric": "largest_customer_share",
+      "value_pct": 27.15,
+      "period": "2025FY",
+      "scope": "Zijin consolidated group; this metric itself does not name the customer",
+      "source": "annual_2025"
+    },
+    {
+      "metric": "sge_revenue",
+      "value_cny": 94771728466,
+      "reported_rounded_share_pct": 27,
+      "period": "2025FY",
+      "scope": "Zijin consolidated group, mainly mining and refined product segments",
+      "source": "annual_2025"
+    }
+  ],
+  "offtake_agreements": [
+    {
+      "id": "kamoa_anode_80pct",
+      "seller": "Kamoa Copper",
+      "asset_id": "kamoa",
+      "buyer_ids": [
+        "citic_metal",
+        "gold_mountains_international"
+      ],
+      "product": "铜阳极板",
+      "combined_share_of_smelter_anode_production_pct": 80,
+      "term_years_as_disclosed": 3,
+      "delivery_terms": "FCA mine gate",
+      "refining_charge_basis": "Industry annual benchmark",
+      "prepayment_facility": {
+        "per_buyer_usd": 250000000,
+        "total_usd": 500000000,
+        "annual_interest": "1-month SOFR + 3.75%"
+      },
+      "source": "kamoa_offtake_2025",
+      "current_contract_status": "Historical disclosed agreement; subsequent amendments, actual shipped volumes and current unallocated share not reverified",
+      "notes": "80%是该项目冶炼厂铜阳极板协议量，不是紫金集团收入或全部铜销量占比。不能据此推定最终用户。"
+    }
+  ],
+  "coverage": {
+    "full_customer_list": false,
+    "full_mine_to_customer_mapping": false,
+    "known_mine_mapping": [
+      "kamoa"
+    ],
+    "current_period_complete": false
+  },
+  "limitations": [
+    "仅记录已核实实名对象，不猜匿名客户身份。",
+    "2025年报与2025年承购公告为不同期间和主体口径，不当作2026实时客户名册。",
+    "交易所渠道、贸易商、承购方、冶炼厂和最终使用者必须区分。",
+    "矿山、贸易子公司、上市子集团和集团合并层面的销售不能简单相加，需消除内部交易。",
+    "未取得逐矿合同价格公式、完整TC/RC、账期、客户信用和实际交付数据，不能据此直接调整估值。",
+    "当前档案未自动接入盈利预测公式；只作为销售渠道、客户集中度与合同风险的研究依据。"
+  ]
+}

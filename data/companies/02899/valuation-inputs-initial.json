@@ -1,0 +1,219 @@
+{
+  "research_date": "2026-12-07",
+  "sources": [
+    {
+      "title": "2026第三季度报告（港交所）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301476_c.pdf",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "2026年11月股本月报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120101888.pdf",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "2026年12月4日库存股更新",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400813.pdf",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "卡莫阿合资方11月4日更新",
+      "url": "https://www.ivanhoemines.com/wp-content/uploads/20261104-IVN-Q3-2026-Results-Presentation-VF.pdf",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "三年产量规划（旧计划，非实际产量）",
+      "url": "https://www.zjky.cn/upload/file/2026/02/09/646398737baf479dbddc6cec49631e78.pdf",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "人民币中间价",
+      "url": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "H股报价参考",
+      "url": "https://www.etnet.com.hk/www/sc/stocks/realtime/quote_dividend.php?code=02899",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "H股历史价交叉参考",
+      "url": "https://aiklines.app/stocks/hk/02899/",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "赤峰收购完成公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1022/2026102201079.pdf",
+      "retrieved_at": "2026-12-07"
+    }
+  ],
+  "financial_anchor": {
+    "months": 9,
+    "period_end": "2026-09-30",
+    "recurring_parent_profit_cny": 55842395338,
+    "parent_profit_cny": 57525672087,
+    "profit_before_tax_cny": 93607543261,
+    "source_index": 0,
+    "printed_report_page": 1
+  },
+  "shares": {
+    "as_of": "2026-12-04",
+    "a_ex_treasury": 20565143370,
+    "h_ex_treasury": 5989005101,
+    "treasury": 36649770,
+    "options": 26200000,
+    "convertibles": [
+      {
+        "potential_shares": 836031904,
+        "principal_usd": 1999600000,
+        "conversion_price_hkd": 18.68
+      },
+      {
+        "potential_shares": 189723618,
+        "principal_usd": 1500000000,
+        "conversion_price_hkd": 61.69
+      }
+    ],
+    "source_indices": [
+      1,
+      2
+    ],
+    "dilution_note": "Gross full-conversion stress including out-of-money instruments, no interest addback or option exercise proceeds; not formal diluted EPS. Outstanding convertible quantities as of Nov30."
+  },
+  "fx": {
+    "as_of": "2026-12-04",
+    "cny_per_hkd": 0.85596,
+    "hkd_per_cny": 1.1682788915369877,
+    "kind": "CFETS central parity, not executable spot",
+    "source_index": 5
+  },
+  "quote": {
+    "as_of": "2026-12-04 close reference",
+    "price_hkd": 24.56,
+    "source_indices": [
+      6,
+      7
+    ],
+    "excluded_quote": "Dec7 basic-data page has 25.24 at 09:19 and inconsistent stale market-cap figure; not used"
+  },
+  "debt_snapshot": {
+    "as_of": "2026-09-30",
+    "source_index": 0,
+    "components_cny": {
+      "short_borrowings": 35207599259,
+      "current_noncurrent_liabilities": 27941847860,
+      "long_borrowings": 41904209712,
+      "bonds": 64633685387,
+      "noncurrent_leases": 222222739
+    },
+    "cash_equivalents_cny": 76776449446,
+    "monetary_funds_cny": 90391714028,
+    "definition": "Conservative debt proxy: all current portion of noncurrent liabilities treated as debt, plus noncurrent leases. Does not double count current leases, nor classify all long-term payables. Not exact net debt."
+  },
+  "products": [
+    {
+      "name": "gold_bullion",
+      "commodity": "gold",
+      "quantity": 40663000,
+      "quantity_unit": "gram",
+      "unit_price_cny": 995.77,
+      "unit_cost_cny": 356.96,
+      "period": "2026-01-01/2026-09-30",
+      "source_index": 0,
+      "printed_report_page": 7,
+      "scope": "Excludes noncontrolled companies; before intercompany sales eliminations"
+    },
+    {
+      "name": "gold_concentrate",
+      "commodity": "gold",
+      "quantity": 26130000,
+      "quantity_unit": "gram",
+      "unit_price_cny": 903.25,
+      "unit_cost_cny": 207.6,
+      "period": "2026-01-01/2026-09-30",
+      "source_index": 0,
+      "printed_report_page": 7,
+      "scope": "Excludes noncontrolled companies; before intercompany sales eliminations"
+    },
+    {
+      "name": "copper_concentrate",
+      "commodity": "copper",
+      "quantity": 547769,
+      "quantity_unit": "tonne",
+      "unit_price_cny": 84545,
+      "unit_cost_cny": 25075,
+      "period": "2026-01-01/2026-09-30",
+      "source_index": 0,
+      "printed_report_page": 7,
+      "scope": "Excludes noncontrolled companies; before intercompany sales eliminations"
+    },
+    {
+      "name": "electrowon_copper",
+      "commodity": "copper",
+      "quantity": 69930,
+      "quantity_unit": "tonne",
+      "unit_price_cny": 91828,
+      "unit_cost_cny": 37904,
+      "period": "2026-01-01/2026-09-30",
+      "source_index": 0,
+      "printed_report_page": 7,
+      "scope": "Excludes noncontrolled companies; before intercompany sales eliminations"
+    },
+    {
+      "name": "electrolytic_copper",
+      "commodity": "copper",
+      "quantity": 87208,
+      "quantity_unit": "tonne",
+      "unit_price_cny": 92327,
+      "unit_cost_cny": 38870,
+      "period": "2026-01-01/2026-09-30",
+      "source_index": 0,
+      "printed_report_page": 7,
+      "scope": "Excludes noncontrolled companies; before intercompany sales eliminations"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "bear",
+      "gold_realized_price_change": -0.2,
+      "copper_realized_price_change": -0.2,
+      "sales_volume_change": 0,
+      "unit_cost_change": 0.1,
+      "pe": 9
+    },
+    {
+      "name": "base",
+      "gold_realized_price_change": -0.1,
+      "copper_realized_price_change": -0.05,
+      "sales_volume_change": 0.05,
+      "unit_cost_change": 0.05,
+      "pe": 12
+    },
+    {
+      "name": "bull",
+      "gold_realized_price_change": 0,
+      "copper_realized_price_change": 0,
+      "sales_volume_change": 0.12,
+      "unit_cost_change": 0.03,
+      "pe": 14
+    }
+  ],
+  "base_pe_sensitivity": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "limitations": [
+    "这是正常化年度盈利的简化估值，不是完整分矿山NAV或经审计的2027年盈利预测。情景和PE均为分析者假设，不是公司指引或市场一致预期。",
+    "盈利锚为前9个月扣非归母利润乘4/3，未建季节性模型。对五类矿产品的销量、实现售价、单位销售成本作扰动，以同期归母利润/税前利润约61.45%粗略转化增量；不同矿山税率、少数权益、税费、联营及套保可能显著改变结果。分产品表未抵销内部销售，因此灵敏度仅为一阶近似。",
+    "未纳入赤峰收购后的增量盈利、收购融资利息与购买价分摊；亦未量化9月末以后净债务变化，因此不属于当前精确资产负债表估值。基准只假设销量较年化锚增加5%，不把旧产量规划当确定性。",
+    "卡莫阿合资方2026-11-04将2027年100%项目产量指引改为30–35万吨，2026年约29万吨。不可将旧计划的高增长直接计入。项目指引不是紫金权益产量。",
+    "12倍PE作为中值、10–14倍作敏感度：分别对应约8.3%、10%、7.1%的盈利收益率。倍数反映矿山耗竭、资本密集、价格和国别风险与增长潜力的研究判断，未进行可比公司倍数校准。",
+    "股权盈利乘PE已含融资成本影响，不再减一次净债务。净债务代理值用于财务风险检查，不作为该股权估值的二次扣项。",
+    "摊薄压力值把全部可转债和期权潜在股数加入分母，不加回利息和行权款；包含价外工具，属于保守压力测试而非法定摊薄每股价值。",
+    "每股值是同等经济权利的理论价值折合港元，未预测A/H市场折溢价。整体股权价值不是H股类别市值，市场总市值应按A/H各自行情计算；本次没有同时点A股行情，不计算精确总市值。",
+    "宏观现货序列未自动接入；金铜扰动以财报实现人民币售价为基准，不伪称最新美元现货价。长期真实现金流还受维持/扩张资本开支、资源接续和复垦影响。"
+  ]
+}

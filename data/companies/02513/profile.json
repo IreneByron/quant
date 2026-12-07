@@ -1,0 +1,40 @@
+{
+  "symbol": "02513.HK",
+  "name": "智谱 / Z.AI",
+  "research_date": "2026-12-07",
+  "reporting_currency": "CNY",
+  "trading_currency": "HKD",
+  "sources": {
+    "interim_2026": {
+      "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260831/12308929-0.PDF",
+      "title": "公司2026年中期业绩公告（富途托管副本）",
+      "published_at": "2026-08-31",
+      "retrieved_at": "2026-12-07",
+      "audit_status": "unaudited"
+    }
+  },
+  "financials": [
+    {"period_start":"2025-01-01","period_end":"2025-06-30","kind":"flow","metric":"revenue","value":190877000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":"2026-01-01","period_end":"2026-06-30","kind":"flow","metric":"revenue","value":953892000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":"2025-01-01","period_end":"2025-06-30","kind":"flow","metric":"gross_profit","value":95424000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":"2026-01-01","period_end":"2026-06-30","kind":"flow","metric":"gross_profit","value":251611000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":"2026-01-01","period_end":"2026-06-30","kind":"flow","metric":"rd_expense","value":2131171000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":"2026-01-01","period_end":"2026-06-30","kind":"flow","metric":"net_loss","value":-2071992000,"unit":"CNY","source":"interim_2026","page":1},
+    {"period_start":null,"period_end":"2026-06-30","kind":"stock","metric":"bank_cash","value":3993722000,"unit":"CNY","source":"interim_2026","page":37},
+    {"period_start":null,"period_end":"2026-06-30","kind":"stock","metric":"bank_debt_current","value":789831000,"unit":"CNY","source":"interim_2026","page":37},
+    {"period_start":null,"period_end":"2026-06-30","kind":"stock","metric":"bank_debt_noncurrent","value":1434958000,"unit":"CNY","source":"interim_2026","page":38}
+  ],
+  "market_snapshot": {"observed_at":null,"price_hkd":null,"total_shares":null,"diluted_shares":null,"hkd_per_cny":null},
+  "macro_series": [
+    {"metric":"us_treasury_10y","unit":"percent","observed_at":null,"value":null,"source_url":"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve","role":"利率情景参考；人民币现金流不可直接套用美元无风险利率"},
+    {"metric":"brent_spot","unit":"USD/barrel","observed_at":null,"value":null,"source_url":"https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm","role":"宏观背景，尚未建立公司直接传导系数"},
+    {"metric":"gold_spot","unit":"USD/troy_ounce","observed_at":null,"value":null,"source_url":"https://www.lbma.org.uk/prices-and-data/precious-metal-prices","role":"宏观背景，尚未建立公司直接传导系数"}
+  ],
+  "gaps": [
+    "完整年报历史、经营现金流、资本开支、租赁、受限资金及非经营资产尚未录入",
+    "年中后配售、可转债、回购与最新总股本/潜在摊薄需逐项核对；6月底现金不可当作当前现金",
+    "最新有时点的港元股价和人民币兑港元汇率待核实",
+    "宏观数据仅登记字段和候选来源，未采集数值或自动同步",
+    "增长、毛利率、研发和自由现金流预测尚未形成经研究校准的假设"
+  ]
+}

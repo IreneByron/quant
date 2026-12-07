@@ -1,0 +1,241 @@
+{
+  "symbol": "02899.HK",
+  "name": "紫金矿业 / Zijin Mining",
+  "research_date": "2026-12-07",
+  "reporting_currency": "CNY",
+  "trading_currency": "HKD",
+  "accounting_basis": "China ASBE; consolidated group; A-share 601899 and H-share 02899 same issuer",
+  "sources": {
+    "q3_2026": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+      "title": "2026年第三季度报告",
+      "published_at": "2026-10-23",
+      "retrieved_at": "2026-12-07",
+      "audit_status": "unaudited"
+    }
+  },
+  "financials": [
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "revenue",
+      "value": 283452745522,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 11
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "revenue",
+      "value": 254199543240,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 11
+    },
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "cost_of_revenue",
+      "value": 174505750292,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 12
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "cost_of_revenue",
+      "value": 190816455507,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 12
+    },
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "parent_net_profit",
+      "value": 57525672087,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 13
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "parent_net_profit",
+      "value": 37863620974,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 13
+    },
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "net_profit",
+      "value": 73510760776,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 13
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "net_profit",
+      "value": 45701159981,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 13
+    },
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "operating_cashflow",
+      "value": 84276321162,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 15
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "operating_cashflow",
+      "value": 52107388420,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 15
+    },
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "kind": "flow",
+      "metric": "capex_cash_paid",
+      "value": 18969617850,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 15
+    },
+    {
+      "period_start": "2025-01-01",
+      "period_end": "2025-09-30",
+      "kind": "flow",
+      "metric": "capex_cash_paid",
+      "value": 15180128197,
+      "unit": "CNY",
+      "source": "q3_2026",
+      "page": 15
+    }
+  ],
+  "operations": [
+    {
+      "metric": "mined_gold",
+      "unit": "kg",
+      "current": 70130,
+      "prior": 64945,
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "comparison_period": "2025-01-01/2025-09-30",
+      "source": "q3_2026",
+      "page": 6,
+      "scope": "Company reported production; not uniformly attributable equity production; includes Kamoa equity copper; not directly usable as consolidated sales"
+    },
+    {
+      "metric": "mined_copper",
+      "unit": "tonne",
+      "current": 815721,
+      "prior": 829903,
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "comparison_period": "2025-01-01/2025-09-30",
+      "source": "q3_2026",
+      "page": 6,
+      "scope": "Company reported production; not uniformly attributable equity production; includes Kamoa equity copper; not directly usable as consolidated sales"
+    }
+  ],
+  "macro_series": [
+    {
+      "metric": "gold_spot",
+      "unit": "USD/troy_ounce",
+      "value": null,
+      "observed_at": null,
+      "role": "Direct gold revenue driver; reconcile realized price and hedging"
+    },
+    {
+      "metric": "copper_spot",
+      "unit": "USD/tonne",
+      "value": null,
+      "observed_at": null,
+      "role": "Direct copper revenue driver; reconcile benchmark, treatment charges and hedging"
+    },
+    {
+      "metric": "brent_spot",
+      "unit": "USD/barrel",
+      "value": null,
+      "observed_at": null,
+      "role": "Energy and transport cost scenario; need measured cost exposure"
+    },
+    {
+      "metric": "us_treasury_10y",
+      "unit": "percent",
+      "value": null,
+      "observed_at": null,
+      "role": "USD discount-rate scenario; match cash flow currency"
+    },
+    {
+      "metric": "usd_cny",
+      "unit": "CNY/USD",
+      "value": null,
+      "observed_at": null,
+      "role": "Metal revenue and foreign asset conversion"
+    },
+    {
+      "metric": "hkd_per_cny",
+      "unit": "HKD/CNY",
+      "value": null,
+      "observed_at": null,
+      "role": "H-share per-share valuation conversion"
+    }
+  ],
+  "market_snapshot": {
+    "observed_at": "2026-12-04 close reference",
+    "price_hkd": 24.56,
+    "a_share_price_cny": null,
+    "shares_as_of": "2026-12-07",
+    "a_shares_ex_treasury": 20564143370,
+    "h_shares_ex_treasury": 5989005101,
+    "total_shares_ex_treasury": 26553148471,
+    "hkd_per_cny": 1.1680059801906186,
+    "fx_as_of": "2026-12-07",
+    "source_file": "valuation-inputs.json",
+    "note": "可核实历史参考，不是即时行情；摊薄另见估值输入"
+  },
+  "gaps": [
+    "已核实12月7日披露库存股和港元中间价，11月底可转债/期权；无同时点A/H双市场即时行情",
+    "长期金铜价格、套保、矿山寿命、储量、权益比例及分矿山成本待补齐",
+    "维持性与扩张性资本开支、资源并购、复垦义务、净债务和少数股东索偿待拆解",
+    "9月底后并购与公司行动须更新，当前资料非完整历史库",
+    "金铜已采集12月4日有日期基准报价并用于条件估值；完整逐矿NAV和宏观实时同步尚未完成"
+  ],
+  "valuation_research": {
+    "input_file": "data/companies/02899/valuation-inputs.json",
+    "command": "python3 -m quant.mining",
+    "status": "conditional_normalised_earnings_estimate_not_full_NAV",
+    "research_date": "2026-12-07",
+    "revision": "2026-12-07-market-refresh",
+    "report": "output/02899-valuation/report.html",
+    "initial_inputs": "data/companies/02899/valuation-inputs-initial.json"
+  },
+  "research_files": {
+    "customers": "data/companies/02899/customers.json"
+  }
+}
