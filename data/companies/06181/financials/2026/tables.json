@@ -1,0 +1,337 @@
+{
+  "symbol": "06181.HK",
+  "published_at": "2026-09-23",
+  "period_end": "2026-06-30",
+  "audit_status": "unaudited, independently reviewed",
+  "unit": "CNY thousands except EPS (CNY per share)",
+  "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300467_c.pdf",
+  "raw_pdf": "raw/h1.pdf",
+  "tables": {
+    "income_statement": {
+      "report_pages": [
+        28
+      ],
+      "columns": [
+        "2026-H1",
+        "2025-H1"
+      ],
+      "rows": {
+        "revenue": [
+          19808373,
+          12354239
+        ],
+        "cost_of_sales": [
+          -11634632,
+          -7649031
+        ],
+        "gross_profit": [
+          8173741,
+          4705208
+        ],
+        "other_income": [
+          7367,
+          3993
+        ],
+        "selling_and_distribution": [
+          -2195374,
+          -1464465
+        ],
+        "administration": [
+          -304421,
+          -235632
+        ],
+        "other_expenses_net_signed": [
+          865,
+          -3210
+        ],
+        "finance_costs": [
+          -100062,
+          -42207
+        ],
+        "profit_before_tax": [
+          5582116,
+          2963687
+        ],
+        "income_tax": [
+          -1314890,
+          -696133
+        ],
+        "parent_net_profit": [
+          4267226,
+          2267554
+        ],
+        "basic_eps_cny": [
+          24.16,
+          13.38
+        ],
+        "diluted_eps_cny": [
+          24.13,
+          13.34
+        ],
+        "other_comprehensive_income": [
+          -75854,
+          -6148
+        ],
+        "total_comprehensive_income": [
+          4191372,
+          2261406
+        ]
+      }
+    },
+    "balance_sheet": {
+      "report_pages": [
+        29,
+        30
+      ],
+      "columns": [
+        "2026-06-30",
+        "2025-12-31"
+      ],
+      "rows": {
+        "ppe": [
+          152532,
+          175411
+        ],
+        "right_of_use_assets": [
+          330789,
+          386139
+        ],
+        "intangibles": [
+          13026,
+          12875
+        ],
+        "deferred_tax_assets": [
+          61680,
+          54943
+        ],
+        "noncurrent_prepayments_deposits_and_other_assets": [
+          77191,
+          73677
+        ],
+        "noncurrent_assets": [
+          635218,
+          703045
+        ],
+        "inventory": [
+          19017877,
+          16044447
+        ],
+        "trade_receivables_and_bills": [
+          524323,
+          1280227
+        ],
+        "current_prepayments_deposits_and_other_assets": [
+          784743,
+          1156695
+        ],
+        "cash_and_bank_balances": [
+          2760860,
+          2068109
+        ],
+        "current_assets": [
+          23087803,
+          20549478
+        ],
+        "trade_payables": [
+          573338,
+          635906
+        ],
+        "current_other_payables_and_accruals": [
+          2517831,
+          2520165
+        ],
+        "current_borrowings": [
+          6702430,
+          6164185
+        ],
+        "contract_liabilities": [
+          19536,
+          16621
+        ],
+        "current_lease_liabilities": [
+          218122,
+          228050
+        ],
+        "tax_payable": [
+          281230,
+          315257
+        ],
+        "current_liabilities": [
+          10312487,
+          9880184
+        ],
+        "net_current_assets": [
+          12775316,
+          10669294
+        ],
+        "total_assets_less_current_liabilities": [
+          13410534,
+          11372339
+        ],
+        "noncurrent_borrowings": [
+          60045,
+          100092
+        ],
+        "deferred_income": [
+          575,
+          690
+        ],
+        "noncurrent_other_payables_and_accruals": [
+          4539,
+          4013
+        ],
+        "noncurrent_lease_liabilities": [
+          121316,
+          172398
+        ],
+        "noncurrent_liabilities": [
+          186475,
+          277193
+        ],
+        "share_capital": [
+          176745,
+          176389
+        ],
+        "reserves": [
+          13047314,
+          10918757
+        ],
+        "total_equity": [
+          13224059,
+          11095146
+        ]
+      }
+    },
+    "cash_flow_summary": {
+      "report_pages": [
+        33
+      ],
+      "columns": [
+        "2026-H1",
+        "2025-H1"
+      ],
+      "rows": {
+        "cash_generated_from_operations": [
+          3354448,
+          -1586825
+        ],
+        "interest_received": [
+          2722,
+          2792
+        ],
+        "tax_paid": [
+          -1348933,
+          -631325
+        ],
+        "operating_cash_flow": [
+          2008237,
+          -2215358
+        ],
+        "asset_purchases": [
+          -70851,
+          -57282
+        ],
+        "investing_cash_flow": [
+          -70851,
+          -57282
+        ],
+        "share_proceeds": [
+          356,
+          2498348
+        ],
+        "share_issue_expenses": [
+          0,
+          -15361
+        ],
+        "dividends_paid": [
+          -1691566,
+          -89727
+        ],
+        "new_borrowings": [
+          4359894,
+          2127108
+        ],
+        "borrowing_repayments": [
+          -3644097,
+          -305000
+        ],
+        "lease_deposits_received": [
+          3350,
+          0
+        ],
+        "lease_deposits_paid": [
+          -23224,
+          -4247
+        ],
+        "lease_liability_payments": [
+          -143055,
+          -100721
+        ],
+        "interest_paid": [
+          -91563,
+          -46913
+        ],
+        "financing_cash_flow": [
+          -1229905,
+          4063487
+        ],
+        "cash_increase_before_fx": [
+          707481,
+          1790847
+        ],
+        "opening_cash_equivalents": [
+          1918109,
+          732650
+        ],
+        "fx_effect": [
+          -14730,
+          -7657
+        ],
+        "closing_cash_equivalents": [
+          2610860,
+          2515840
+        ]
+      }
+    },
+    "revenue_breakdown": {
+      "report_pages": [
+        11,
+        12
+      ],
+      "columns": [
+        "2026-H1",
+        "2025-H1"
+      ],
+      "rows": {
+        "offline": [
+          15408654,
+          10736238
+        ],
+        "online": [
+          4399719,
+          1618001
+        ],
+        "mainland_china": [
+          16491041,
+          10757701
+        ],
+        "outside_mainland_china": [
+          3317332,
+          1596538
+        ],
+        "fine_gold": [
+          19795303,
+          12345875
+        ],
+        "other_products_and_services": [
+          13070,
+          8364
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Cash flow summary covers reported totals and direct financing lines; detailed operating reconciliation and the complete statement of changes in equity are in the raw PDF.",
+    "No 2026 annual or third-quarter actuals are included."
+  ]
+}

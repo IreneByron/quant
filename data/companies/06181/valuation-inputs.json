@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-08",
+  "price_hkd": 269.8,
+  "shares_100m_proxy": 1.77,
+  "cny_per_hkd_proxy": 0.8499,
+  "facts_cny_100m": {
+    "fy25_profit": 48.68,
+    "h125_profit": 22.68,
+    "h126_profit": 42.67,
+    "fy25_cfo": -68.48,
+    "h125_cfo": -22.15,
+    "h126_cfo": 20.08,
+    "h126_inventory": 190.18
+  },
+  "h226_broker_profit_estimate_cny_100m": 12.7,
+  "equity_cash_yield_assumption": 0.1,
+  "scenarios": [
+    {
+      "name": "bear",
+      "net_margin": 0.16,
+      "pe": [
+        9
+      ],
+      "owner_cash_conversion": 0.7,
+      "same_store_growth": -0.05,
+      "new_stores": 2,
+      "new_store_open_fraction": 0.5,
+      "new_store_productivity": 0.6,
+      "online_growth": 0
+    },
+    {
+      "name": "base",
+      "net_margin": 0.18,
+      "pe": [
+        10,
+        12
+      ],
+      "owner_cash_conversion": 0.9,
+      "same_store_growth": 0.12,
+      "new_stores": 5,
+      "new_store_open_fraction": 0.5,
+      "new_store_productivity": 0.6,
+      "online_growth": 0.25
+    },
+    {
+      "name": "bull",
+      "net_margin": 0.2,
+      "pe": [
+        13
+      ],
+      "owner_cash_conversion": 1.0,
+      "same_store_growth": 0.28,
+      "new_stores": 7,
+      "new_store_open_fraction": 0.5,
+      "new_store_productivity": 0.6,
+      "online_growth": 0.5
+    }
+  ],
+  "sources": {
+    "price_snapshot": "https://cn.investing.com/equities/laopu-gold",
+    "share_proxy_at_2026_11_27": "https://www.google.com/finance/quote/6181%3AHKG",
+    "fx_proxy_at_2026_11_27": "https://www.investing.com/currencies/hkd-cny-historical-data",
+    "fy25": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032300455_c.pdf",
+    "interim": "https://www.itiger.com/hans/news/1180059522",
+    "cash_flow": "https://market.weidn.com/cn/company/hk/06181/",
+    "broker_estimate": "https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1556166&NewsSource=HK6&NewsType=",
+    "store_count": "https://stock.stockstar.com/RB2026092400007445.shtml",
+    "new_store_estimate": "https://cn.investing.com/news/stock-market-news/article-3666345"
+  },
+  "revenue_anchor": {
+    "h226_revenue": 77,
+    "online_share_proxy": 0.22,
+    "existing_stores_proxy": 45
+  }
+}

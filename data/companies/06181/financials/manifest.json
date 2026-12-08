@@ -1,0 +1,147 @@
+{
+  "symbol": "06181.HK",
+  "listing_date": "2024-06-28",
+  "as_of": "2026-12-09",
+  "documents": [
+    {
+      "title": "2026 中报",
+      "published_at": "2026-09-23",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300467_c.pdf",
+      "pdf": "2026/raw/h1.pdf",
+      "sha256": "ae19bb002e0a8062f8e986340e49497ef636e0f22077dbffe4352504ec99bca6",
+      "page_count": 53,
+      "extracted": "2026/h1-pages.json",
+      "report": "2026/h1-source.html",
+      "metrics_cny_thousands": {
+        "revenue": {
+          "value": 19808373,
+          "pdf_page": 29
+        },
+        "parent_profit": {
+          "value": 4267226,
+          "pdf_page": 29
+        },
+        "operating_cash_flow": {
+          "value": 2008237,
+          "pdf_page": 34
+        },
+        "inventory": {
+          "value": 19017877,
+          "pdf_page": 30
+        }
+      }
+    },
+    {
+      "title": "2025 年报",
+      "published_at": "2026-04-16",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0416/2026041600464.pdf",
+      "pdf": "2025/raw/fy.pdf",
+      "sha256": "62e968f94893df8a833d422eac151501f375114c332deca14e708b1224d4f891",
+      "page_count": 175,
+      "extracted": "2025/fy-pages.json",
+      "report": "2025/fy-source.html",
+      "metrics_cny_thousands": {
+        "revenue": {
+          "value": 27303184,
+          "pdf_page": 108
+        },
+        "parent_profit": {
+          "value": 4867936,
+          "pdf_page": 108
+        },
+        "operating_cash_flow": {
+          "value": -6848198,
+          "pdf_page": 112
+        },
+        "inventory": {
+          "value": 16044447,
+          "pdf_page": 109
+        }
+      }
+    },
+    {
+      "title": "2025 中报",
+      "published_at": "2025-09-29",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0929/2025092900586_c.pdf",
+      "pdf": "2025/raw/h1.pdf",
+      "sha256": "8769dee9e2c940fa24ff74a2a317d80f398135d1e3d1a8e1e9e019d5603175c9",
+      "page_count": 55,
+      "extracted": "2025/h1-pages.json",
+      "report": "2025/h1-source.html",
+      "metrics_cny_thousands": {
+        "revenue": {
+          "value": 12354239,
+          "pdf_page": 31
+        },
+        "parent_profit": {
+          "value": 2267554,
+          "pdf_page": 31
+        },
+        "operating_cash_flow": {
+          "value": -2215358,
+          "pdf_page": 36
+        },
+        "inventory": {
+          "value": 8684720,
+          "pdf_page": 32
+        }
+      }
+    },
+    {
+      "title": "2024 年报",
+      "published_at": "2025-04-28",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042801618_c.pdf",
+      "pdf": "2024/raw/fy.pdf",
+      "sha256": "4f98f9131a00c88082eff00246d08827cc2e55fe950ad3548c58348ca24bff45",
+      "page_count": 149,
+      "extracted": "2024/fy-pages.json",
+      "report": "2024/fy-source.html",
+      "metrics_cny_thousands": {
+        "revenue": {
+          "value": 8505560,
+          "pdf_page": 85
+        },
+        "parent_profit": {
+          "value": 1473106,
+          "pdf_page": 85
+        },
+        "operating_cash_flow": {
+          "value": -1228472,
+          "pdf_page": 89
+        },
+        "inventory": {
+          "value": 4087849,
+          "pdf_page": 86
+        }
+      }
+    },
+    {
+      "title": "2024 中报",
+      "published_at": "2024-09-25",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0925/2024092500649_c.pdf",
+      "pdf": "2024/raw/h1.pdf",
+      "sha256": "74a87066b799c9806572f05541814dc9acae40ed7530c9bd3eebdfb3f44a13b0",
+      "page_count": 53,
+      "extracted": "2024/h1-pages.json",
+      "report": "2024/h1-source.html",
+      "metrics_cny_thousands": {
+        "revenue": {
+          "value": 3520185,
+          "pdf_page": 28
+        },
+        "parent_profit": {
+          "value": 587812,
+          "pdf_page": 28
+        },
+        "operating_cash_flow": {
+          "value": 66637,
+          "pdf_page": 34
+        },
+        "inventory": {
+          "value": 2108428,
+          "pdf_page": 30
+        }
+      }
+    }
+  ]
+}
