@@ -1,0 +1,3317 @@
+{
+  "passed": true,
+  "checks_count": 473,
+  "checks": [
+    {
+      "check": "q1_p8: column count 13",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 14",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 15",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 16",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 20",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 24",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 25",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 26",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 32",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 33",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 34",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 35",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p8: column count 39",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 10",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 11",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 12",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 13",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 17",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 21",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 22",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 23",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 24",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 28",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 31",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 36",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 38",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 40",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: column count 45",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: balance equation 0",
+      "actual": 267387,
+      "expected": 267387,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p9: balance equation 1",
+      "actual": 263213,
+      "expected": 263213,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 15",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 16",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 17",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 21",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 25",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 26",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 27",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 28",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 32",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 36",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 37",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 38",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 43",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 47",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 48",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 52",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 58",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 60",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: column count 65",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q1 revenue segments",
+      "actual": 13830,
+      "expected": 13830,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q1 operating income",
+      "actual": 3563,
+      "expected": 3563,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q1 pretax income",
+      "actual": 5054,
+      "expected": 5054,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q1 net income",
+      "actual": 4314,
+      "expected": 4314,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q1 parent income",
+      "actual": 4277,
+      "expected": 4277,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q4 revenue segments",
+      "actual": 15398,
+      "expected": 15398,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q4 operating income",
+      "actual": 2534,
+      "expected": 2534,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q4 pretax income",
+      "actual": 5136,
+      "expected": 5136,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q4 net income",
+      "actual": 4273,
+      "expected": 4273,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2025Q4 parent income",
+      "actual": 4281,
+      "expected": 4281,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2026Q1 revenue segments",
+      "actual": 16208,
+      "expected": 16208,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2026Q1 operating income",
+      "actual": 3945,
+      "expected": 3945,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2026Q1 pretax income",
+      "actual": 4569,
+      "expected": 4569,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2026Q1 net income",
+      "actual": 2525,
+      "expected": 2525,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p10: 2026Q1 parent income",
+      "actual": 2499,
+      "expected": 2499,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 9",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 10",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 17",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 18",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 22",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 23",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p11: column count 24",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 9",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 10",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 11",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 12",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 18",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 22",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 23",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 24",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 27",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 30",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 31",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 34",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 37",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 42",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 46",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 47",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: column count 48",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: EBITDA 2025Q1",
+      "actual": 4247,
+      "expected": 4247,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: non-GAAP 2025Q1",
+      "actual": 4188,
+      "expected": 4188,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: EBITDA 2025Q4",
+      "actual": 3415,
+      "expected": 3415,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: non-GAAP 2025Q4",
+      "actual": 3484,
+      "expected": 3484,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: EBITDA 2026Q1",
+      "actual": 4830,
+      "expected": 4830,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q1_p12: non-GAAP 2026Q1",
+      "actual": 3905,
+      "expected": 3905,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 13",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 14",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 15",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 16",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 20",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 24",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 25",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 26",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 32",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 33",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 34",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 35",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p7: column count 39",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 10",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 11",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 12",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 13",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 17",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 21",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 22",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 23",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 24",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 28",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 31",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 36",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 38",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 40",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: column count 45",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: balance equation 0",
+      "actual": 267387,
+      "expected": 267387,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p8: balance equation 1",
+      "actual": 259089,
+      "expected": 259089,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 12",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 13",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 14",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 15",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 16",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 18",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 20",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 21",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 22",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 23",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 25",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 27",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 28",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 29",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 33",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 35",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 36",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 38",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 43",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 46",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: column count 49",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025Q2 revenue segments",
+      "actual": 14843,
+      "expected": 14843,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025Q2 operating income",
+      "actual": 4102,
+      "expected": 4102,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025Q2 pretax income",
+      "actual": 5560,
+      "expected": 5560,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025Q2 net income",
+      "actual": 4880,
+      "expected": 4880,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025Q2 parent income",
+      "actual": 4846,
+      "expected": 4846,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q1 revenue segments",
+      "actual": 16208,
+      "expected": 16208,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q1 operating income",
+      "actual": 3945,
+      "expected": 3945,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q1 pretax income",
+      "actual": 4569,
+      "expected": 4569,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q1 net income",
+      "actual": 2525,
+      "expected": 2525,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q1 parent income",
+      "actual": 2499,
+      "expected": 2499,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q2 revenue segments",
+      "actual": 15663,
+      "expected": 15663,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q2 operating income",
+      "actual": -1462,
+      "expected": -1462,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q2 pretax income",
+      "actual": -2216,
+      "expected": -2216,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q2 net income",
+      "actual": -2445,
+      "expected": -2445,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026Q2 parent income",
+      "actual": -2458,
+      "expected": -2458,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025H1 revenue segments",
+      "actual": 28673,
+      "expected": 28673,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025H1 operating income",
+      "actual": 7665,
+      "expected": 7665,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025H1 pretax income",
+      "actual": 10614,
+      "expected": 10614,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025H1 net income",
+      "actual": 9194,
+      "expected": 9194,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2025H1 parent income",
+      "actual": 9123,
+      "expected": 9123,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026H1 revenue segments",
+      "actual": 31871,
+      "expected": 31871,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026H1 operating income",
+      "actual": 2483,
+      "expected": 2483,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026H1 pretax income",
+      "actual": 2353,
+      "expected": 2353,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026H1 net income",
+      "actual": 80,
+      "expected": 80,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p9: 2026H1 parent income",
+      "actual": 41,
+      "expected": 41,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 8",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 9",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 12",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 13",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 17",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 18",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 22",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 23",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p10: column count 24",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 11",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 12",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 13",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 14",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 15",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 17",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 19",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 21",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 22",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 26",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 27",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 29",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 32",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 33",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 37",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 41",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 45",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: column count 49",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: EBITDA 2025Q2",
+      "actual": 4880,
+      "expected": 4880,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: non-GAAP 2025Q2",
+      "actual": 5011,
+      "expected": 5011,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: EBITDA 2026Q1",
+      "actual": 4830,
+      "expected": 4830,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: non-GAAP 2026Q1",
+      "actual": 3905,
+      "expected": 3905,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: EBITDA 2026Q2",
+      "actual": 4565,
+      "expected": 4565,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: non-GAAP 2026Q2",
+      "actual": 4798,
+      "expected": 4798,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: EBITDA 2025H1",
+      "actual": 9127,
+      "expected": 9127,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: non-GAAP 2025H1",
+      "actual": 9199,
+      "expected": 9199,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: EBITDA 2026H1",
+      "actual": 9395,
+      "expected": 9395,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p11: non-GAAP 2026H1",
+      "actual": 8703,
+      "expected": 8703,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p12: column count 9",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p12: column count 11",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p12: column count 13",
+      "actual": 7,
+      "expected": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 16",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 17",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 18",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 22",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 26",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 29",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 31",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 37",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 41",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 42",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: column count 46",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Product development",
+      "actual": -7930,
+      "expected": -7930,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Sales and marketing",
+      "actual": -7600,
+      "expected": -7600,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS General and administrative",
+      "actual": -7510,
+      "expected": -7510,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Income from operations",
+      "actual": 2341,
+      "expected": 2341,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Interest expense",
+      "actual": -179,
+      "expected": -179,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Fair value changes on investments measured at fair value through profit or loss",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Fair value changes of convertible senior notes",
+      "actual": 2602,
+      "expected": 2602,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Income/(loss) before income tax expense and equity in loss of affiliates",
+      "actual": 4869,
+      "expected": 4869,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Income tax expense",
+      "actual": -1692,
+      "expected": -1692,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Equity in loss of affiliates",
+      "actual": -602,
+      "expected": -602,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p14: IFRS Net income/(loss)",
+      "actual": 2575,
+      "expected": 2575,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 13",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 14",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 15",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 18",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 21",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 24",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 26",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 31",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 34",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 35",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: column count 38",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Product development",
+      "actual": -7106,
+      "expected": -7106,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Sales and marketing",
+      "actual": -6340,
+      "expected": -6340,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS General and administrative",
+      "actual": -2195,
+      "expected": -2195,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Income from operations",
+      "actual": 7509,
+      "expected": 7509,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Interest expense",
+      "actual": -500,
+      "expected": -500,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Fair value changes on investments measured at fair value through profit or loss",
+      "actual": 46,
+      "expected": 46,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Fair value changes of convertible senior notes",
+      "actual": 1284,
+      "expected": 1284,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Income/(loss) before income tax expense and equity in income/(loss) of affiliates",
+      "actual": 11839,
+      "expected": 11839,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Income tax expense",
+      "actual": -1637,
+      "expected": -1637,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Equity in income/(loss) of affiliates",
+      "actual": 215,
+      "expected": 215,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p15: IFRS Net income/(loss)",
+      "actual": 10417,
+      "expected": 10417,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 16",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 17",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 18",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 20",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 21",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 22",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 26",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 31",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 32",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 33",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 37",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: column count 41",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Intangible assets and land use rights",
+      "actual": 13000,
+      "expected": 13000,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Property, equipment and software",
+      "actual": 5565,
+      "expected": 5565,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Investments",
+      "actual": 49875,
+      "expected": 49875,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Investments measured at fair value through profit or loss",
+      "actual": 1833,
+      "expected": 1833,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Goodwill",
+      "actual": 61983,
+      "expected": 61983,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Right-of-use assets",
+      "actual": 889,
+      "expected": 889,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Total assets",
+      "actual": 259109,
+      "expected": 259109,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Short-term debt and current portion of long-term debt",
+      "actual": 25679,
+      "expected": 25679,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Other payables and accruals",
+      "actual": 25745,
+      "expected": 25745,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Deferred tax liabilities",
+      "actual": 4245,
+      "expected": 4245,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Total liabilities",
+      "actual": 98204,
+      "expected": 98204,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p16: IFRS Total equity",
+      "actual": 160905,
+      "expected": 160905,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 13",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 14",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 15",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 17",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 18",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 19",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 22",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 25",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 26",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 27",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 30",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: column count 33",
+      "actual": 10,
+      "expected": 10,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Intangible assets and Land use rights",
+      "actual": 13050,
+      "expected": 13050,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Property, equipment and software",
+      "actual": 5257,
+      "expected": 5257,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Investments",
+      "actual": 60336,
+      "expected": 60336,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Investments measured at fair value through profit or loss",
+      "actual": 1405,
+      "expected": 1405,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Goodwill",
+      "actual": 62055,
+      "expected": 62055,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Right-of-use assets",
+      "actual": 935,
+      "expected": 935,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Total assets",
+      "actual": 267443,
+      "expected": 267443,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Other payables and accruals",
+      "actual": 9892,
+      "expected": 9892,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Long-term debt",
+      "actual": 14014,
+      "expected": 14014,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Deferred tax liabilities",
+      "actual": 3961,
+      "expected": 3961,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Total liabilities",
+      "actual": 97378,
+      "expected": 97378,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q2_p17: IFRS Total equity",
+      "actual": 170065,
+      "expected": 170065,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 13",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 14",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 15",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 16",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 20",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 24",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 25",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 26",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 30",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 31",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 32",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 33",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p8: column count 37",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 9",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 10",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 11",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 12",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 16",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 20",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 21",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 22",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 23",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 27",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 30",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 34",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 36",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 38",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: column count 43",
+      "actual": 3,
+      "expected": 3,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: balance equation 0",
+      "actual": 267387,
+      "expected": 267387,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p9: balance equation 1",
+      "actual": 261919,
+      "expected": 261919,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 15",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 16",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 17",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 21",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 25",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 26",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 27",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 28",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 32",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 36",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 37",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 38",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 43",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 47",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 48",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 52",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 57",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 59",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: column count 63",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2025Q3 revenue segments",
+      "actual": 18338,
+      "expected": 18338,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2025Q3 operating income",
+      "actual": 5574,
+      "expected": 5574,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2025Q3 pretax income",
+      "actual": 23098,
+      "expected": 23098,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2025Q3 net income",
+      "actual": 19919,
+      "expected": 19919,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2025Q3 parent income",
+      "actual": 19890,
+      "expected": 19890,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q2 revenue segments",
+      "actual": 15663,
+      "expected": 15663,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q2 operating income",
+      "actual": -1462,
+      "expected": -1462,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q2 pretax income",
+      "actual": -2216,
+      "expected": -2216,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q2 net income",
+      "actual": -2445,
+      "expected": -2445,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q2 parent income",
+      "actual": -2458,
+      "expected": -2458,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q3 revenue segments",
+      "actual": 19253,
+      "expected": 19253,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q3 operating income",
+      "actual": 5500,
+      "expected": 5500,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q3 pretax income",
+      "actual": 6011,
+      "expected": 6011,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q3 net income",
+      "actual": 4862,
+      "expected": 4862,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p10: 2026Q3 parent income",
+      "actual": 4824,
+      "expected": 4824,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 9",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 10",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 17",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 18",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 22",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 23",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p11: column count 24",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 12",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 13",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 14",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 15",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 16",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 17",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 21",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 25",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 26",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 28",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 29",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 32",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 34",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 35",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 37",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 39",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 41",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 46",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 50",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 51",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: column count 52",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: EBITDA 2025Q3",
+      "actual": 6346,
+      "expected": 6346,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: non-GAAP 2025Q3",
+      "actual": 19156,
+      "expected": 19156,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: EBITDA 2026Q2",
+      "actual": 4565,
+      "expected": 4565,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: non-GAAP 2026Q2",
+      "actual": 4798,
+      "expected": 4798,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: EBITDA 2026Q3",
+      "actual": 6343,
+      "expected": 6343,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "q3_p12: non-GAAP 2026Q3",
+      "actual": 5667,
+      "expected": 5667,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 0",
+      "actual": 6510,
+      "expected": 6510,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 1",
+      "actual": 6050,
+      "expected": 6050,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 2",
+      "actual": 1130,
+      "expected": 1130,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 3",
+      "actual": 690,
+      "expected": 690,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 4",
+      "actual": 1828,
+      "expected": 1828,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 5",
+      "actual": 16208,
+      "expected": 16208,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 6",
+      "actual": -3330,
+      "expected": -3330,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 7",
+      "actual": -4062,
+      "expected": -4062,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 8",
+      "actual": -3747,
+      "expected": -3747,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 9",
+      "actual": -1124,
+      "expected": -1124,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 10",
+      "actual": 3945,
+      "expected": 3945,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 11",
+      "actual": 563,
+      "expected": 563,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 12",
+      "actual": -115,
+      "expected": -115,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 13",
+      "actual": 176,
+      "expected": 176,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 14",
+      "actual": 4569,
+      "expected": 4569,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 15",
+      "actual": -893,
+      "expected": -893,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 16",
+      "actual": -1151,
+      "expected": -1151,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 17",
+      "actual": 2525,
+      "expected": 2525,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 18",
+      "actual": -19,
+      "expected": -19,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 19",
+      "actual": -7,
+      "expected": -7,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q1_p10/q2_p9 row 20",
+      "actual": 2499,
+      "expected": 2499,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 0",
+      "actual": 6576,
+      "expected": 6576,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 1",
+      "actual": 5350,
+      "expected": 5350,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 2",
+      "actual": 1161,
+      "expected": 1161,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 3",
+      "actual": 771,
+      "expected": 771,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 4",
+      "actual": 1805,
+      "expected": 1805,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 5",
+      "actual": 15663,
+      "expected": 15663,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 6",
+      "actual": -3160,
+      "expected": -3160,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 7",
+      "actual": -3792,
+      "expected": -3792,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 8",
+      "actual": -3841,
+      "expected": -3841,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 9",
+      "actual": -6332,
+      "expected": -6332,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 10",
+      "actual": -1462,
+      "expected": -1462,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 11",
+      "actual": 562,
+      "expected": 562,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 12",
+      "actual": -117,
+      "expected": -117,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 13",
+      "actual": -1199,
+      "expected": -1199,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 14",
+      "actual": -2216,
+      "expected": -2216,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 15",
+      "actual": -799,
+      "expected": -799,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 16",
+      "actual": 570,
+      "expected": 570,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 17",
+      "actual": -2445,
+      "expected": -2445,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 18",
+      "actual": -2,
+      "expected": -2,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 19",
+      "actual": -11,
+      "expected": -11,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "cross-release q2_p9/q3_p10 row 20",
+      "actual": -2458,
+      "expected": -2458,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 0",
+      "actual": 13086,
+      "expected": 13086,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 1",
+      "actual": 11400,
+      "expected": 11400,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 2",
+      "actual": 2291,
+      "expected": 2291,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 3",
+      "actual": 1461,
+      "expected": 1461,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 4",
+      "actual": 3633,
+      "expected": 3633,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 5",
+      "actual": 31871,
+      "expected": 31871,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 6",
+      "actual": -6490,
+      "expected": -6490,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 7",
+      "actual": -7854,
+      "expected": -7854,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 8",
+      "actual": -7588,
+      "expected": -7588,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 9",
+      "actual": -7456,
+      "expected": -7456,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 10",
+      "actual": 2483,
+      "expected": 2483,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 11",
+      "actual": 1125,
+      "expected": 1125,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 12",
+      "actual": -232,
+      "expected": -232,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 13",
+      "actual": -1023,
+      "expected": -1023,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 14",
+      "actual": 2353,
+      "expected": 2353,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 15",
+      "actual": -1692,
+      "expected": -1692,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 16",
+      "actual": -581,
+      "expected": -581,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 17",
+      "actual": 80,
+      "expected": 80,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 18",
+      "actual": -21,
+      "expected": -21,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 19",
+      "actual": -18,
+      "expected": -18,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "H1 equals Q1+Q2 income 20",
+      "actual": 41,
+      "expected": 41,
+      "tolerance": 0,
+      "passed": true
+    }
+  ]
+}

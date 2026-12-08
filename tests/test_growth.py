@@ -52,3 +52,21 @@ class GrowthValuationTests(unittest.TestCase):
         self.inputs['scenarios'][0]['terminal_growth']=.13
         with self.assertRaises(ValueError):
             estimate(self.inputs)
+
+    def test_annual_anchor_avoids_peak_quarter_annualisation(self):
+        self.inputs['anchor'] = {'annual_revenue_usd': 100}
+        result = estimate(self.inputs)
+        self.assertEqual(result['normalised_52_week_revenue_runrate_usd'], 100)
+        base = next(r for r in result['scenarios'] if r['name'] == 'base')
+        self.assertAlmostEqual(base['projection'][0]['revenue_usd'], 100 * (1 + self.inputs['scenarios'][1]['revenue_growth'][0]))
+        self.inputs['anchor']['annual_revenue_usd'] = -1
+        with self.assertRaises(ValueError):
+            estimate(self.inputs)
+
+    def test_other_claims_reduce_equity_without_changing_operations(self):
+        before = estimate(self.inputs)
+        self.inputs['equity_bridge']['other_equity_claims_usd'] = 1e9
+        after = estimate(self.inputs)
+        for a, b in zip(before['scenarios'], after['scenarios']):
+            self.assertEqual(a['enterprise_value_usd'], b['enterprise_value_usd'])
+            self.assertAlmostEqual(a['equity_value_usd'] - b['equity_value_usd'], 1e9, delta=.001)

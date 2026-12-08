@@ -1,0 +1,147 @@
+{
+  "symbol": "TCOM",
+  "currency": "USD",
+  "research_date": "2026-12-08",
+  "sources": {
+    "q3": {
+      "title": "2026Q3未经审计业绩及资产负债表",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200003.pdf"
+    },
+    "q1": {
+      "title": "2026Q1业绩，含2025Q4比较列",
+      "url": "https://www.sec.gov/Archives/edgar/data/1269238/000119312526281805/d163607dex991.htm"
+    },
+    "annual": {
+      "title": "2025 Form 20-F",
+      "url": "https://investors.trip.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/7-57-44/TCOM%2020F_04282026.pdf"
+    },
+    "quote": {
+      "title": "已核实2026-12-04收盘，非实时价",
+      "url": "https://www.quiverquant.com/stock/TCOM/historical-prices/"
+    }
+  },
+  "financial_status": "最新财务为2026Q3未经审计；2025年现金流仅作历史参考。",
+  "anchor": {
+    "annual_revenue_usd": 9921252796.420582,
+    "period": "TTM through 2026-09-30",
+    "note": "四季度真实收入求和，避免旺季Q3乘四"
+  },
+  "share_count_proxy": {
+    "value": 639927928,
+    "note": "2026Q3加权稀释股数代理，非最新实际发行股数"
+  },
+  "equity_bridge": {
+    "cash_usd": 7959134973.900075,
+    "marketable_debt_securities_usd": 6829828486.204325,
+    "operating_cash_reserve_usd": 5785831469.052945,
+    "marketable_equity_usd": 0,
+    "marketable_equity_haircut": 0,
+    "nonmarketable_securities_usd": 4468307233.407905,
+    "nonmarketable_haircut": 0.5,
+    "debt_usd": 4568680089.485458,
+    "other_equity_claims_usd": 278299776.28635347
+  },
+  "scenarios": [
+    {
+      "name": "bear",
+      "revenue_growth": [
+        0,
+        0.03,
+        0.03,
+        0.02,
+        0.02
+      ],
+      "gaap_operating_margins": [
+        0.2,
+        0.21,
+        0.22,
+        0.22,
+        0.22
+      ],
+      "discount_rate": 0.13,
+      "terminal_growth": 0.02,
+      "tax_rate": 0.22,
+      "incremental_sales_to_capital": 3,
+      "terminal_roic": 0.18
+    },
+    {
+      "name": "base",
+      "revenue_growth": [
+        0.08,
+        0.08,
+        0.07,
+        0.05,
+        0.04
+      ],
+      "gaap_operating_margins": [
+        0.25,
+        0.255,
+        0.26,
+        0.26,
+        0.26
+      ],
+      "discount_rate": 0.11,
+      "terminal_growth": 0.025,
+      "tax_rate": 0.22,
+      "incremental_sales_to_capital": 4,
+      "terminal_roic": 0.18
+    },
+    {
+      "name": "bull",
+      "revenue_growth": [
+        0.12,
+        0.12,
+        0.1,
+        0.09,
+        0.08
+      ],
+      "gaap_operating_margins": [
+        0.28,
+        0.285,
+        0.29,
+        0.295,
+        0.3
+      ],
+      "discount_rate": 0.1,
+      "terminal_growth": 0.03,
+      "tax_rate": 0.22,
+      "incremental_sales_to_capital": 5,
+      "terminal_roic": 0.18
+    }
+  ],
+  "sensitivity": {
+    "discount_rates": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "terminal_growth_rates": [
+      0.02,
+      0.025,
+      0.03
+    ]
+  },
+  "pe_crosscheck": {
+    "net_interest_expense_pretax_usd": 0,
+    "multiples": [
+      14,
+      16,
+      18
+    ]
+  },
+  "quote": {
+    "as_of": "2026-12-04",
+    "price_usd": 39.76,
+    "note": "已核实历史收盘；未声称为12月8日最新价"
+  },
+  "limitations": [
+    "所有增长、利润率、折现率和投资折价均为分析假设，非公司指引",
+    "保留GAAP股权激励费用；不加回SBC提高估值",
+    "模型明确预测5年，之后持续经营终值；非只算5年",
+    "投资资产分类是估值近似，不代表全部可立即变现",
+    "预收款流动性预留与未来增量营运资本假设应联合复核",
+    "经营租金已在利润内扣除，不再次扣租赁负债",
+    "恒定汇率估值未预测外汇收益；港美股不是两个独立公司市值",
+    "历史CFO减资本开支代理见profile，不当作公司官方FCF或最新季度现金流"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "symbol": "TCOM",
+  "hk_symbol": "9961",
+  "research_date": "2026-12-08",
+  "financial_period_end": "2026-09-30",
+  "facts_currency": "RMB million",
+  "sources": {
+    "q3": {
+      "title": "2026Q3未经审计业绩及资产负债表",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200003.pdf"
+    },
+    "q1": {
+      "title": "2026Q1业绩，含2025Q4比较列",
+      "url": "https://www.sec.gov/Archives/edgar/data/1269238/000119312526281805/d163607dex991.htm"
+    },
+    "annual": {
+      "title": "2025 Form 20-F",
+      "url": "https://investors.trip.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/7-57-44/TCOM%2020F_04282026.pdf"
+    },
+    "quote": {
+      "title": "已核实2026-12-04收盘，非实时价",
+      "url": "https://www.quiverquant.com/stock/TCOM/historical-prices/"
+    }
+  },
+  "quarterly_revenue": [
+    {
+      "period": "2025Q4",
+      "value": 15398
+    },
+    {
+      "period": "2026Q1",
+      "value": 16208
+    },
+    {
+      "period": "2026Q2",
+      "value": 15663
+    },
+    {
+      "period": "2026Q3",
+      "value": 19253
+    }
+  ],
+  "q3": {
+    "revenue": 19253,
+    "prior_year_revenue": 18338,
+    "accommodation": 8539,
+    "transport": 6222,
+    "tours": 1834,
+    "corporate_travel": 822,
+    "operating_income": 5500,
+    "prior_year_operating_income": 5574,
+    "parent_net_income": 4824,
+    "sbc": 642,
+    "sales_marketing": 4633,
+    "international_platform_gross_bookings_yoy": 0.5
+  },
+  "cashflow_history": {
+    "year": 2025,
+    "cfo": 14379,
+    "prior_year_cfo": 19625,
+    "property_equipment_software_purchases": 797,
+    "cfo_less_asset_purchases_proxy": 13582,
+    "note": "分析口径CFO减购建资产，非公司披露FCF；未扣长期投资及并购；2026Q3公告无现金流量表，不能当最新FCF"
+  },
+  "balance_sheet": {
+    "cash_including_restricted": 53366,
+    "short_term_investments": 26891,
+    "htm_deposits_products": 18903,
+    "other_investments": 29960,
+    "debt": 30633,
+    "customer_advances": 23794,
+    "minority_and_mezzanine": 1866
+  },
+  "normalisation_notes": [
+    "2025Q3投资处置收益扭曲同比净利润；不能视作经常性盈利",
+    "2026Q2反垄断罚款是一次性损益，但整改对佣金和经营的影响可能持续",
+    "国际平台订单金额增长不等于集团收入增长",
+    "TCOM每ADS对应1普通股；与9961换算不使用A/H折价",
+    "处罚明细：35.21亿元罚款、16.58亿元没收所得，另退保证金1.22亿元；Q2财报费用51.80亿元，与前两项列示合计差100万元，保留披露差异。详见financials/2026/analysis.json。"
+  ],
+  "valuation_judgments": {
+    "reserve_customer_advances": 23794,
+    "additional_operating_reserve": 10000,
+    "additional_restricted_cash_uncertainty_reserve": 5000,
+    "note": "预留金额是分析假设；5000不是已披露受限现金余额；预收款并不意味着全部为法定隔离资金",
+    "other_investment_haircut": 0.5,
+    "usd_cny_assumption": 6.705,
+    "usd_hkd_assumption": 7.83
+  },
+  "financial_tables_2026": {
+    "as_of": "2026-12-08",
+    "report": "financials/2026/report.html",
+    "tables": "financials/2026/tables.json",
+    "analysis": "financials/2026/analysis.json",
+    "validation": "financials/2026/validation.json",
+    "source_pdfs": "financials/2026/raw/",
+    "scope": "2026Q1、Q2/H1、Q3；保留全部20个分页财务表区块。缺失现金流量表明确标注，非填零。"
+  }
+}

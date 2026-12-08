@@ -1,0 +1,101 @@
+{
+  "quarterly_summary": [
+    {
+      "period": "2026Q1",
+      "source_table_ids": [
+        "q1_p10",
+        "q1_p12"
+      ],
+      "revenue_rmb_million": 16208,
+      "revenue_yoy": 0.17194504699927693,
+      "operating_income_rmb_million": 3945,
+      "operating_margin": 0.24339832181638696,
+      "prior_year_operating_margin": 0.25762834417932035,
+      "operating_income_ex_reported_penalty": 3945,
+      "operating_margin_ex_reported_penalty": 0.24339832181638696,
+      "adjusted_ebitda_rmb_million": 4830,
+      "adjusted_ebitda_yoy": 0.13727336943724988,
+      "parent_net_income_rmb_million": 2499,
+      "non_gaap_parent_net_income_rmb_million": 3905,
+      "sbc_rmb_million": 691,
+      "sales_marketing_rmb_million": 3747,
+      "sales_marketing_yoy": 0.24941647215738572
+    },
+    {
+      "period": "2026Q2",
+      "source_table_ids": [
+        "q2_p9",
+        "q2_p11"
+      ],
+      "revenue_rmb_million": 15663,
+      "revenue_yoy": 0.05524489658424847,
+      "operating_income_rmb_million": -1462,
+      "operating_margin": -0.09334099470088744,
+      "prior_year_operating_margin": 0.27635922657144785,
+      "operating_income_ex_reported_penalty": 3718,
+      "operating_margin_ex_reported_penalty": 0.23737470471812552,
+      "adjusted_ebitda_rmb_million": 4565,
+      "adjusted_ebitda_yoy": -0.06454918032786883,
+      "parent_net_income_rmb_million": -2458,
+      "non_gaap_parent_net_income_rmb_million": 4798,
+      "sbc_rmb_million": 647,
+      "sales_marketing_rmb_million": 3841,
+      "sales_marketing_yoy": 0.15484064942874332
+    },
+    {
+      "period": "2026Q3",
+      "source_table_ids": [
+        "q3_p10",
+        "q3_p12"
+      ],
+      "revenue_rmb_million": 19253,
+      "revenue_yoy": 0.049896390009815716,
+      "operating_income_rmb_million": 5500,
+      "operating_margin": 0.28566976575079206,
+      "prior_year_operating_margin": 0.3039589922565165,
+      "operating_income_ex_reported_penalty": 5500,
+      "operating_margin_ex_reported_penalty": 0.28566976575079206,
+      "adjusted_ebitda_rmb_million": 6343,
+      "adjusted_ebitda_yoy": -0.0004727387330601962,
+      "parent_net_income_rmb_million": 4824,
+      "non_gaap_parent_net_income_rmb_million": 5667,
+      "sbc_rmb_million": 642,
+      "sales_marketing_rmb_million": 4633,
+      "sales_marketing_yoy": 0.10810810810810811
+    }
+  ],
+  "growth_assessment": {
+    "conclusion": "2026年集团收入同比增速由Q1的约17%降至Q2约6%、Q3约5%；支持“今年以来集团收入增长放缓”，不代表各业务全面收缩或未来一定继续下降。",
+    "method": "同季度同比，避免春节和暑期导致的环比季节性误导；同时检查费用率、扣已披露处罚的经营利润率及调整后EBITDA。",
+    "limitations": [
+      "仅三个季度，不能识别长期趋势或单独证明放缓原因。",
+      "国际平台收入、国际平台订单金额、集团收入属于不同口径；Q2披露国际平台收入增速，Q3披露订单金额增速，不能拼接为同一序列。",
+      "Q2住宿收入受contra-revenue影响，剔除这一因素需要额外调整；未以模型猜测替代公司披露。",
+      "Q2罚款影响GAAP利润，去年Q3投资处置影响净利润，二者不直接用来判断主营收入增长。"
+    ]
+  },
+  "penalty": {
+    "source": "penalty",
+    "source_page": 1,
+    "decision_received_at": "2026-07-25",
+    "hk_announcement_at": "2026-07-27",
+    "financial_recognition_period": "2026Q2 / 2026H1",
+    "authority": "国家市场监督管理总局 SAMR",
+    "disclosed_findings": "公告披露涉及无正当理由限定交易及附加不合理交易条件；具体以公告及行政决定为准。",
+    "fine_rmb_million": 3521,
+    "confiscated_gains_rmb_million": 1658,
+    "refund_hotel_security_deposits_rmb_million": 122,
+    "fine_percentage_of_2025_prc_sales": 0.075,
+    "fine_plus_confiscation_rmb_million": 5179,
+    "reported_expense_rmb_million": 5180,
+    "source_difference_rmb_million": 1,
+    "difference_note": "处罚公告列示3521+1658=5179；财报调节表列示5180，均为百万元。保留1百万元披露差异，不擅自解释为确定的舍入原因。退款122另列，不能再次当罚款加进5180。",
+    "treatment": "金额列示一次性不代表竞争及整改影响一次性；未核实支付日期，不把确认费用等同已付现金。"
+  },
+  "availability": {
+    "q1": "not_disclosed_in_release",
+    "q2": "not_disclosed_in_release",
+    "q3": "not_disclosed_in_release",
+    "q4": "not_yet_reported"
+  }
+}

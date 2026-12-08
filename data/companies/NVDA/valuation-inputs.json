@@ -31,6 +31,12 @@
       "title": "StockAnalysis历史价格交叉核对",
       "url": "https://stockanalysis.com/stocks/nvda/history/",
       "retrieved_at": "2026-12-07"
+    },
+    "cfo_q3": {
+      "title": "SEC FY2027 Q3 CFO Commentary，毛利率与初期量产",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "published_at": "2026-11-17",
+      "retrieved_at": "2026-12-07"
     }
   },
   "financial_status": "使用11月17日未经审计业绩公告；12月4日SEC延迟申报通知披露内控重大缺陷及额外复核。公司称此前历史报表尚未因这些缺陷产生错报，但内控相关有效性结论不应继续依赖。不能将公告等同已完成最新10-Q复核。",
@@ -167,5 +173,69 @@
     "季度经营现金流482.53亿美元明显低于净利润652.87亿美元，应关注应收、库存和回款；已实现季度FCF不是未来DCF现金流的保证。",
     "基准贴现率11%、压力13%、乐观10%是风险情景，不是已用当前beta/ERP估计的精确WACC。没有额外叠加一个未经依据的治理折扣；治理、出口管制及客户资本开支风险通过情景体现。",
     "股价采用12月4日138.81美元完整收盘参考，12月7日美股完整收盘在研究时点尚不可用；不使用搜索结果中未来时点收盘。当前股数使用FY27Q3加权摊薄241.86亿股代理，不是精确即时已发行股数。"
-  ]
+  ],
+  "historical_cashflows": [
+    {
+      "label": "FY2027 Q3",
+      "period_start": "2026-07-27",
+      "period_end": "2026-10-25",
+      "months": 3,
+      "source": "q3_fy27",
+      "revenue_usd": 115844000000.0,
+      "net_profit_usd": 65287000000.0,
+      "operating_cashflow_usd": 48253000000.0,
+      "asset_purchases_usd": 4422000000.0,
+      "asset_principal_payments_usd": 54000000.0,
+      "reported_fcf_usd": 43777000000.0,
+      "sbc_usd": 2088000000.0,
+      "equity_investment_purchases_usd": 15696000000.0,
+      "equity_investment_sale_proceeds_usd": 2253000000.0,
+      "acquisition_cash_paid_net_usd": 2718000000.0
+    },
+    {
+      "label": "FY2027 first nine months",
+      "period_start": "2026-01-26",
+      "period_end": "2026-10-25",
+      "months": 9,
+      "source": "q3_fy27",
+      "revenue_usd": 293681000000.0,
+      "net_profit_usd": 183297000000.0,
+      "operating_cashflow_usd": 122675000000.0,
+      "asset_purchases_usd": 8856000000.0,
+      "asset_principal_payments_usd": 147000000.0,
+      "reported_fcf_usd": 113672000000.0,
+      "sbc_usd": 6042000000.0,
+      "equity_investment_purchases_usd": 58100000000.0,
+      "equity_investment_sale_proceeds_usd": 9493000000.0,
+      "acquisition_cash_paid_net_usd": 3031000000.0
+    }
+  ],
+  "operating_notes": {
+    "gross_margin": {
+      "actual_q3": 0.748,
+      "q4_guidance": [
+        0.71,
+        0.72
+      ],
+      "period": "FY2027 Q3 actual versus Q4 outlook",
+      "summary": "管理层披露：Q3毛利率环比微降与Rubin初期量产有关；Q4进一步下降反映供应成本上升而已接客户订单仍按此前定价履行，公司吸收部分成本，计划在新年度调整定价。不能据此认定是全面降价或需求崩塌。",
+      "facts": [
+        {
+          "statement": "CFO commentary attributes modest Q3 sequential decline to initial Rubin ramp",
+          "source": "cfo_q3",
+          "section": "Gross Margin"
+        },
+        {
+          "statement": "Management described supply cost changes and honoring existing purchase orders while transitioning to new pricing",
+          "source": "call",
+          "printed_page": 9
+        }
+      ],
+      "inference": "成本上升与售价传导有时间差，可能短期压低毛利；对长期竞争力的影响仍需验证。",
+      "undisclosed": [
+        "没有逐项量化HBM、封装、系统部件各自贡献，不把单一部件认定为已确认的全部原因",
+        "未来定价与毛利恢复属于管理层预期，不能视为已实现结果"
+      ]
+    }
+  }
 }

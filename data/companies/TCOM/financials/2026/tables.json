@@ -1,0 +1,6339 @@
+{
+  "symbol": "TCOM",
+  "hk_symbol": "9961",
+  "fiscal_year": 2026,
+  "as_of": "2026-12-08",
+  "scope": "2026报告期已发布的Q1、Q2/H1、Q3全部财务表格，含原表比较列及中期US GAAP/IFRS调节表；非2026全年年报。",
+  "money_unit": "million; currency belongs to column; exceptions: shares, per-share amounts, ratios",
+  "dash_policy": "原表横线保留raw_values，values=null；调节表横线按不适用/无调整理解，计算校验时才按零处理。",
+  "cash_flow_availability": {
+    "q1": "not_disclosed_in_release",
+    "q2": "not_disclosed_in_release",
+    "q3": "not_disclosed_in_release",
+    "q4": "not_yet_reported"
+  },
+  "sources": {
+    "q1": {
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0625/2026062500021.pdf",
+      "published_at": "2026-06-25",
+      "period": "2026Q1",
+      "pages": 12,
+      "retrieved_at": "2026-12-08",
+      "local_pdf": "raw/q1.pdf",
+      "local_text": "raw/q1.txt",
+      "sha256": "8eeb9512316fedf4857ff1740dc80a6bc780640ac9557ef50d1d8bde5e7a9e8f"
+    },
+    "q2": {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0916/2026091600011.pdf",
+      "published_at": "2026-09-16",
+      "period": "2026Q2 and 2026H1",
+      "pages": 19,
+      "retrieved_at": "2026-12-08",
+      "local_pdf": "raw/q2.pdf",
+      "local_text": "raw/q2.txt",
+      "sha256": "c5fed91d2de747e26abe68e26452da372e4a98f0fb3b163e7ced42eb14377ad1"
+    },
+    "q3": {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200003.pdf",
+      "published_at": "2026-12-02",
+      "period": "2026Q3",
+      "pages": 12,
+      "retrieved_at": "2026-12-08",
+      "local_pdf": "raw/q3.pdf",
+      "local_text": "raw/q3.txt",
+      "sha256": "39a356c252a2853aa1fae8ed50a83d347796adef910711a68fa8f07a53ce1303"
+    },
+    "penalty": {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0727/2026072700015.pdf",
+      "published_at": "2026-07-27",
+      "period": "event",
+      "pages": 2,
+      "retrieved_at": "2026-12-08",
+      "local_pdf": "raw/penalty.pdf",
+      "local_text": "raw/penalty.txt",
+      "sha256": "0edc6ee9c9a8debadb0914bfffc0265bd71fdc41bd82ec6eb629cfd093cef13b"
+    }
+  },
+  "tables": [
+    {
+      "id": "q1_p8",
+      "source": "q1",
+      "page": 8,
+      "kind": "balance_assets",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-03-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-03-31",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Cash, cash equivalents and restricted cash",
+          "unit": "million",
+          "raw_values": [
+            "46,451",
+            "57,124",
+            "8,281"
+          ],
+          "values": [
+            46451,
+            57124,
+            8281
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Short-term investments",
+          "unit": "million",
+          "raw_values": [
+            "32,007",
+            "23,892",
+            "3,464"
+          ],
+          "values": [
+            32007,
+            23892,
+            3464
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Accounts receivable, net",
+          "unit": "million",
+          "raw_values": [
+            "15,241",
+            "16,294",
+            "2,362"
+          ],
+          "values": [
+            15241,
+            16294,
+            2362
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Prepayments and other current assets",
+          "unit": "million",
+          "raw_values": [
+            "27,351",
+            "25,990",
+            "3,768"
+          ],
+          "values": [
+            27351,
+            25990,
+            3768
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Total current assets",
+          "unit": "million",
+          "raw_values": [
+            "121,050",
+            "123,300",
+            "17,875"
+          ],
+          "values": [
+            121050,
+            123300,
+            17875
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Property, equipment and software",
+          "unit": "million",
+          "raw_values": [
+            "5,445",
+            "5,660",
+            "820"
+          ],
+          "values": [
+            5445,
+            5660,
+            820
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Intangible assets and land use rights",
+          "unit": "million",
+          "raw_values": [
+            "13,013",
+            "12,979",
+            "1,882"
+          ],
+          "values": [
+            13013,
+            12979,
+            1882
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Right-of-use asset",
+          "unit": "million",
+          "raw_values": [
+            "881",
+            "835",
+            "121"
+          ],
+          "values": [
+            881,
+            835,
+            121
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Investments (Includes held to maturity time deposit and financial products of RMB27,302 million and RMB22,951 million as of December 31, 2025 and March 31, 2026, respectively)",
+          "unit": "million",
+          "raw_values": [
+            "61,375",
+            "54,791",
+            "7,943"
+          ],
+          "values": [
+            61375,
+            54791,
+            7943
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Goodwill",
+          "unit": "million",
+          "raw_values": [
+            "62,268",
+            "62,222",
+            "9,020"
+          ],
+          "values": [
+            62268,
+            62222,
+            9020
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Other long-term assets",
+          "unit": "million",
+          "raw_values": [
+            "600",
+            "492",
+            "71"
+          ],
+          "values": [
+            600,
+            492,
+            71
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Deferred tax asset",
+          "unit": "million",
+          "raw_values": [
+            "2,755",
+            "2,934",
+            "425"
+          ],
+          "values": [
+            2755,
+            2934,
+            425
+          ],
+          "source_line": 35
+        },
+        {
+          "label": "Total assets",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "263,213",
+            "38,157"
+          ],
+          "values": [
+            267387,
+            263213,
+            38157
+          ],
+          "source_line": 39
+        }
+      ]
+    },
+    {
+      "id": "q1_p9",
+      "source": "q1",
+      "page": 9,
+      "kind": "balance_liabilities_equity",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-03-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-03-31",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Short-term debt and current portion of long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "19,335",
+            "20,087",
+            "2,912"
+          ],
+          "values": [
+            19335,
+            20087,
+            2912
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Accounts payable",
+          "unit": "million",
+          "raw_values": [
+            "19,150",
+            "19,987",
+            "2,897"
+          ],
+          "values": [
+            19150,
+            19987,
+            2897
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Advances from customers",
+          "unit": "million",
+          "raw_values": [
+            "18,185",
+            "18,917",
+            "2,742"
+          ],
+          "values": [
+            18185,
+            18917,
+            2742
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Other current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "21,499",
+            "21,605",
+            "3,132"
+          ],
+          "values": [
+            21499,
+            21605,
+            3132
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Total current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "78,169",
+            "80,596",
+            "11,683"
+          ],
+          "values": [
+            78169,
+            80596,
+            11683
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Deferred tax liability",
+          "unit": "million",
+          "raw_values": [
+            "3,949",
+            "4,091",
+            "593"
+          ],
+          "values": [
+            3949,
+            4091,
+            593
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "11,430",
+            "10,742",
+            "1,557"
+          ],
+          "values": [
+            11430,
+            10742,
+            1557
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Long-term lease liability",
+          "unit": "million",
+          "raw_values": [
+            "585",
+            "542",
+            "79"
+          ],
+          "values": [
+            585,
+            542,
+            79
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "Other long-term liabilities",
+          "unit": "million",
+          "raw_values": [
+            "654",
+            "519",
+            "75"
+          ],
+          "values": [
+            654,
+            519,
+            75
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Total liabilities",
+          "unit": "million",
+          "raw_values": [
+            "94,787",
+            "96,490",
+            "13,987"
+          ],
+          "values": [
+            94787,
+            96490,
+            13987
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "MEZZANINE EQUITY",
+          "unit": "million",
+          "raw_values": [
+            "131",
+            "136",
+            "20"
+          ],
+          "values": [
+            131,
+            136,
+            20
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Total Trip.com Group Limited shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "170,818",
+            "165,000",
+            "23,920"
+          ],
+          "values": [
+            170818,
+            165000,
+            23920
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "1,651",
+            "1,587",
+            "230"
+          ],
+          "values": [
+            1651,
+            1587,
+            230
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Total shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "172,469",
+            "166,587",
+            "24,150"
+          ],
+          "values": [
+            172469,
+            166587,
+            24150
+          ],
+          "source_line": 40
+        },
+        {
+          "label": "Total liabilities, mezzanine equity and shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "263,213",
+            "38,157"
+          ],
+          "values": [
+            267387,
+            263213,
+            38157
+          ],
+          "source_line": 45
+        }
+      ]
+    },
+    {
+      "id": "q1_p10",
+      "source": "q1",
+      "page": 10,
+      "kind": "income",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025Q4",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Accommodation reservation",
+          "unit": "million",
+          "raw_values": [
+            "5,541",
+            "6,287",
+            "6,510",
+            "944"
+          ],
+          "values": [
+            5541,
+            6287,
+            6510,
+            944
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Transportation ticketing",
+          "unit": "million",
+          "raw_values": [
+            "5,418",
+            "5,368",
+            "6,050",
+            "877"
+          ],
+          "values": [
+            5418,
+            5368,
+            6050,
+            877
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Packaged-tour",
+          "unit": "million",
+          "raw_values": [
+            "947",
+            "1,056",
+            "1,130",
+            "164"
+          ],
+          "values": [
+            947,
+            1056,
+            1130,
+            164
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Corporate travel",
+          "unit": "million",
+          "raw_values": [
+            "573",
+            "808",
+            "690",
+            "100"
+          ],
+          "values": [
+            573,
+            808,
+            690,
+            100
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Others",
+          "unit": "million",
+          "raw_values": [
+            "1,351",
+            "1,879",
+            "1,828",
+            "265"
+          ],
+          "values": [
+            1351,
+            1879,
+            1828,
+            265
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Total net revenues",
+          "unit": "million",
+          "raw_values": [
+            "13,830",
+            "15,398",
+            "16,208",
+            "2,350"
+          ],
+          "values": [
+            13830,
+            15398,
+            16208,
+            2350
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Cost of revenue",
+          "unit": "million",
+          "raw_values": [
+            "(2,705)",
+            "(3,240)",
+            "(3,330)",
+            "(483)"
+          ],
+          "values": [
+            -2705,
+            -3240,
+            -3330,
+            -483
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Product development *",
+          "unit": "million",
+          "raw_values": [
+            "(3,525)",
+            "(4,028)",
+            "(4,062)",
+            "(589)"
+          ],
+          "values": [
+            -3525,
+            -4028,
+            -4062,
+            -589
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Sales and marketing *",
+          "unit": "million",
+          "raw_values": [
+            "(2,999)",
+            "(4,398)",
+            "(3,747)",
+            "(543)"
+          ],
+          "values": [
+            -2999,
+            -4398,
+            -3747,
+            -543
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "General and administrative *",
+          "unit": "million",
+          "raw_values": [
+            "(1,038)",
+            "(1,198)",
+            "(1,124)",
+            "(163)"
+          ],
+          "values": [
+            -1038,
+            -1198,
+            -1124,
+            -163
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "Income from operations",
+          "unit": "million",
+          "raw_values": [
+            "3,563",
+            "2,534",
+            "3,945",
+            "572"
+          ],
+          "values": [
+            3563,
+            2534,
+            3945,
+            572
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Interest income",
+          "unit": "million",
+          "raw_values": [
+            "640",
+            "679",
+            "563",
+            "82"
+          ],
+          "values": [
+            640,
+            679,
+            563,
+            82
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "(286)",
+            "(115)",
+            "(115)",
+            "(17)"
+          ],
+          "values": [
+            -286,
+            -115,
+            -115,
+            -17
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Other income",
+          "unit": "million",
+          "raw_values": [
+            "1,137",
+            "2,038",
+            "176",
+            "26"
+          ],
+          "values": [
+            1137,
+            2038,
+            176,
+            26
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Income before income tax expense and equity in loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "5,054",
+            "5,136",
+            "4,569",
+            "663"
+          ],
+          "values": [
+            5054,
+            5136,
+            4569,
+            663
+          ],
+          "source_line": 43
+        },
+        {
+          "label": "Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "(638)",
+            "(835)",
+            "(893)",
+            "(129)"
+          ],
+          "values": [
+            -638,
+            -835,
+            -893,
+            -129
+          ],
+          "source_line": 47
+        },
+        {
+          "label": "Equity in loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "(102)",
+            "(28)",
+            "(1,151)",
+            "(167)"
+          ],
+          "values": [
+            -102,
+            -28,
+            -1151,
+            -167
+          ],
+          "source_line": 48
+        },
+        {
+          "label": "Net income",
+          "unit": "million",
+          "raw_values": [
+            "4,314",
+            "4,273",
+            "2,525",
+            "367"
+          ],
+          "values": [
+            4314,
+            4273,
+            2525,
+            367
+          ],
+          "source_line": 52
+        },
+        {
+          "label": "Net (income)/loss attributable to non-controlling interests and mezzanine classified non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "(37)",
+            "18",
+            "(19)",
+            "(3)"
+          ],
+          "values": [
+            -37,
+            18,
+            -19,
+            -3
+          ],
+          "source_line": 58
+        },
+        {
+          "label": "Accretion to redemption value of redeemable non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "(10)",
+            "(7)",
+            "(1)"
+          ],
+          "values": [
+            null,
+            -10,
+            -7,
+            -1
+          ],
+          "source_line": 60
+        },
+        {
+          "label": "Net income attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "4,277",
+            "4,281",
+            "2,499",
+            "363"
+          ],
+          "values": [
+            4277,
+            4281,
+            2499,
+            363
+          ],
+          "source_line": 65
+        }
+      ]
+    },
+    {
+      "id": "q1_p11",
+      "source": "q1",
+      "page": 11,
+      "kind": "per_share_and_sbc",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025Q4",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Earnings per ordinary share — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "6.48",
+            "6.53",
+            "3.85",
+            "0.56"
+          ],
+          "values": [
+            6.48,
+            6.53,
+            3.85,
+            0.56
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Earnings per ordinary share — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "6.09",
+            "6.11",
+            "3.67",
+            "0.53"
+          ],
+          "values": [
+            6.09,
+            6.11,
+            3.67,
+            0.53
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Earnings per ADS — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "6.48",
+            "6.53",
+            "3.85",
+            "0.56"
+          ],
+          "values": [
+            6.48,
+            6.53,
+            3.85,
+            0.56
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Earnings per ADS — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "6.09",
+            "6.11",
+            "3.67",
+            "0.53"
+          ],
+          "values": [
+            6.09,
+            6.11,
+            3.67,
+            0.53
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Basic",
+          "unit": "shares",
+          "raw_values": [
+            "660,203,576",
+            "655,910,664",
+            "648,991,284",
+            "648,991,284"
+          ],
+          "values": [
+            660203576,
+            655910664,
+            648991284,
+            648991284
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted",
+          "unit": "shares",
+          "raw_values": [
+            "702,144,923",
+            "700,452,261",
+            "681,679,206",
+            "681,679,206"
+          ],
+          "values": [
+            702144923,
+            700452261,
+            681679206,
+            681679206
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Product development",
+          "unit": "million",
+          "raw_values": [
+            "220",
+            "304",
+            "363",
+            "53"
+          ],
+          "values": [
+            220,
+            304,
+            363,
+            53
+          ],
+          "source_line": 22,
+          "section": "share_based_compensation_in_expenses"
+        },
+        {
+          "label": "Sales and marketing",
+          "unit": "million",
+          "raw_values": [
+            "41",
+            "67",
+            "66",
+            "10"
+          ],
+          "values": [
+            41,
+            67,
+            66,
+            10
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "General and administrative",
+          "unit": "million",
+          "raw_values": [
+            "219",
+            "293",
+            "262",
+            "38"
+          ],
+          "values": [
+            219,
+            293,
+            262,
+            38
+          ],
+          "source_line": 24
+        }
+      ]
+    },
+    {
+      "id": "q1_p12",
+      "source": "q1",
+      "page": 12,
+      "kind": "non_gaap_reconciliation",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025Q4",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Net income",
+          "unit": "million",
+          "raw_values": [
+            "4,314",
+            "4,273",
+            "2,525",
+            "367"
+          ],
+          "values": [
+            4314,
+            4273,
+            2525,
+            367
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Less: Interest income",
+          "unit": "million",
+          "raw_values": [
+            "(640)",
+            "(679)",
+            "(563)",
+            "(82)"
+          ],
+          "values": [
+            -640,
+            -679,
+            -563,
+            -82
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Add: Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "286",
+            "115",
+            "115",
+            "17"
+          ],
+          "values": [
+            286,
+            115,
+            115,
+            17
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Less: Other income",
+          "unit": "million",
+          "raw_values": [
+            "(1,137)",
+            "(2,038)",
+            "(176)",
+            "(26)"
+          ],
+          "values": [
+            -1137,
+            -2038,
+            -176,
+            -26
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Add: Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "638",
+            "835",
+            "893",
+            "129"
+          ],
+          "values": [
+            638,
+            835,
+            893,
+            129
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Add: Equity in loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "102",
+            "28",
+            "1,151",
+            "167"
+          ],
+          "values": [
+            102,
+            28,
+            1151,
+            167
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Income from operations",
+          "unit": "million",
+          "raw_values": [
+            "3,563",
+            "2,534",
+            "3,945",
+            "572"
+          ],
+          "values": [
+            3563,
+            2534,
+            3945,
+            572
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "480",
+            "664",
+            "691",
+            "101"
+          ],
+          "values": [
+            480,
+            664,
+            691,
+            101
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Add: Depreciation and amortization",
+          "unit": "million",
+          "raw_values": [
+            "204",
+            "217",
+            "194",
+            "28"
+          ],
+          "values": [
+            204,
+            217,
+            194,
+            28
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "Adjusted EBITDA",
+          "unit": "million",
+          "raw_values": [
+            "4,247",
+            "3,415",
+            "4,830",
+            "701"
+          ],
+          "values": [
+            4247,
+            3415,
+            4830,
+            701
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Adjusted EBITDA margin",
+          "unit": "ratio",
+          "raw_values": [
+            "31%",
+            "22%",
+            "30%",
+            "30%"
+          ],
+          "values": [
+            0.31,
+            0.22,
+            0.3,
+            0.3
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "Net income attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "4,277",
+            "4,281",
+            "2,499",
+            "363"
+          ],
+          "values": [
+            4277,
+            4281,
+            2499,
+            363
+          ],
+          "source_line": 30
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "480",
+            "664",
+            "691",
+            "101"
+          ],
+          "values": [
+            480,
+            664,
+            691,
+            101
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Add: (Gain)/loss from fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "(526)",
+            "(1,673)",
+            "876",
+            "127"
+          ],
+          "values": [
+            -526,
+            -1673,
+            876,
+            127
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Add: Tax effects on fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "(43)",
+            "212",
+            "(161)",
+            "(23)"
+          ],
+          "values": [
+            -43,
+            212,
+            -161,
+            -23
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Non-GAAP net income attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "4,188",
+            "3,484",
+            "3,905",
+            "568"
+          ],
+          "values": [
+            4188,
+            3484,
+            3905,
+            568
+          ],
+          "source_line": 42
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted-non GAAP",
+          "unit": "shares",
+          "raw_values": [
+            "702,144,923",
+            "700,452,261",
+            "681,679,206",
+            "681,679,206"
+          ],
+          "values": [
+            702144923,
+            700452261,
+            681679206,
+            681679206
+          ],
+          "source_line": 46
+        },
+        {
+          "label": "Non-GAAP Diluted income per share",
+          "unit": "per_share",
+          "raw_values": [
+            "5.96",
+            "4.97",
+            "5.73",
+            "0.83"
+          ],
+          "values": [
+            5.96,
+            4.97,
+            5.73,
+            0.83
+          ],
+          "source_line": 47
+        },
+        {
+          "label": "Non-GAAP Diluted income per ADS",
+          "unit": "per_share",
+          "raw_values": [
+            "5.96",
+            "4.97",
+            "5.73",
+            "0.83"
+          ],
+          "values": [
+            5.96,
+            4.97,
+            5.73,
+            0.83
+          ],
+          "source_line": 48
+        }
+      ]
+    },
+    {
+      "id": "q2_p7",
+      "source": "q2",
+      "page": 7,
+      "kind": "balance_assets",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Cash, cash equivalents and restricted cash",
+          "unit": "million",
+          "raw_values": [
+            "46,451",
+            "56,016",
+            "8,256"
+          ],
+          "values": [
+            46451,
+            56016,
+            8256
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Short-term investments",
+          "unit": "million",
+          "raw_values": [
+            "32,007",
+            "23,499",
+            "3,463"
+          ],
+          "values": [
+            32007,
+            23499,
+            3463
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Accounts receivable, net",
+          "unit": "million",
+          "raw_values": [
+            "15,241",
+            "17,053",
+            "2,513"
+          ],
+          "values": [
+            15241,
+            17053,
+            2513
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Prepayments and other current assets",
+          "unit": "million",
+          "raw_values": [
+            "27,351",
+            "25,945",
+            "3,824"
+          ],
+          "values": [
+            27351,
+            25945,
+            3824
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Total current assets",
+          "unit": "million",
+          "raw_values": [
+            "121,050",
+            "122,513",
+            "18,056"
+          ],
+          "values": [
+            121050,
+            122513,
+            18056
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Property, equipment and software",
+          "unit": "million",
+          "raw_values": [
+            "5,445",
+            "5,767",
+            "850"
+          ],
+          "values": [
+            5445,
+            5767,
+            850
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Intangible assets and land use rights",
+          "unit": "million",
+          "raw_values": [
+            "13,013",
+            "12,947",
+            "1,908"
+          ],
+          "values": [
+            13013,
+            12947,
+            1908
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Right-of-use asset",
+          "unit": "million",
+          "raw_values": [
+            "881",
+            "854",
+            "126"
+          ],
+          "values": [
+            881,
+            854,
+            126
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Investments (Includes held to maturity time deposit and financial products of RMB27,302 million and RMB21,001 million as of December 31, 2025 and June 30, 2026, respectively)",
+          "unit": "million",
+          "raw_values": [
+            "61,375",
+            "51,361",
+            "7,570"
+          ],
+          "values": [
+            61375,
+            51361,
+            7570
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Goodwill",
+          "unit": "million",
+          "raw_values": [
+            "62,268",
+            "62,196",
+            "9,167"
+          ],
+          "values": [
+            62268,
+            62196,
+            9167
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Other long-term assets",
+          "unit": "million",
+          "raw_values": [
+            "600",
+            "517",
+            "76"
+          ],
+          "values": [
+            600,
+            517,
+            76
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Deferred tax asset",
+          "unit": "million",
+          "raw_values": [
+            "2,755",
+            "2,934",
+            "432"
+          ],
+          "values": [
+            2755,
+            2934,
+            432
+          ],
+          "source_line": 35
+        },
+        {
+          "label": "Total assets",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "259,089",
+            "38,185"
+          ],
+          "values": [
+            267387,
+            259089,
+            38185
+          ],
+          "source_line": 39
+        }
+      ]
+    },
+    {
+      "id": "q2_p8",
+      "source": "q2",
+      "page": 8,
+      "kind": "balance_liabilities_equity",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Short-term debt and current portion of long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "19,335",
+            "25,767",
+            "3,798"
+          ],
+          "values": [
+            19335,
+            25767,
+            3798
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Accounts payable",
+          "unit": "million",
+          "raw_values": [
+            "19,150",
+            "19,958",
+            "2,941"
+          ],
+          "values": [
+            19150,
+            19958,
+            2941
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Advances from customers",
+          "unit": "million",
+          "raw_values": [
+            "18,185",
+            "20,861",
+            "3,075"
+          ],
+          "values": [
+            18185,
+            20861,
+            3075
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Other current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "21,499",
+            "25,750",
+            "3,794"
+          ],
+          "values": [
+            21499,
+            25750,
+            3794
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Total current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "78,169",
+            "92,336",
+            "13,608"
+          ],
+          "values": [
+            78169,
+            92336,
+            13608
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Deferred tax liability",
+          "unit": "million",
+          "raw_values": [
+            "3,949",
+            "4,233",
+            "624"
+          ],
+          "values": [
+            3949,
+            4233,
+            624
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "11,430",
+            "630",
+            "93"
+          ],
+          "values": [
+            11430,
+            630,
+            93
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Long-term lease liability",
+          "unit": "million",
+          "raw_values": [
+            "585",
+            "567",
+            "84"
+          ],
+          "values": [
+            585,
+            567,
+            84
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "Other long-term liabilities",
+          "unit": "million",
+          "raw_values": [
+            "654",
+            "519",
+            "76"
+          ],
+          "values": [
+            654,
+            519,
+            76
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Total liabilities",
+          "unit": "million",
+          "raw_values": [
+            "94,787",
+            "98,285",
+            "14,485"
+          ],
+          "values": [
+            94787,
+            98285,
+            14485
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "MEZZANINE EQUITY",
+          "unit": "million",
+          "raw_values": [
+            "131",
+            "140",
+            "21"
+          ],
+          "values": [
+            131,
+            140,
+            21
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Total Trip.com Group Limited shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "170,818",
+            "159,049",
+            "23,441"
+          ],
+          "values": [
+            170818,
+            159049,
+            23441
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "1,651",
+            "1,615",
+            "238"
+          ],
+          "values": [
+            1651,
+            1615,
+            238
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Total shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "172,469",
+            "160,664",
+            "23,679"
+          ],
+          "values": [
+            172469,
+            160664,
+            23679
+          ],
+          "source_line": 40
+        },
+        {
+          "label": "Total liabilities, mezzanine equity and shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "259,089",
+            "38,185"
+          ],
+          "values": [
+            267387,
+            259089,
+            38185
+          ],
+          "source_line": 45
+        }
+      ]
+    },
+    {
+      "id": "q2_p9",
+      "source": "q2",
+      "page": 9,
+      "kind": "income",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "USD",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "USD",
+          "duration": "six_months"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Accommodation reservation",
+          "unit": "million",
+          "raw_values": [
+            "6,225",
+            "6,510",
+            "6,576",
+            "969",
+            "11,766",
+            "13,086",
+            "1,929"
+          ],
+          "values": [
+            6225,
+            6510,
+            6576,
+            969,
+            11766,
+            13086,
+            1929
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Transportation ticketing",
+          "unit": "million",
+          "raw_values": [
+            "5,397",
+            "6,050",
+            "5,350",
+            "788",
+            "10,815",
+            "11,400",
+            "1,680"
+          ],
+          "values": [
+            5397,
+            6050,
+            5350,
+            788,
+            10815,
+            11400,
+            1680
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Packaged-tour",
+          "unit": "million",
+          "raw_values": [
+            "1,079",
+            "1,130",
+            "1,161",
+            "171",
+            "2,026",
+            "2,291",
+            "338"
+          ],
+          "values": [
+            1079,
+            1130,
+            1161,
+            171,
+            2026,
+            2291,
+            338
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Corporate travel",
+          "unit": "million",
+          "raw_values": [
+            "692",
+            "690",
+            "771",
+            "114",
+            "1,265",
+            "1,461",
+            "215"
+          ],
+          "values": [
+            692,
+            690,
+            771,
+            114,
+            1265,
+            1461,
+            215
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Others",
+          "unit": "million",
+          "raw_values": [
+            "1,450",
+            "1,828",
+            "1,805",
+            "266",
+            "2,801",
+            "3,633",
+            "535"
+          ],
+          "values": [
+            1450,
+            1828,
+            1805,
+            266,
+            2801,
+            3633,
+            535
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Total net revenues",
+          "unit": "million",
+          "raw_values": [
+            "14,843",
+            "16,208",
+            "15,663",
+            "2,308",
+            "28,673",
+            "31,871",
+            "4,697"
+          ],
+          "values": [
+            14843,
+            16208,
+            15663,
+            2308,
+            28673,
+            31871,
+            4697
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Cost of revenue",
+          "unit": "million",
+          "raw_values": [
+            "(2,818)",
+            "(3,330)",
+            "(3,160)",
+            "(466)",
+            "(5,523)",
+            "(6,490)",
+            "(956)"
+          ],
+          "values": [
+            -2818,
+            -3330,
+            -3160,
+            -466,
+            -5523,
+            -6490,
+            -956
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Product development *",
+          "unit": "million",
+          "raw_values": [
+            "(3,500)",
+            "(4,062)",
+            "(3,792)",
+            "(559)",
+            "(7,025)",
+            "(7,854)",
+            "(1,158)"
+          ],
+          "values": [
+            -3500,
+            -4062,
+            -3792,
+            -559,
+            -7025,
+            -7854,
+            -1158
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Sales and marketing *",
+          "unit": "million",
+          "raw_values": [
+            "(3,326)",
+            "(3,747)",
+            "(3,841)",
+            "(566)",
+            "(6,325)",
+            "(7,588)",
+            "(1,118)"
+          ],
+          "values": [
+            -3326,
+            -3747,
+            -3841,
+            -566,
+            -6325,
+            -7588,
+            -1118
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "General and administrative *",
+          "unit": "million",
+          "raw_values": [
+            "(1,097)",
+            "(1,124)",
+            "(6,332)",
+            "(933)",
+            "(2,135)",
+            "(7,456)",
+            "(1,099)"
+          ],
+          "values": [
+            -1097,
+            -1124,
+            -6332,
+            -933,
+            -2135,
+            -7456,
+            -1099
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "Income/(loss) from operations",
+          "unit": "million",
+          "raw_values": [
+            "4,102",
+            "3,945",
+            "(1,462)",
+            "(216)",
+            "7,665",
+            "2,483",
+            "366"
+          ],
+          "values": [
+            4102,
+            3945,
+            -1462,
+            -216,
+            7665,
+            2483,
+            366
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Interest income",
+          "unit": "million",
+          "raw_values": [
+            "609",
+            "563",
+            "562",
+            "83",
+            "1,249",
+            "1,125",
+            "166"
+          ],
+          "values": [
+            609,
+            563,
+            562,
+            83,
+            1249,
+            1125,
+            166
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "(265)",
+            "(115)",
+            "(117)",
+            "(17)",
+            "(551)",
+            "(232)",
+            "(34)"
+          ],
+          "values": [
+            -265,
+            -115,
+            -117,
+            -17,
+            -551,
+            -232,
+            -34
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "Other income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "1,114",
+            "176",
+            "(1,199)",
+            "(177)",
+            "2,251",
+            "(1,023)",
+            "(151)"
+          ],
+          "values": [
+            1114,
+            176,
+            -1199,
+            -177,
+            2251,
+            -1023,
+            -151
+          ],
+          "source_line": 29
+        },
+        {
+          "label": "Income/(loss) before income tax expense and equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "5,560",
+            "4,569",
+            "(2,216)",
+            "(327)",
+            "10,614",
+            "2,353",
+            "347"
+          ],
+          "values": [
+            5560,
+            4569,
+            -2216,
+            -327,
+            10614,
+            2353,
+            347
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "(998)",
+            "(893)",
+            "(799)",
+            "(118)",
+            "(1,636)",
+            "(1,692)",
+            "(249)"
+          ],
+          "values": [
+            -998,
+            -893,
+            -799,
+            -118,
+            -1636,
+            -1692,
+            -249
+          ],
+          "source_line": 35
+        },
+        {
+          "label": "Equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "318",
+            "(1,151)",
+            "570",
+            "84",
+            "216",
+            "(581)",
+            "(86)"
+          ],
+          "values": [
+            318,
+            -1151,
+            570,
+            84,
+            216,
+            -581,
+            -86
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "4,880",
+            "2,525",
+            "(2,445)",
+            "(361)",
+            "9,194",
+            "80",
+            "12"
+          ],
+          "values": [
+            4880,
+            2525,
+            -2445,
+            -361,
+            9194,
+            80,
+            12
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Net income attributable to non-controlling interests and mezzanine classified non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "(28)",
+            "(19)",
+            "(2)",
+            "(0)",
+            "(65)",
+            "(21)",
+            "(3)"
+          ],
+          "values": [
+            -28,
+            -19,
+            -2,
+            0,
+            -65,
+            -21,
+            -3
+          ],
+          "source_line": 43
+        },
+        {
+          "label": "Accretion to redemption value of redeemable non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "(6)",
+            "(7)",
+            "(11)",
+            "(2)",
+            "(6)",
+            "(18)",
+            "(3)"
+          ],
+          "values": [
+            -6,
+            -7,
+            -11,
+            -2,
+            -6,
+            -18,
+            -3
+          ],
+          "source_line": 46
+        },
+        {
+          "label": "Net income/(loss) attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "4,846",
+            "2,499",
+            "(2,458)",
+            "(363)",
+            "9,123",
+            "41",
+            "6"
+          ],
+          "values": [
+            4846,
+            2499,
+            -2458,
+            -363,
+            9123,
+            41,
+            6
+          ],
+          "source_line": 49
+        }
+      ]
+    },
+    {
+      "id": "q2_p10",
+      "source": "q2",
+      "page": 10,
+      "kind": "per_share_and_sbc",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "USD",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "USD",
+          "duration": "six_months"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Earnings per ordinary share — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "7.34",
+            "3.85",
+            "(3.89)",
+            "(0.57)",
+            "13.82",
+            "0.06",
+            "0.01"
+          ],
+          "values": [
+            7.34,
+            3.85,
+            -3.89,
+            -0.57,
+            13.82,
+            0.06,
+            0.01
+          ],
+          "source_line": 8
+        },
+        {
+          "label": "Earnings per ordinary share — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "6.97",
+            "3.67",
+            "(3.89)",
+            "(0.57)",
+            "13.05",
+            "0.06",
+            "0.01"
+          ],
+          "values": [
+            6.97,
+            3.67,
+            -3.89,
+            -0.57,
+            13.05,
+            0.06,
+            0.01
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Earnings per ADS — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "7.34",
+            "3.85",
+            "(3.89)",
+            "(0.57)",
+            "13.82",
+            "0.06",
+            "0.01"
+          ],
+          "values": [
+            7.34,
+            3.85,
+            -3.89,
+            -0.57,
+            13.82,
+            0.06,
+            0.01
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Earnings per ADS — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "6.97",
+            "3.67",
+            "(3.89)",
+            "(0.57)",
+            "13.05",
+            "0.06",
+            "0.01"
+          ],
+          "values": [
+            6.97,
+            3.67,
+            -3.89,
+            -0.57,
+            13.05,
+            0.06,
+            0.01
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Basic",
+          "unit": "shares",
+          "raw_values": [
+            "659,916,799",
+            "648,991,284",
+            "632,330,255",
+            "632,330,255",
+            "660,060,247",
+            "640,617,168",
+            "640,617,168"
+          ],
+          "values": [
+            659916799,
+            648991284,
+            632330255,
+            632330255,
+            660060247,
+            640617168,
+            640617168
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted",
+          "unit": "shares",
+          "raw_values": [
+            "695,705,348",
+            "681,679,206",
+            "632,330,255",
+            "632,330,255",
+            "698,925,198",
+            "640,617,168",
+            "640,617,168"
+          ],
+          "values": [
+            695705348,
+            681679206,
+            632330255,
+            632330255,
+            698925198,
+            640617168,
+            640617168
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Product development",
+          "unit": "million",
+          "raw_values": [
+            "258",
+            "363",
+            "337",
+            "50",
+            "478",
+            "700",
+            "103"
+          ],
+          "values": [
+            258,
+            363,
+            337,
+            50,
+            478,
+            700,
+            103
+          ],
+          "source_line": 22,
+          "section": "share_based_compensation_in_expenses"
+        },
+        {
+          "label": "Sales and marketing",
+          "unit": "million",
+          "raw_values": [
+            "53",
+            "66",
+            "68",
+            "10",
+            "94",
+            "134",
+            "20"
+          ],
+          "values": [
+            53,
+            66,
+            68,
+            10,
+            94,
+            134,
+            20
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "General and administrative",
+          "unit": "million",
+          "raw_values": [
+            "255",
+            "262",
+            "242",
+            "36",
+            "474",
+            "504",
+            "74"
+          ],
+          "values": [
+            255,
+            262,
+            242,
+            36,
+            474,
+            504,
+            74
+          ],
+          "source_line": 24
+        }
+      ]
+    },
+    {
+      "id": "q2_p11",
+      "source": "q2",
+      "page": 11,
+      "kind": "non_gaap_reconciliation",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "USD",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "USD",
+          "duration": "six_months"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "4,880",
+            "2,525",
+            "(2,445)",
+            "(361)",
+            "9,194",
+            "80",
+            "12"
+          ],
+          "values": [
+            4880,
+            2525,
+            -2445,
+            -361,
+            9194,
+            80,
+            12
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Less: Interest income",
+          "unit": "million",
+          "raw_values": [
+            "(609)",
+            "(563)",
+            "(562)",
+            "(83)",
+            "(1,249)",
+            "(1,125)",
+            "(166)"
+          ],
+          "values": [
+            -609,
+            -563,
+            -562,
+            -83,
+            -1249,
+            -1125,
+            -166
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Add: Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "265",
+            "115",
+            "117",
+            "17",
+            "551",
+            "232",
+            "34"
+          ],
+          "values": [
+            265,
+            115,
+            117,
+            17,
+            551,
+            232,
+            34
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Less: Other (income)/loss",
+          "unit": "million",
+          "raw_values": [
+            "(1,114)",
+            "(176)",
+            "1,199",
+            "177",
+            "(2,251)",
+            "1,023",
+            "151"
+          ],
+          "values": [
+            -1114,
+            -176,
+            1199,
+            177,
+            -2251,
+            1023,
+            151
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Add: Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "998",
+            "893",
+            "799",
+            "118",
+            "1,636",
+            "1,692",
+            "249"
+          ],
+          "values": [
+            998,
+            893,
+            799,
+            118,
+            1636,
+            1692,
+            249
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Less: Equity in (income)/ loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "(318)",
+            "1,151",
+            "(570)",
+            "(84)",
+            "(216)",
+            "581",
+            "86"
+          ],
+          "values": [
+            -318,
+            1151,
+            -570,
+            -84,
+            -216,
+            581,
+            86
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Income/(loss) from operations",
+          "unit": "million",
+          "raw_values": [
+            "4,102",
+            "3,945",
+            "(1,462)",
+            "(216)",
+            "7,665",
+            "2,483",
+            "366"
+          ],
+          "values": [
+            4102,
+            3945,
+            -1462,
+            -216,
+            7665,
+            2483,
+            366
+          ],
+          "source_line": 19
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "566",
+            "691",
+            "647",
+            "96",
+            "1,046",
+            "1,338",
+            "197"
+          ],
+          "values": [
+            566,
+            691,
+            647,
+            96,
+            1046,
+            1338,
+            197
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Add: Depreciation and amortization",
+          "unit": "million",
+          "raw_values": [
+            "212",
+            "194",
+            "200",
+            "30",
+            "416",
+            "394",
+            "58"
+          ],
+          "values": [
+            212,
+            194,
+            200,
+            30,
+            416,
+            394,
+            58
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Add: Anti-monopoly penalty by the State Administration for Market Regulation of the People’s Republic of China",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "5,180",
+            "763",
+            "—",
+            "5,180",
+            "763"
+          ],
+          "values": [
+            null,
+            null,
+            5180,
+            763,
+            null,
+            5180,
+            763
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Adjusted EBITDA",
+          "unit": "million",
+          "raw_values": [
+            "4,880",
+            "4,830",
+            "4,565",
+            "673",
+            "9,127",
+            "9,395",
+            "1,384"
+          ],
+          "values": [
+            4880,
+            4830,
+            4565,
+            673,
+            9127,
+            9395,
+            1384
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "Adjusted EBITDA margin",
+          "unit": "ratio",
+          "raw_values": [
+            "33%",
+            "30%",
+            "29%",
+            "29%",
+            "32%",
+            "29%",
+            "29%"
+          ],
+          "values": [
+            0.33,
+            0.3,
+            0.29,
+            0.29,
+            0.32,
+            0.29,
+            0.29
+          ],
+          "source_line": 29
+        },
+        {
+          "label": "Net income/(loss) attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "4,846",
+            "2,499",
+            "(2,458)",
+            "(363)",
+            "9,123",
+            "41",
+            "6"
+          ],
+          "values": [
+            4846,
+            2499,
+            -2458,
+            -363,
+            9123,
+            41,
+            6
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "566",
+            "691",
+            "647",
+            "96",
+            "1,046",
+            "1,338",
+            "197"
+          ],
+          "values": [
+            566,
+            691,
+            647,
+            96,
+            1046,
+            1338,
+            197
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Add: Anti-monopoly penalty by the State Administration for Market Regulation of the People’s Republic of China",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "5,180",
+            "763",
+            "—",
+            "5,180",
+            "763"
+          ],
+          "values": [
+            null,
+            null,
+            5180,
+            763,
+            null,
+            5180,
+            763
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Less: (Gain)/loss from fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "(447)",
+            "876",
+            "1,454",
+            "214",
+            "(973)",
+            "2,330",
+            "343"
+          ],
+          "values": [
+            -447,
+            876,
+            1454,
+            214,
+            -973,
+            2330,
+            343
+          ],
+          "source_line": 41
+        },
+        {
+          "label": "Add: Tax effects on fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "46",
+            "(161)",
+            "(25)",
+            "(4)",
+            "3",
+            "(186)",
+            "(27)"
+          ],
+          "values": [
+            46,
+            -161,
+            -25,
+            -4,
+            3,
+            -186,
+            -27
+          ],
+          "source_line": 45
+        },
+        {
+          "label": "Non-GAAP net income attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "5,011",
+            "3,905",
+            "4,798",
+            "706",
+            "9,199",
+            "8,703",
+            "1,282"
+          ],
+          "values": [
+            5011,
+            3905,
+            4798,
+            706,
+            9199,
+            8703,
+            1282
+          ],
+          "source_line": 49
+        }
+      ]
+    },
+    {
+      "id": "q2_p12",
+      "source": "q2",
+      "page": 12,
+      "kind": "non_gaap_per_share",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q1",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "USD",
+          "duration": "quarter"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months"
+        },
+        {
+          "period": "2026H1",
+          "currency": "USD",
+          "duration": "six_months"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted-non GAAP",
+          "unit": "shares",
+          "raw_values": [
+            "695,705,348",
+            "681,679,206",
+            "659,356,092",
+            "659,356,092",
+            "698,925,198",
+            "670,474,048",
+            "670,474,048"
+          ],
+          "values": [
+            695705348,
+            681679206,
+            659356092,
+            659356092,
+            698925198,
+            670474048,
+            670474048
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Non-GAAP Diluted income per share",
+          "unit": "per_share",
+          "raw_values": [
+            "7.20",
+            "5.73",
+            "7.27",
+            "1.07",
+            "13.16",
+            "12.98",
+            "1.91"
+          ],
+          "values": [
+            7.2,
+            5.73,
+            7.27,
+            1.07,
+            13.16,
+            12.98,
+            1.91
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Non-GAAP Diluted income per ADS",
+          "unit": "per_share",
+          "raw_values": [
+            "7.20",
+            "5.73",
+            "7.27",
+            "1.07",
+            "13.16",
+            "12.98",
+            "1.91"
+          ],
+          "values": [
+            7.2,
+            5.73,
+            7.27,
+            1.07,
+            13.16,
+            12.98,
+            1.91
+          ],
+          "source_line": 13
+        }
+      ]
+    },
+    {
+      "id": "q2_p14",
+      "source": "q2",
+      "page": 14,
+      "kind": "usgaap_ifrs_income",
+      "basis": "US_GAAP_to_IFRS",
+      "columns": [
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "US_GAAP"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "share_based_compensation"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "leases"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "equity_securities_without_readily_determinable_fair_values"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "equity_method_investments"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "available_for_sale_debt_investments"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "convertible_senior_notes"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "software"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "business_combinations"
+        },
+        {
+          "period": "2026H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "IFRS"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Product development",
+          "unit": "million",
+          "raw_values": [
+            "(7,854)",
+            "(76)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(7,930)"
+          ],
+          "values": [
+            -7854,
+            -76,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -7930
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Sales and marketing",
+          "unit": "million",
+          "raw_values": [
+            "(7,588)",
+            "(12)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(7,600)"
+          ],
+          "values": [
+            -7588,
+            -12,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -7600
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "General and administrative",
+          "unit": "million",
+          "raw_values": [
+            "(7,456)",
+            "(55)",
+            "1",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(7,510)"
+          ],
+          "values": [
+            -7456,
+            -55,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -7510
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Income from operations",
+          "unit": "million",
+          "raw_values": [
+            "2,483",
+            "(143)",
+            "1",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "2,341"
+          ],
+          "values": [
+            2483,
+            -143,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2341
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "(232)",
+            "—",
+            "(18)",
+            "—",
+            "—",
+            "—",
+            "64",
+            "—",
+            "7",
+            "(179)"
+          ],
+          "values": [
+            -232,
+            null,
+            -18,
+            null,
+            null,
+            null,
+            64,
+            null,
+            7,
+            -179
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Fair value changes on investments measured at fair value through profit or loss",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "3",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "3"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            3,
+            null,
+            null,
+            null,
+            null,
+            null,
+            3
+          ],
+          "source_line": 29
+        },
+        {
+          "label": "Fair value changes of convertible senior notes",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "2,602",
+            "—",
+            "—",
+            "2,602"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2602,
+            null,
+            null,
+            2602
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Income/(loss) before income tax expense and equity in loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "2,353",
+            "(143)",
+            "(17)",
+            "3",
+            "—",
+            "—",
+            "2,666",
+            "—",
+            "7",
+            "4,869"
+          ],
+          "values": [
+            2353,
+            -143,
+            -17,
+            3,
+            null,
+            null,
+            2666,
+            null,
+            7,
+            4869
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "(1,692)",
+            "—",
+            "—",
+            "(0)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(1,692)"
+          ],
+          "values": [
+            -1692,
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -1692
+          ],
+          "source_line": 41
+        },
+        {
+          "label": "Equity in loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "(581)",
+            "—",
+            "—",
+            "—",
+            "(21)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(602)"
+          ],
+          "values": [
+            -581,
+            null,
+            null,
+            null,
+            -21,
+            null,
+            null,
+            null,
+            null,
+            -602
+          ],
+          "source_line": 42
+        },
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "80",
+            "(143)",
+            "(17)",
+            "3",
+            "(21)",
+            "—",
+            "2,666",
+            "—",
+            "7",
+            "2,575"
+          ],
+          "values": [
+            80,
+            -143,
+            -17,
+            3,
+            -21,
+            null,
+            2666,
+            null,
+            7,
+            2575
+          ],
+          "source_line": 46
+        }
+      ]
+    },
+    {
+      "id": "q2_p15",
+      "source": "q2",
+      "page": 15,
+      "kind": "usgaap_ifrs_income",
+      "basis": "US_GAAP_to_IFRS",
+      "columns": [
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "US_GAAP"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "share_based_compensation"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "leases"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "equity_securities_without_readily_determinable_fair_values"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "equity_method_investments"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "available_for_sale_debt_investments"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "convertible_senior_notes"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "software"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "business_combinations"
+        },
+        {
+          "period": "2025H1",
+          "currency": "RMB",
+          "duration": "six_months",
+          "role": "IFRS"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Product development",
+          "unit": "million",
+          "raw_values": [
+            "(7,025)",
+            "(81)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(7,106)"
+          ],
+          "values": [
+            -7025,
+            -81,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -7106
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Sales and marketing",
+          "unit": "million",
+          "raw_values": [
+            "(6,325)",
+            "(15)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(6,340)"
+          ],
+          "values": [
+            -6325,
+            -15,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -6340
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "General and administrative",
+          "unit": "million",
+          "raw_values": [
+            "(2,135)",
+            "(81)",
+            "21",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(2,195)"
+          ],
+          "values": [
+            -2135,
+            -81,
+            21,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -2195
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Income from operations",
+          "unit": "million",
+          "raw_values": [
+            "7,665",
+            "(177)",
+            "21",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "7,509"
+          ],
+          "values": [
+            7665,
+            -177,
+            21,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            7509
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "(551)",
+            "—",
+            "(16)",
+            "—",
+            "—",
+            "—",
+            "67",
+            "—",
+            "—",
+            "(500)"
+          ],
+          "values": [
+            -551,
+            null,
+            -16,
+            null,
+            null,
+            null,
+            67,
+            null,
+            null,
+            -500
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Fair value changes on investments measured at fair value through profit or loss",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "9",
+            "—",
+            "37",
+            "—",
+            "—",
+            "—",
+            "46"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            9,
+            null,
+            37,
+            null,
+            null,
+            null,
+            46
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Fair value changes of convertible senior notes",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "1,284",
+            "—",
+            "—",
+            "1,284"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1284,
+            null,
+            null,
+            1284
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Income/(loss) before income tax expense and equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "10,614",
+            "(177)",
+            "5",
+            "9",
+            "—",
+            "37",
+            "1,351",
+            "—",
+            "—",
+            "11,839"
+          ],
+          "values": [
+            10614,
+            -177,
+            5,
+            9,
+            null,
+            37,
+            1351,
+            null,
+            null,
+            11839
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "(1,636)",
+            "—",
+            "—",
+            "(1)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(1,637)"
+          ],
+          "values": [
+            -1636,
+            null,
+            null,
+            -1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -1637
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "216",
+            "—",
+            "—",
+            "—",
+            "(1)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "215"
+          ],
+          "values": [
+            216,
+            null,
+            null,
+            null,
+            -1,
+            null,
+            null,
+            null,
+            null,
+            215
+          ],
+          "source_line": 35
+        },
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "9,194",
+            "(177)",
+            "5",
+            "8",
+            "(1)",
+            "37",
+            "1,351",
+            "—",
+            "—",
+            "10,417"
+          ],
+          "values": [
+            9194,
+            -177,
+            5,
+            8,
+            -1,
+            37,
+            1351,
+            null,
+            null,
+            10417
+          ],
+          "source_line": 38
+        }
+      ]
+    },
+    {
+      "id": "q2_p16",
+      "source": "q2",
+      "page": 16,
+      "kind": "usgaap_ifrs_balance",
+      "basis": "US_GAAP_to_IFRS",
+      "columns": [
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "US_GAAP"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "share_based_compensation"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "leases"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "equity_securities_without_readily_determinable_fair_values"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "equity_method_investments"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "available_for_sale_debt_investments"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "convertible_senior_notes"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "software"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "business_combinations"
+        },
+        {
+          "period": "2026-06-30",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "IFRS"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Intangible assets and land use rights",
+          "unit": "million",
+          "raw_values": [
+            "12,947",
+            "—",
+            "(149)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "202",
+            "—",
+            "13,000"
+          ],
+          "values": [
+            12947,
+            null,
+            -149,
+            null,
+            null,
+            null,
+            null,
+            202,
+            null,
+            13000
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Property, equipment and software",
+          "unit": "million",
+          "raw_values": [
+            "5,767",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(202)",
+            "—",
+            "5,565"
+          ],
+          "values": [
+            5767,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -202,
+            null,
+            5565
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Investments",
+          "unit": "million",
+          "raw_values": [
+            "51,361",
+            "—",
+            "—",
+            "(332)",
+            "248",
+            "(1,402)",
+            "—",
+            "—",
+            "—",
+            "49,875"
+          ],
+          "values": [
+            51361,
+            null,
+            null,
+            -332,
+            248,
+            -1402,
+            null,
+            null,
+            null,
+            49875
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Investments measured at fair value through profit or loss",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "431",
+            "—",
+            "1,402",
+            "—",
+            "—",
+            "—",
+            "1,833"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            431,
+            null,
+            1402,
+            null,
+            null,
+            null,
+            1833
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Goodwill",
+          "unit": "million",
+          "raw_values": [
+            "62,196",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(213)",
+            "61,983"
+          ],
+          "values": [
+            62196,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -213,
+            61983
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Right-of-use assets",
+          "unit": "million",
+          "raw_values": [
+            "854",
+            "—",
+            "35",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "889"
+          ],
+          "values": [
+            854,
+            null,
+            35,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            889
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Total assets",
+          "unit": "million",
+          "raw_values": [
+            "259,089",
+            "—",
+            "(114)",
+            "99",
+            "248",
+            "—",
+            "—",
+            "—",
+            "(213)",
+            "259,109"
+          ],
+          "values": [
+            259089,
+            null,
+            -114,
+            99,
+            248,
+            null,
+            null,
+            null,
+            -213,
+            259109
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Short-term debt and current portion of long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "25,767",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(88)",
+            "—",
+            "—",
+            "25,679"
+          ],
+          "values": [
+            25767,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -88,
+            null,
+            null,
+            25679
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Other payables and accruals",
+          "unit": "million",
+          "raw_values": [
+            "25,750",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(5)",
+            "—",
+            "—",
+            "25,745"
+          ],
+          "values": [
+            25750,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -5,
+            null,
+            null,
+            25745
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Deferred tax liabilities",
+          "unit": "million",
+          "raw_values": [
+            "4,233",
+            "—",
+            "—",
+            "12",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "4,245"
+          ],
+          "values": [
+            4233,
+            null,
+            null,
+            12,
+            null,
+            null,
+            null,
+            null,
+            null,
+            4245
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Total liabilities",
+          "unit": "million",
+          "raw_values": [
+            "98,285",
+            "—",
+            "—",
+            "12",
+            "—",
+            "—",
+            "(93)",
+            "—",
+            "—",
+            "98,204"
+          ],
+          "values": [
+            98285,
+            null,
+            null,
+            12,
+            null,
+            null,
+            -93,
+            null,
+            null,
+            98204
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Total equity",
+          "unit": "million",
+          "raw_values": [
+            "160,804",
+            "—",
+            "(114)",
+            "87",
+            "248",
+            "—",
+            "93",
+            "—",
+            "(213)",
+            "160,905"
+          ],
+          "values": [
+            160804,
+            null,
+            -114,
+            87,
+            248,
+            null,
+            93,
+            null,
+            -213,
+            160905
+          ],
+          "source_line": 41
+        }
+      ]
+    },
+    {
+      "id": "q2_p17",
+      "source": "q2",
+      "page": 17,
+      "kind": "usgaap_ifrs_balance",
+      "basis": "US_GAAP_to_IFRS",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "US_GAAP"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "share_based_compensation"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "leases"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "equity_securities_without_readily_determinable_fair_values"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "equity_method_investments"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "available_for_sale_debt_investments"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "convertible_senior_notes"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "software"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "business_combinations"
+        },
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant",
+          "role": "IFRS"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Intangible assets and Land use rights",
+          "unit": "million",
+          "raw_values": [
+            "13,013",
+            "—",
+            "(151)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "188",
+            "—",
+            "13,050"
+          ],
+          "values": [
+            13013,
+            null,
+            -151,
+            null,
+            null,
+            null,
+            null,
+            188,
+            null,
+            13050
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Property, equipment and software",
+          "unit": "million",
+          "raw_values": [
+            "5,445",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(188)",
+            "—",
+            "5,257"
+          ],
+          "values": [
+            5445,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -188,
+            null,
+            5257
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Investments",
+          "unit": "million",
+          "raw_values": [
+            "61,375",
+            "—",
+            "—",
+            "(338)",
+            "269",
+            "(970)",
+            "—",
+            "—",
+            "—",
+            "60,336"
+          ],
+          "values": [
+            61375,
+            null,
+            null,
+            -338,
+            269,
+            -970,
+            null,
+            null,
+            null,
+            60336
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Investments measured at fair value through profit or loss",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "—",
+            "—",
+            "435",
+            "—",
+            "970",
+            "—",
+            "—",
+            "—",
+            "1,405"
+          ],
+          "values": [
+            null,
+            null,
+            null,
+            435,
+            null,
+            970,
+            null,
+            null,
+            null,
+            1405
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Goodwill",
+          "unit": "million",
+          "raw_values": [
+            "62,268",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(213)",
+            "62,055"
+          ],
+          "values": [
+            62268,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -213,
+            62055
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Right-of-use assets",
+          "unit": "million",
+          "raw_values": [
+            "881",
+            "—",
+            "54",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "935"
+          ],
+          "values": [
+            881,
+            null,
+            54,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            935
+          ],
+          "source_line": 19
+        },
+        {
+          "label": "Total assets",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "—",
+            "(97)",
+            "97",
+            "269",
+            "—",
+            "—",
+            "—",
+            "(213)",
+            "267,443"
+          ],
+          "values": [
+            267387,
+            null,
+            -97,
+            97,
+            269,
+            null,
+            null,
+            null,
+            -213,
+            267443
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Other payables and accruals",
+          "unit": "million",
+          "raw_values": [
+            "9,897",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "(5)",
+            "—",
+            "—",
+            "9,892"
+          ],
+          "values": [
+            9897,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -5,
+            null,
+            null,
+            9892
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "11,430",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "2,584",
+            "—",
+            "—",
+            "14,014"
+          ],
+          "values": [
+            11430,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2584,
+            null,
+            null,
+            14014
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Deferred tax liabilities",
+          "unit": "million",
+          "raw_values": [
+            "3,949",
+            "—",
+            "—",
+            "12",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "3,961"
+          ],
+          "values": [
+            3949,
+            null,
+            null,
+            12,
+            null,
+            null,
+            null,
+            null,
+            null,
+            3961
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "Total liabilities",
+          "unit": "million",
+          "raw_values": [
+            "94,787",
+            "—",
+            "—",
+            "12",
+            "—",
+            "—",
+            "2,579",
+            "—",
+            "—",
+            "97,378"
+          ],
+          "values": [
+            94787,
+            null,
+            null,
+            12,
+            null,
+            null,
+            2579,
+            null,
+            null,
+            97378
+          ],
+          "source_line": 30
+        },
+        {
+          "label": "Total equity",
+          "unit": "million",
+          "raw_values": [
+            "172,600",
+            "—",
+            "(97)",
+            "85",
+            "269",
+            "—",
+            "(2,579)",
+            "—",
+            "(213)",
+            "170,065"
+          ],
+          "values": [
+            172600,
+            null,
+            -97,
+            85,
+            269,
+            null,
+            -2579,
+            null,
+            -213,
+            170065
+          ],
+          "source_line": 33
+        }
+      ]
+    },
+    {
+      "id": "q3_p8",
+      "source": "q3",
+      "page": 8,
+      "kind": "balance_assets",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-09-30",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-09-30",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Cash, cash equivalents and restricted cash",
+          "unit": "million",
+          "raw_values": [
+            "46,451",
+            "53,366",
+            "7,960"
+          ],
+          "values": [
+            46451,
+            53366,
+            7960
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Short-term investments",
+          "unit": "million",
+          "raw_values": [
+            "32,007",
+            "26,891",
+            "4,011"
+          ],
+          "values": [
+            32007,
+            26891,
+            4011
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Accounts receivable, net",
+          "unit": "million",
+          "raw_values": [
+            "15,241",
+            "19,342",
+            "2,885"
+          ],
+          "values": [
+            15241,
+            19342,
+            2885
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Prepayments and other current assets",
+          "unit": "million",
+          "raw_values": [
+            "27,351",
+            "27,497",
+            "4,101"
+          ],
+          "values": [
+            27351,
+            27497,
+            4101
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Total current assets",
+          "unit": "million",
+          "raw_values": [
+            "121,050",
+            "127,096",
+            "18,957"
+          ],
+          "values": [
+            121050,
+            127096,
+            18957
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Property, equipment and software",
+          "unit": "million",
+          "raw_values": [
+            "5,445",
+            "5,800",
+            "865"
+          ],
+          "values": [
+            5445,
+            5800,
+            865
+          ],
+          "source_line": 24
+        },
+        {
+          "label": "Intangible assets and land use rights",
+          "unit": "million",
+          "raw_values": [
+            "13,013",
+            "13,222",
+            "1,972"
+          ],
+          "values": [
+            13013,
+            13222,
+            1972
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Right-of-use asset",
+          "unit": "million",
+          "raw_values": [
+            "881",
+            "903",
+            "135"
+          ],
+          "values": [
+            881,
+            903,
+            135
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Investments (Includes held to maturity time deposit and financial products of RMB27,302 million and RMB18,903 million as of December 31, 2025 and September 30, 2026, respectively)",
+          "unit": "million",
+          "raw_values": [
+            "61,375",
+            "48,863",
+            "7,288"
+          ],
+          "values": [
+            61375,
+            48863,
+            7288
+          ],
+          "source_line": 30
+        },
+        {
+          "label": "Goodwill",
+          "unit": "million",
+          "raw_values": [
+            "62,268",
+            "62,571",
+            "9,333"
+          ],
+          "values": [
+            62268,
+            62571,
+            9333
+          ],
+          "source_line": 31
+        },
+        {
+          "label": "Other long-term assets",
+          "unit": "million",
+          "raw_values": [
+            "600",
+            "553",
+            "82"
+          ],
+          "values": [
+            600,
+            553,
+            82
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Deferred tax asset",
+          "unit": "million",
+          "raw_values": [
+            "2,755",
+            "2,911",
+            "434"
+          ],
+          "values": [
+            2755,
+            2911,
+            434
+          ],
+          "source_line": 33
+        },
+        {
+          "label": "Total assets",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "261,919",
+            "39,066"
+          ],
+          "values": [
+            267387,
+            261919,
+            39066
+          ],
+          "source_line": 37
+        }
+      ]
+    },
+    {
+      "id": "q3_p9",
+      "source": "q3",
+      "page": 9,
+      "kind": "balance_liabilities_equity",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025-12-31",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-09-30",
+          "currency": "RMB",
+          "duration": "instant"
+        },
+        {
+          "period": "2026-09-30",
+          "currency": "USD",
+          "duration": "instant"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Short-term debt and current portion of long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "19,335",
+            "30,566",
+            "4,559"
+          ],
+          "values": [
+            19335,
+            30566,
+            4559
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Accounts payable",
+          "unit": "million",
+          "raw_values": [
+            "19,150",
+            "21,371",
+            "3,188"
+          ],
+          "values": [
+            19150,
+            21371,
+            3188
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Advances from customers",
+          "unit": "million",
+          "raw_values": [
+            "18,185",
+            "23,794",
+            "3,549"
+          ],
+          "values": [
+            18185,
+            23794,
+            3549
+          ],
+          "source_line": 11
+        },
+        {
+          "label": "Other current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "21,499",
+            "21,140",
+            "3,153"
+          ],
+          "values": [
+            21499,
+            21140,
+            3153
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Total current liabilities",
+          "unit": "million",
+          "raw_values": [
+            "78,169",
+            "96,871",
+            "14,449"
+          ],
+          "values": [
+            78169,
+            96871,
+            14449
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Deferred tax liability",
+          "unit": "million",
+          "raw_values": [
+            "3,949",
+            "3,705",
+            "553"
+          ],
+          "values": [
+            3949,
+            3705,
+            553
+          ],
+          "source_line": 20
+        },
+        {
+          "label": "Long-term debt",
+          "unit": "million",
+          "raw_values": [
+            "11,430",
+            "67",
+            "10"
+          ],
+          "values": [
+            11430,
+            67,
+            10
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Long-term lease liability",
+          "unit": "million",
+          "raw_values": [
+            "585",
+            "629",
+            "94"
+          ],
+          "values": [
+            585,
+            629,
+            94
+          ],
+          "source_line": 22
+        },
+        {
+          "label": "Other long-term liabilities",
+          "unit": "million",
+          "raw_values": [
+            "654",
+            "492",
+            "73"
+          ],
+          "values": [
+            654,
+            492,
+            73
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "Total liabilities",
+          "unit": "million",
+          "raw_values": [
+            "94,787",
+            "101,764",
+            "15,179"
+          ],
+          "values": [
+            94787,
+            101764,
+            15179
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "MEZZANINE EQUITY",
+          "unit": "million",
+          "raw_values": [
+            "131",
+            "184",
+            "27"
+          ],
+          "values": [
+            131,
+            184,
+            27
+          ],
+          "source_line": 30
+        },
+        {
+          "label": "Total Trip.com Group Limited shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "170,818",
+            "158,289",
+            "23,609"
+          ],
+          "values": [
+            170818,
+            158289,
+            23609
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "1,651",
+            "1,682",
+            "251"
+          ],
+          "values": [
+            1651,
+            1682,
+            251
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Total shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "172,469",
+            "159,971",
+            "23,860"
+          ],
+          "values": [
+            172469,
+            159971,
+            23860
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Total liabilities, mezzanine equity and shareholders’ equity",
+          "unit": "million",
+          "raw_values": [
+            "267,387",
+            "261,919",
+            "39,066"
+          ],
+          "values": [
+            267387,
+            261919,
+            39066
+          ],
+          "source_line": 43
+        }
+      ]
+    },
+    {
+      "id": "q3_p10",
+      "source": "q3",
+      "page": 10,
+      "kind": "income",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Accommodation reservation",
+          "unit": "million",
+          "raw_values": [
+            "8,047",
+            "6,576",
+            "8,539",
+            "1,274"
+          ],
+          "values": [
+            8047,
+            6576,
+            8539,
+            1274
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Transportation ticketing",
+          "unit": "million",
+          "raw_values": [
+            "6,306",
+            "5,350",
+            "6,222",
+            "928"
+          ],
+          "values": [
+            6306,
+            5350,
+            6222,
+            928
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Packaged-tour",
+          "unit": "million",
+          "raw_values": [
+            "1,606",
+            "1,161",
+            "1,834",
+            "273"
+          ],
+          "values": [
+            1606,
+            1161,
+            1834,
+            273
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Corporate travel",
+          "unit": "million",
+          "raw_values": [
+            "756",
+            "771",
+            "822",
+            "123"
+          ],
+          "values": [
+            756,
+            771,
+            822,
+            123
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Others",
+          "unit": "million",
+          "raw_values": [
+            "1,623",
+            "1,805",
+            "1,836",
+            "274"
+          ],
+          "values": [
+            1623,
+            1805,
+            1836,
+            274
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Total net revenues",
+          "unit": "million",
+          "raw_values": [
+            "18,338",
+            "15,663",
+            "19,253",
+            "2,872"
+          ],
+          "values": [
+            18338,
+            15663,
+            19253,
+            2872
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Cost of revenue",
+          "unit": "million",
+          "raw_values": [
+            "(3,359)",
+            "(3,160)",
+            "(3,646)",
+            "(544)"
+          ],
+          "values": [
+            -3359,
+            -3160,
+            -3646,
+            -544
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Product development*",
+          "unit": "million",
+          "raw_values": [
+            "(4,083)",
+            "(3,792)",
+            "(4,234)",
+            "(632)"
+          ],
+          "values": [
+            -4083,
+            -3792,
+            -4234,
+            -632
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Sales and marketing*",
+          "unit": "million",
+          "raw_values": [
+            "(4,181)",
+            "(3,841)",
+            "(4,633)",
+            "(691)"
+          ],
+          "values": [
+            -4181,
+            -3841,
+            -4633,
+            -691
+          ],
+          "source_line": 27
+        },
+        {
+          "label": "General and administrative*",
+          "unit": "million",
+          "raw_values": [
+            "(1,141)",
+            "(6,332)",
+            "(1,240)",
+            "(185)"
+          ],
+          "values": [
+            -1141,
+            -6332,
+            -1240,
+            -185
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "Income/(loss) from operations",
+          "unit": "million",
+          "raw_values": [
+            "5,574",
+            "(1,462)",
+            "5,500",
+            "820"
+          ],
+          "values": [
+            5574,
+            -1462,
+            5500,
+            820
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Interest income",
+          "unit": "million",
+          "raw_values": [
+            "675",
+            "562",
+            "452",
+            "67"
+          ],
+          "values": [
+            675,
+            562,
+            452,
+            67
+          ],
+          "source_line": 36
+        },
+        {
+          "label": "Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "(183)",
+            "(117)",
+            "(93)",
+            "(14)"
+          ],
+          "values": [
+            -183,
+            -117,
+            -93,
+            -14
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Other income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "17,032",
+            "(1,199)",
+            "152",
+            "23"
+          ],
+          "values": [
+            17032,
+            -1199,
+            152,
+            23
+          ],
+          "source_line": 38
+        },
+        {
+          "label": "Income/(loss) before income tax expense and equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "23,098",
+            "(2,216)",
+            "6,011",
+            "896"
+          ],
+          "values": [
+            23098,
+            -2216,
+            6011,
+            896
+          ],
+          "source_line": 43
+        },
+        {
+          "label": "Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "(3,344)",
+            "(799)",
+            "(979)",
+            "(146)"
+          ],
+          "values": [
+            -3344,
+            -799,
+            -979,
+            -146
+          ],
+          "source_line": 47
+        },
+        {
+          "label": "Equity in income/(loss) of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "165",
+            "570",
+            "(170)",
+            "(25)"
+          ],
+          "values": [
+            165,
+            570,
+            -170,
+            -25
+          ],
+          "source_line": 48
+        },
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "19,919",
+            "(2,445)",
+            "4,862",
+            "725"
+          ],
+          "values": [
+            19919,
+            -2445,
+            4862,
+            725
+          ],
+          "source_line": 52
+        },
+        {
+          "label": "Net income attributable to non-controlling interests and mezzanine classified non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "(21)",
+            "(2)",
+            "(37)",
+            "(6)"
+          ],
+          "values": [
+            -21,
+            -2,
+            -37,
+            -6
+          ],
+          "source_line": 57
+        },
+        {
+          "label": "Accretion to redemption value of redeemable non-controlling interests",
+          "unit": "million",
+          "raw_values": [
+            "(8)",
+            "(11)",
+            "(1)",
+            "(0)"
+          ],
+          "values": [
+            -8,
+            -11,
+            -1,
+            0
+          ],
+          "source_line": 59
+        },
+        {
+          "label": "Net income/(loss) attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "19,890",
+            "(2,458)",
+            "4,824",
+            "719"
+          ],
+          "values": [
+            19890,
+            -2458,
+            4824,
+            719
+          ],
+          "source_line": 63
+        }
+      ]
+    },
+    {
+      "id": "q3_p11",
+      "source": "q3",
+      "page": 11,
+      "kind": "per_share_and_sbc",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Earnings per ordinary share — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "30.36",
+            "(3.89)",
+            "7.80",
+            "1.16"
+          ],
+          "values": [
+            30.36,
+            -3.89,
+            7.8,
+            1.16
+          ],
+          "source_line": 9
+        },
+        {
+          "label": "Earnings per ordinary share — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "28.61",
+            "(3.89)",
+            "7.54",
+            "1.12"
+          ],
+          "values": [
+            28.61,
+            -3.89,
+            7.54,
+            1.12
+          ],
+          "source_line": 10
+        },
+        {
+          "label": "Earnings per ADS — Basic",
+          "unit": "per_share",
+          "raw_values": [
+            "30.36",
+            "(3.89)",
+            "7.80",
+            "1.16"
+          ],
+          "values": [
+            30.36,
+            -3.89,
+            7.8,
+            1.16
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Earnings per ADS — Diluted",
+          "unit": "per_share",
+          "raw_values": [
+            "28.61",
+            "(3.89)",
+            "7.54",
+            "1.12"
+          ],
+          "values": [
+            28.61,
+            -3.89,
+            7.54,
+            1.12
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Basic",
+          "unit": "shares",
+          "raw_values": [
+            "655,036,191",
+            "632,330,255",
+            "618,375,290",
+            "618,375,290"
+          ],
+          "values": [
+            655036191,
+            632330255,
+            618375290,
+            618375290
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted",
+          "unit": "shares",
+          "raw_values": [
+            "695,035,857",
+            "632,330,255",
+            "639,927,928",
+            "639,927,928"
+          ],
+          "values": [
+            695035857,
+            632330255,
+            639927928,
+            639927928
+          ],
+          "source_line": 18
+        },
+        {
+          "label": "Product development",
+          "unit": "million",
+          "raw_values": [
+            "257",
+            "337",
+            "335",
+            "50"
+          ],
+          "values": [
+            257,
+            337,
+            335,
+            50
+          ],
+          "source_line": 22,
+          "section": "share_based_compensation_in_expenses"
+        },
+        {
+          "label": "Sales and marketing",
+          "unit": "million",
+          "raw_values": [
+            "55",
+            "68",
+            "68",
+            "10"
+          ],
+          "values": [
+            55,
+            68,
+            68,
+            10
+          ],
+          "source_line": 23
+        },
+        {
+          "label": "General and administrative",
+          "unit": "million",
+          "raw_values": [
+            "248",
+            "242",
+            "239",
+            "36"
+          ],
+          "values": [
+            248,
+            242,
+            239,
+            36
+          ],
+          "source_line": 24
+        }
+      ]
+    },
+    {
+      "id": "q3_p12",
+      "source": "q3",
+      "page": 12,
+      "kind": "non_gaap_reconciliation",
+      "basis": "US_GAAP",
+      "columns": [
+        {
+          "period": "2025Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q2",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "RMB",
+          "duration": "quarter"
+        },
+        {
+          "period": "2026Q3",
+          "currency": "USD",
+          "duration": "quarter"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Net income/(loss)",
+          "unit": "million",
+          "raw_values": [
+            "19,919",
+            "(2,445)",
+            "4,862",
+            "725"
+          ],
+          "values": [
+            19919,
+            -2445,
+            4862,
+            725
+          ],
+          "source_line": 12
+        },
+        {
+          "label": "Less: Interest income",
+          "unit": "million",
+          "raw_values": [
+            "(675)",
+            "(562)",
+            "(452)",
+            "(67)"
+          ],
+          "values": [
+            -675,
+            -562,
+            -452,
+            -67
+          ],
+          "source_line": 13
+        },
+        {
+          "label": "Add: Interest expense",
+          "unit": "million",
+          "raw_values": [
+            "183",
+            "117",
+            "93",
+            "14"
+          ],
+          "values": [
+            183,
+            117,
+            93,
+            14
+          ],
+          "source_line": 14
+        },
+        {
+          "label": "Less: Other (income)/loss",
+          "unit": "million",
+          "raw_values": [
+            "(17,032)",
+            "1,199",
+            "(152)",
+            "(23)"
+          ],
+          "values": [
+            -17032,
+            1199,
+            -152,
+            -23
+          ],
+          "source_line": 15
+        },
+        {
+          "label": "Add: Income tax expense",
+          "unit": "million",
+          "raw_values": [
+            "3,344",
+            "799",
+            "979",
+            "146"
+          ],
+          "values": [
+            3344,
+            799,
+            979,
+            146
+          ],
+          "source_line": 16
+        },
+        {
+          "label": "Less: Equity in (income)/loss of affiliates",
+          "unit": "million",
+          "raw_values": [
+            "(165)",
+            "(570)",
+            "170",
+            "25"
+          ],
+          "values": [
+            -165,
+            -570,
+            170,
+            25
+          ],
+          "source_line": 17
+        },
+        {
+          "label": "Income/(loss) from operations",
+          "unit": "million",
+          "raw_values": [
+            "5,574",
+            "(1,462)",
+            "5,500",
+            "820"
+          ],
+          "values": [
+            5574,
+            -1462,
+            5500,
+            820
+          ],
+          "source_line": 21
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "560",
+            "647",
+            "642",
+            "96"
+          ],
+          "values": [
+            560,
+            647,
+            642,
+            96
+          ],
+          "source_line": 25
+        },
+        {
+          "label": "Add: Depreciation and amortization",
+          "unit": "million",
+          "raw_values": [
+            "212",
+            "200",
+            "201",
+            "30"
+          ],
+          "values": [
+            212,
+            200,
+            201,
+            30
+          ],
+          "source_line": 26
+        },
+        {
+          "label": "Add: Anti-monopoly penalty by the State Administration for Market Regulation of the People’s Republic of China",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "5,180",
+            "—",
+            "—"
+          ],
+          "values": [
+            null,
+            5180,
+            null,
+            null
+          ],
+          "source_line": 28
+        },
+        {
+          "label": "Adjusted EBITDA",
+          "unit": "million",
+          "raw_values": [
+            "6,346",
+            "4,565",
+            "6,343",
+            "946"
+          ],
+          "values": [
+            6346,
+            4565,
+            6343,
+            946
+          ],
+          "source_line": 29
+        },
+        {
+          "label": "Adjusted EBITDA margin",
+          "unit": "ratio",
+          "raw_values": [
+            "35%",
+            "29%",
+            "33%",
+            "33%"
+          ],
+          "values": [
+            0.35,
+            0.29,
+            0.33,
+            0.33
+          ],
+          "source_line": 32
+        },
+        {
+          "label": "Net income/(loss) attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "19,890",
+            "(2,458)",
+            "4,824",
+            "719"
+          ],
+          "values": [
+            19890,
+            -2458,
+            4824,
+            719
+          ],
+          "source_line": 34
+        },
+        {
+          "label": "Add: Share-based compensation",
+          "unit": "million",
+          "raw_values": [
+            "560",
+            "647",
+            "642",
+            "96"
+          ],
+          "values": [
+            560,
+            647,
+            642,
+            96
+          ],
+          "source_line": 35
+        },
+        {
+          "label": "Add: Anti-monopoly penalty by the State Administration for Market Regulation of the People’s Republic of China",
+          "unit": "million",
+          "raw_values": [
+            "—",
+            "5,180",
+            "—",
+            "—"
+          ],
+          "values": [
+            null,
+            5180,
+            null,
+            null
+          ],
+          "source_line": 37
+        },
+        {
+          "label": "Less: (Gain)/loss from fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "(1,308)",
+            "1,454",
+            "335",
+            "50"
+          ],
+          "values": [
+            -1308,
+            1454,
+            335,
+            50
+          ],
+          "source_line": 39
+        },
+        {
+          "label": "Add: Tax effects on fair value changes of equity securities investments and exchangeable senior notes",
+          "unit": "million",
+          "raw_values": [
+            "14",
+            "(25)",
+            "(134)",
+            "(20)"
+          ],
+          "values": [
+            14,
+            -25,
+            -134,
+            -20
+          ],
+          "source_line": 41
+        },
+        {
+          "label": "Non-GAAP net income attributable to Trip.com Group Limited",
+          "unit": "million",
+          "raw_values": [
+            "19,156",
+            "4,798",
+            "5,667",
+            "845"
+          ],
+          "values": [
+            19156,
+            4798,
+            5667,
+            845
+          ],
+          "source_line": 46
+        },
+        {
+          "label": "Weighted average ordinary shares outstanding — Diluted-non GAAP",
+          "unit": "shares",
+          "raw_values": [
+            "695,035,857",
+            "659,356,092",
+            "639,927,928",
+            "639,927,928"
+          ],
+          "values": [
+            695035857,
+            659356092,
+            639927928,
+            639927928
+          ],
+          "source_line": 50
+        },
+        {
+          "label": "Non-GAAP Diluted income per share",
+          "unit": "per_share",
+          "raw_values": [
+            "27.56",
+            "7.27",
+            "8.86",
+            "1.32"
+          ],
+          "values": [
+            27.56,
+            7.27,
+            8.86,
+            1.32
+          ],
+          "source_line": 51
+        },
+        {
+          "label": "Non-GAAP Diluted income per ADS",
+          "unit": "per_share",
+          "raw_values": [
+            "27.56",
+            "7.27",
+            "8.86",
+            "1.32"
+          ],
+          "values": [
+            27.56,
+            7.27,
+            8.86,
+            1.32
+          ],
+          "source_line": 52
+        }
+      ]
+    }
+  ]
+}

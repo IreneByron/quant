@@ -32,6 +32,12 @@
       "title": "StockAnalysis历史价格交叉核对",
       "url": "https://stockanalysis.com/stocks/nvda/history/",
       "retrieved_at": "2026-12-07"
+    },
+    "cfo_q3": {
+      "title": "SEC FY2027 Q3 CFO Commentary，毛利率与初期量产",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "published_at": "2026-11-17",
+      "retrieved_at": "2026-12-07"
     }
   },
   "financial_status": "使用11月17日未经审计业绩公告；12月4日SEC延迟申报通知披露内控重大缺陷及额外复核。公司称此前历史报表尚未因这些缺陷产生错报，但内控相关有效性结论不应继续依赖。不能将公告等同已完成最新10-Q复核。",
@@ -139,7 +145,9 @@
   },
   "research_files": {
     "valuation_inputs": "data/companies/NVDA/valuation-inputs.json",
-    "report": "output/NVDA-valuation/report.html"
+    "report": "output/NVDA-valuation/report.html",
+    "cashflow_analysis": "output/NVDA-valuation/valuation.json#cashflow_quality",
+    "cashflow_inputs": "data/companies/NVDA/valuation-inputs.json#historical_cashflows"
   },
   "run_command": "python3 -m quant.growth"
 }
