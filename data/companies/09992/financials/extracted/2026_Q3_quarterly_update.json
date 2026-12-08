@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "document_id": "2026_Q3_quarterly_update",
+  "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700268.pdf",
+  "source_sha256": "92234424087f455a786558f9a9c6c900573392160a63f4720371b07ee3197490",
+  "report_year": 2026,
+  "report_period": "Q3",
+  "published_at": "2026-10-27",
+  "page_count": 2,
+  "extraction_engine": "pypdfium2.get_text_bounded",
+  "unit_policy": "Original table headings are authoritative. Numeric tokens may include note references, years, ratios, shares, USD/HKD and RMB amounts. Never treat the raw numeric array as a uniform money series.",
+  "dash_policy": "Raw dash preserved; numeric null does not automatically mean zero.",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "section": "business_update",
+      "text": "1\nHong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility \nfor the contents of this announcement, make no representation as to its accuracy or completeness and expressly \ndisclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the \ncontents of this announcement.\nPOP MART INTERNATIONAL GROUP LIMITED\n泡泡瑪特國際集團有限公司\n(Incorporated in the Cayman Islands with limited liability)\n(Stock Code: 9992)\nLATEST BUSINESS UPDATE FOR THE THIRD QUARTER OF 2026\nThis announcement is made by the board of directors (the “Board”) of Pop Mart International \nGroup Limited (the “Company”, together with its subsidiaries and consolidated affiliated entities, \nthe “Group”) on a voluntary basis to inform the shareholders of the Company and potential \ninvestors about the latest business update of the Group.\nOverall and Regional Revenue Performance in the Third Quarter of 2026\nOverall revenue (unaudited) for the third quarter of 2026 recorded a period-on-period decrease \nof 45%-50% as compared to the third quarter of 2025, among which, revenue attributed from \noperations in the PRC recorded a period-on-period decrease of 25%-30%, revenue attributed from \noperations in Asia-Pacific1\n recorded a period-on-period decrease of 65%-70%, revenue attributed \nfrom operations in America recorded a period-on-period decrease of 70%-75%, and revenue \nattributed from operations in Europe and other regions recorded a period-on-period decrease of \n50%-55%.\nRevenue Performance by Each Respective Channel of Operations in the PRC in the Third \nQuarter of 2026\nThe revenue (unaudited) attributed from each respective channel of the operations in the PRC for \nthe third quarter of 2026 as compared to the third quarter of 2025 is as follows:\n(1) for offline channels, a period-on-period decrease of 5%-10% was recorded; and\n(2) for online channels, a period-on-period decrease of 45%-50% was recorded.\n1 Refers to other countries and regions in Asia and Oceania other than the PRC",
+      "rows": []
+    },
+    {
+      "pdf_page": 2,
+      "section": "business_update",
+      "text": "2\nThis announcement is based on the Board’s preliminary review of the relevant management \naccounts of the Group and the information currently available to the Board, and it is not \nbased on any figures and information which have been audited or reviewed by the Group’s \nauditors. The information contained in this announcement may be subject to change and \nadjustment. Shareholders of the Company and potential investors are advised to exercise \ncaution when dealing in the Company’s securities.\nBy order of the Board\nPOP MART INTERNATIONAL GROUP LIMITED\nWang Ning\nExecutive Director, Chairman of the Board and Chief Executive Officer\nHong Kong, October 27, 2026\nAs at the date of this announcement, the executive Directors are Mr. Wang Ning, Ms. Liu Ran, Mr. \nSi De and Mr. Moon Duk Il, the non-executive Directors are Mr. Tu Zheng and Mr. Wu Andrew \nYue, and the independent non-executive Directors are Mr. Zhang Jianjun, Mr. Wu Liansheng and \nMr. Ngan King Leung Gary.",
+      "rows": [
+        {
+          "line": 12,
+          "label_raw": "Hong Kong, October",
+          "numeric_tokens_raw": [
+            "27,",
+            "2026"
+          ],
+          "numeric_values": [
+            27,
+            2026
+          ],
+          "raw_line": "Hong Kong, October 27, 2026",
+          "preceding_context": [
+            "POP MART INTERNATIONAL GROUP LIMITED",
+            "Wang Ning",
+            "Executive Director, Chairman of the Board and Chief Executive Officer"
+          ],
+          "status": "raw_extraction_column_semantics_not_inferred"
+        }
+      ]
+    }
+  ]
+}

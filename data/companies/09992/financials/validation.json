@@ -1,0 +1,1310 @@
+{
+  "status": "archive_integrity_and_main_statement_checks_not_financial_audit",
+  "documents_count": 35,
+  "pages_count": 3059,
+  "numeric_rows_count": 11826,
+  "checks": [
+    {
+      "document_id": "2020_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2020_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2021_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2021_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2021_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2021_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2021_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_Q1_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2022_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_Q1_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2023_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_Q1_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2024_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_FY_annual_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_FY_annual_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_Q1_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2025_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2026_H1_interim_report",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2026_H1_interim_results",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2026_Q1_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    },
+    {
+      "document_id": "2026_Q3_quarterly_update",
+      "pdf_digest_matches": true,
+      "all_pdf_pages_retained": true,
+      "page_numbers_contiguous": true,
+      "has_searchable_text": true,
+      "all_rows_have_context": true
+    }
+  ],
+  "main_statement_checks": {
+    "checks": [
+      {
+        "check": "2020_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2020_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2020_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2021_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2021_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2021_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2021_FY_annual_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 2513471000,
+        "previous_report_current_cny": 2513471000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 1594108000,
+        "previous_report_current_cny": 1594108000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 718783000,
+        "previous_report_current_cny": 718783000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 523312000,
+        "previous_report_current_cny": 523312000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 523505000,
+        "previous_report_current_cny": 523505000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 6971299000,
+        "previous_report_current_cny": 6971299000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6131002000,
+        "previous_report_current_cny": 6131002000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 840297000,
+        "previous_report_current_cny": 840297000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 225369000,
+        "previous_report_current_cny": 225369000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 5680235000,
+        "previous_report_current_cny": 5680235000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 703358000,
+        "previous_report_current_cny": 703358000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -175984000,
+        "previous_report_current_cny": -175984000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -47608000,
+        "previous_report_current_cny": -47608000
+      },
+      {
+        "check": "2021_FY_annual_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -147995000,
+        "previous_report_current_cny": -147995000
+      },
+      {
+        "check": "2021_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2021_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2021_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2021_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 6971299000,
+        "previous_report_current_cny": 6971299000
+      },
+      {
+        "check": "2021_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6131002000,
+        "previous_report_current_cny": 6131002000
+      },
+      {
+        "check": "2021_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 840297000,
+        "previous_report_current_cny": 840297000
+      },
+      {
+        "check": "2021_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 225369000,
+        "previous_report_current_cny": 225369000
+      },
+      {
+        "check": "2021_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 5680235000,
+        "previous_report_current_cny": 5680235000
+      },
+      {
+        "check": "2022_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2022_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2022_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2022_FY_annual_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 4490651000,
+        "previous_report_current_cny": 4490651000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 2758624000,
+        "previous_report_current_cny": 2758624000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 1149812000,
+        "previous_report_current_cny": 1149812000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 854567000,
+        "previous_report_current_cny": 854567000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 854339000,
+        "previous_report_current_cny": 854339000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 8323626000,
+        "previous_report_current_cny": 8323626000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6820006000,
+        "previous_report_current_cny": 6820006000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 1503620000,
+        "previous_report_current_cny": 1503620000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 788829000,
+        "previous_report_current_cny": 788829000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 5264710000,
+        "previous_report_current_cny": 5264710000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 779097000,
+        "previous_report_current_cny": 779097000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -287502000,
+        "previous_report_current_cny": -287502000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -46246000,
+        "previous_report_current_cny": -46246000
+      },
+      {
+        "check": "2022_FY_annual_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -220126000,
+        "previous_report_current_cny": -220126000
+      },
+      {
+        "check": "2022_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2022_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2022_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2022_H1_interim_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 1772577000,
+        "previous_report_current_cny": 1772577000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 1117065000,
+        "previous_report_current_cny": 1117065000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 486687000,
+        "previous_report_current_cny": 486687000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 358798000,
+        "previous_report_current_cny": 358798000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 358742000,
+        "previous_report_current_cny": 358742000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 8323626000,
+        "previous_report_current_cny": 8323626000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6820006000,
+        "previous_report_current_cny": 6820006000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 1503620000,
+        "previous_report_current_cny": 1503620000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 788829000,
+        "previous_report_current_cny": 788829000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 5264710000,
+        "previous_report_current_cny": 5264710000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 441657000,
+        "previous_report_current_cny": 441657000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -114350000,
+        "previous_report_current_cny": -114350000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -12460000,
+        "previous_report_current_cny": -12460000
+      },
+      {
+        "check": "2022_H1_interim_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -94201000,
+        "previous_report_current_cny": -94201000
+      },
+      {
+        "check": "2023_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2023_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2023_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2023_FY_annual_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 4617324000,
+        "previous_report_current_cny": 4617324000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 2654543000,
+        "previous_report_current_cny": 2654543000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 583380000,
+        "previous_report_current_cny": 583380000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 475801000,
+        "previous_report_current_cny": 475801000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 475660000,
+        "previous_report_current_cny": 475660000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 8580062000,
+        "previous_report_current_cny": 8580062000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6965325000,
+        "previous_report_current_cny": 6965325000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 1614737000,
+        "previous_report_current_cny": 1614737000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 866985000,
+        "previous_report_current_cny": 866985000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 685314000,
+        "previous_report_current_cny": 685314000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 891022000,
+        "previous_report_current_cny": 891022000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -266132000,
+        "previous_report_current_cny": -266132000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -81491000,
+        "previous_report_current_cny": -81491000
+      },
+      {
+        "check": "2023_FY_annual_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -323041000,
+        "previous_report_current_cny": -323041000
+      },
+      {
+        "check": "2023_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2023_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2023_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2023_H1_interim_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 2358818000,
+        "previous_report_current_cny": 2358818000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 1370407000,
+        "previous_report_current_cny": 1370407000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 446057000,
+        "previous_report_current_cny": 446057000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 332945000,
+        "previous_report_current_cny": 332945000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 332820000,
+        "previous_report_current_cny": 332820000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 8580062000,
+        "previous_report_current_cny": 8580062000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 6965325000,
+        "previous_report_current_cny": 6965325000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 1614737000,
+        "previous_report_current_cny": 1614737000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 866985000,
+        "previous_report_current_cny": 866985000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 685314000,
+        "previous_report_current_cny": 685314000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 373578000,
+        "previous_report_current_cny": 373578000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -135860000,
+        "previous_report_current_cny": -135860000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -26253000,
+        "previous_report_current_cny": -26253000
+      },
+      {
+        "check": "2023_H1_interim_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -139351000,
+        "previous_report_current_cny": -139351000
+      },
+      {
+        "check": "2024_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2024_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2024_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2024_FY_annual_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 6301002000,
+        "previous_report_current_cny": 6301002000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 3864071000,
+        "previous_report_current_cny": 3864071000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 1230646000,
+        "previous_report_current_cny": 1230646000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 1088771000,
+        "previous_report_current_cny": 1088771000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 1082344000,
+        "previous_report_current_cny": 1082344000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 9968863000,
+        "previous_report_current_cny": 9968863000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 7780382000,
+        "previous_report_current_cny": 7780382000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 2188481000,
+        "previous_report_current_cny": 2188481000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 904708000,
+        "previous_report_current_cny": 904708000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 2077927000,
+        "previous_report_current_cny": 2077927000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 1990596000,
+        "previous_report_current_cny": 1990596000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -324179000,
+        "previous_report_current_cny": -324179000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -68287000,
+        "previous_report_current_cny": -68287000
+      },
+      {
+        "check": "2024_FY_annual_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -384999000,
+        "previous_report_current_cny": -384999000
+      },
+      {
+        "check": "2024_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2024_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2024_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2024_H1_interim_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 2813812000,
+        "previous_report_current_cny": 2813812000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 1698360000,
+        "previous_report_current_cny": 1698360000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 537762000,
+        "previous_report_current_cny": 537762000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 477242000,
+        "previous_report_current_cny": 477242000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 476575000,
+        "previous_report_current_cny": 476575000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 9968863000,
+        "previous_report_current_cny": 9968863000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 7780382000,
+        "previous_report_current_cny": 7780382000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 2188481000,
+        "previous_report_current_cny": 2188481000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 904708000,
+        "previous_report_current_cny": 904708000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 2077927000,
+        "previous_report_current_cny": 2077927000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 1092337000,
+        "previous_report_current_cny": 1092337000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -186617000,
+        "previous_report_current_cny": -186617000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -27462000,
+        "previous_report_current_cny": -27462000
+      },
+      {
+        "check": "2024_H1_interim_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -192416000,
+        "previous_report_current_cny": -192416000
+      },
+      {
+        "check": "2025_FY_annual_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2025_FY_annual_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2025_FY_annual_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2025_FY_annual_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 13037749000,
+        "previous_report_current_cny": 13037749000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 8707765000,
+        "previous_report_current_cny": 8707765000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 4154272000,
+        "previous_report_current_cny": 4154272000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 3308345000,
+        "previous_report_current_cny": 3308345000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 3125473000,
+        "previous_report_current_cny": 3125473000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 14870672000,
+        "previous_report_current_cny": 14870672000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 10884639000,
+        "previous_report_current_cny": 10884639000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 3986033000,
+        "previous_report_current_cny": 3986033000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 1524521000,
+        "previous_report_current_cny": 1524521000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 6109017000,
+        "previous_report_current_cny": 6109017000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 4954220000,
+        "previous_report_current_cny": 4954220000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -372668000,
+        "previous_report_current_cny": -372668000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -144022000,
+        "previous_report_current_cny": -144022000
+      },
+      {
+        "check": "2025_FY_annual_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -505104000,
+        "previous_report_current_cny": -505104000
+      },
+      {
+        "check": "2025_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2025_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2025_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2025_H1_interim_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 4557831000,
+        "previous_report_current_cny": 4557831000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 2919105000,
+        "previous_report_current_cny": 2919105000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 1126417000,
+        "previous_report_current_cny": 1126417000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 964142000,
+        "previous_report_current_cny": 964142000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 921333000,
+        "previous_report_current_cny": 921333000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 14870672000,
+        "previous_report_current_cny": 14870672000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 10884639000,
+        "previous_report_current_cny": 10884639000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 3986033000,
+        "previous_report_current_cny": 3986033000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 1524521000,
+        "previous_report_current_cny": 1524521000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 6109017000,
+        "previous_report_current_cny": 6109017000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 1905271000,
+        "previous_report_current_cny": 1905271000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -157858000,
+        "previous_report_current_cny": -157858000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -28587000,
+        "previous_report_current_cny": -28587000
+      },
+      {
+        "check": "2025_H1_interim_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -249860000,
+        "previous_report_current_cny": -249860000
+      },
+      {
+        "check": "2026_H1_interim_report: required fields",
+        "passed": true
+      },
+      {
+        "check": "2026_H1_interim_report: balance equation current_cny",
+        "passed": true
+      },
+      {
+        "check": "2026_H1_interim_report: balance equation comparative_cny",
+        "passed": true
+      },
+      {
+        "check": "2026_H1_interim_report: comparative revenue",
+        "passed": true,
+        "comparative_cny": 13876276000,
+        "previous_report_current_cny": 13876276000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative gross_profit",
+        "passed": true,
+        "comparative_cny": 9761064000,
+        "previous_report_current_cny": 9761064000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative operating_profit",
+        "passed": true,
+        "comparative_cny": 6043741000,
+        "previous_report_current_cny": 6043741000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative consolidated_profit",
+        "passed": true,
+        "comparative_cny": 4681713000,
+        "previous_report_current_cny": 4681713000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative parent_profit",
+        "passed": true,
+        "comparative_cny": 4574368000,
+        "previous_report_current_cny": 4574368000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative total_assets",
+        "passed": true,
+        "comparative_cny": 32101354000,
+        "previous_report_current_cny": 32101354000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative total_equity",
+        "passed": true,
+        "comparative_cny": 22652367000,
+        "previous_report_current_cny": 22652367000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative total_liabilities",
+        "passed": true,
+        "comparative_cny": 9448987000,
+        "previous_report_current_cny": 9448987000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative inventory",
+        "passed": true,
+        "comparative_cny": 5472839000,
+        "previous_report_current_cny": 5472839000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative cash_equivalents",
+        "passed": true,
+        "comparative_cny": 13775087000,
+        "previous_report_current_cny": 13775087000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative operating_cashflow",
+        "passed": true,
+        "comparative_cny": 5977473000,
+        "previous_report_current_cny": 5977473000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative capex_ppe",
+        "passed": true,
+        "comparative_cny": -353623000,
+        "previous_report_current_cny": -353623000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative capex_intangibles",
+        "passed": true,
+        "comparative_cny": -20900000,
+        "previous_report_current_cny": -20900000
+      },
+      {
+        "check": "2026_H1_interim_report: comparative lease_payments",
+        "passed": true,
+        "comparative_cny": -263592000,
+        "previous_report_current_cny": -263592000
+      }
+    ],
+    "passed": true,
+    "comparative_differences": [],
+    "note": "Comparative differences are retained for review, not silently overwritten. These checks do not audit every note table or certify column extraction."
+  },
+  "passed": true
+}

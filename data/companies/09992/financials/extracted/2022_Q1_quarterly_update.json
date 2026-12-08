@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "document_id": "2022_Q1_quarterly_update",
+  "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0426/2022042600375.pdf",
+  "source_sha256": "e66d0d989f63b3ae81404f313c6cd44b5a8c5bfa33fb18a1caa526ab93a9d15a",
+  "report_year": 2022,
+  "report_period": "Q1",
+  "published_at": "2022-04-26",
+  "page_count": 2,
+  "extraction_engine": "pypdfium2.get_text_bounded",
+  "unit_policy": "Original table headings are authoritative. Numeric tokens may include note references, years, ratios, shares, USD/HKD and RMB amounts. Never treat the raw numeric array as a uniform money series.",
+  "dash_policy": "Raw dash preserved; numeric null does not automatically mean zero.",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "section": "business_update",
+      "text": "1\nHong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility \nfor the contents of this announcement, make no representation as to its accuracy or completeness and expressly \ndisclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the \ncontents of this announcement.\nPOP MART INTERNATIONAL GROUP LIMITED\n泡泡瑪特國際集團有限公司\n(Incorporated in the Cayman Islands with limited liability)\n(Stock Code: 9992)\nLATEST BUSINESS UPDATE\nFOR THE FIRST QUARTER OF 2022\nThis announcement is made by the board of directors (the “Board”) of Pop Mart International \nGroup Limited (the “Company”, together with its subsidiaries, the “Group”) pursuant to Part \nXIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong) and Rule \n13.09 of the Rules Governing the Listing of Securities on the Stock Exchange of Hong Kong \nLimited, to provide following update on the Group’s business.\nOverall Revenue Performance in the First Quarter of 2022\nOverall revenue (unaudited) for the first quarter of 2022 recorded positive growth of 65%-70%, \ncompared to the same period in 2021.\nRevenue Performance by Channel in the First Quarter of 2022\nThe revenue (unaudited) performance of each channel for the first quarter of 2022 as compared \nto the first quarter of 2021 is: 1. retail stores recorded positive growth of 75%-80%; 2. roboshops \nrecorded positive growth of 5%-10%; 3. Pop Draw recorded positive growth of 115%-120%; 4. \ne-commerce platforms and other online platforms recorded positive growth of 65%-70% (of which \nTmall flagship store recorded positive growth of 60%-65% and JD.com flagship store recorded \npositive growth of 105%-110%); and 5. wholesales and other channels recorded positive growth of \n25%-30%.",
+      "rows": []
+    },
+    {
+      "pdf_page": 2,
+      "section": "business_update",
+      "text": "2\nThis announcement is based on the Board’s preliminary review of the relevant management \naccounts of the Group and the information currently available to the Board, and it is not \nbased on any figures and information which have been audited or reviewed by the Group’s \nauditors. The information contained in this announcement may be subject to change and \nadjustment. Shareholders of the Company and potential investors are advised to exercise \ncaution when dealing in the Company’s securities.\nBy order of the Board\nPOP MART INTERNATIONAL GROUP LIMITED\nWang Ning\nExecutive Director, Chairman of the Board and Chief Executive Officer\nHong Kong, 26 April 2022\nAs at the date of this announcement, the executive Directors are Mr. Wang Ning, Ms. Yang Tao, \nMs. Liu Ran and Mr. Si De, the non-executive Directors are Mr. Tu Zheng and Mr. He Yu, and \nthe independent non-executive Directors are Mr. Zhang Jianjun, Mr. Wu Liansheng and Mr. Ngan \nKing Leung Gary.",
+      "rows": []
+    }
+  ]
+}

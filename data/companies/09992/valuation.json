@@ -1,0 +1,582 @@
+{
+  "symbol": "09992",
+  "valuation_date": "2026-12-08",
+  "scenarios": [
+    {
+      "name": "bear",
+      "assumptions": {
+        "name": "bear",
+        "annual_revenue_anchor_cny": 28000000000.0,
+        "revenue_growth": [
+          -0.1,
+          0,
+          0.03,
+          0.03,
+          0.02
+        ],
+        "operating_margins_after_cash_rent": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "discount_rate": 0.14,
+        "terminal_growth": 0.015,
+        "incremental_sales_to_capital": 2.5,
+        "terminal_roic": 0.15,
+        "tax_rate": 0.25
+      },
+      "projection": [
+        {
+          "year": 1,
+          "revenue_cny": 25200000000.0,
+          "operating_margin_after_cash_rent": 0.25,
+          "nopat_cny": 4725000000.0,
+          "reinvestment_cny": 0.0,
+          "fcff_cny": 4725000000.0,
+          "pv_fcff_cny": 4144736842.1052628
+        },
+        {
+          "year": 2,
+          "revenue_cny": 25200000000.0,
+          "operating_margin_after_cash_rent": 0.25,
+          "nopat_cny": 4725000000.0,
+          "reinvestment_cny": 0.0,
+          "fcff_cny": 4725000000.0,
+          "pv_fcff_cny": 3635734072.0221596
+        },
+        {
+          "year": 3,
+          "revenue_cny": 25956000000.0,
+          "operating_margin_after_cash_rent": 0.25,
+          "nopat_cny": 4866750000.0,
+          "reinvestment_cny": 302400000.0,
+          "fcff_cny": 4564350000.0,
+          "pv_fcff_cny": 3080806239.976672
+        },
+        {
+          "year": 4,
+          "revenue_cny": 26734680000.0,
+          "operating_margin_after_cash_rent": 0.25,
+          "nopat_cny": 5012752500.0,
+          "reinvestment_cny": 311472000.0,
+          "fcff_cny": 4701280500.0,
+          "pv_fcff_cny": 2783535462.435063
+        },
+        {
+          "year": 5,
+          "revenue_cny": 27269373600.0,
+          "operating_margin_after_cash_rent": 0.25,
+          "nopat_cny": 5113007550.0,
+          "reinvestment_cny": 213877440.0,
+          "fcff_cny": 4899130110.0,
+          "pv_fcff_cny": 2544454661.755655
+        }
+      ],
+      "terminal_fcff_cny": 4670732396.924999,
+      "terminal_pv_cny": 19406656372.584442,
+      "enterprise_value_cny": 35595923650.87926,
+      "terminal_fraction_of_ev": 0.5451932238905417,
+      "equity_bridge_cny": 7934574000,
+      "equity_value_cny": 43530497650.87926,
+      "value_per_share_hkd": 38.12097834045529
+    },
+    {
+      "name": "base",
+      "assumptions": {
+        "name": "base",
+        "annual_revenue_anchor_cny": 32000000000.0,
+        "revenue_growth": [
+          0,
+          0.08,
+          0.08,
+          0.06,
+          0.04
+        ],
+        "operating_margins_after_cash_rent": [
+          0.33,
+          0.34,
+          0.34,
+          0.34,
+          0.34
+        ],
+        "discount_rate": 0.115,
+        "terminal_growth": 0.025,
+        "incremental_sales_to_capital": 3,
+        "terminal_roic": 0.2,
+        "tax_rate": 0.25
+      },
+      "projection": [
+        {
+          "year": 1,
+          "revenue_cny": 32000000000.0,
+          "operating_margin_after_cash_rent": 0.33,
+          "nopat_cny": 7920000000.0,
+          "reinvestment_cny": 0.0,
+          "fcff_cny": 7920000000.0,
+          "pv_fcff_cny": 7103139013.452915
+        },
+        {
+          "year": 2,
+          "revenue_cny": 34560000000.0,
+          "operating_margin_after_cash_rent": 0.34,
+          "nopat_cny": 8812800000.0,
+          "reinvestment_cny": 853333333.3333334,
+          "fcff_cny": 7959466666.666667,
+          "pv_fcff_cny": 6402273656.551845
+        },
+        {
+          "year": 3,
+          "revenue_cny": 37324800000.0,
+          "operating_margin_after_cash_rent": 0.34,
+          "nopat_cny": 9517824000.0,
+          "reinvestment_cny": 921600000.0,
+          "fcff_cny": 8596224000.0,
+          "pv_fcff_cny": 6201305425.180262
+        },
+        {
+          "year": 4,
+          "revenue_cny": 39564288000.0,
+          "operating_margin_after_cash_rent": 0.34,
+          "nopat_cny": 10088893440.000002,
+          "reinvestment_cny": 746496000.0,
+          "fcff_cny": 9342397440.000002,
+          "pv_fcff_cny": 6044478948.368942
+        },
+        {
+          "year": 5,
+          "revenue_cny": 41146859520.0,
+          "operating_margin_after_cash_rent": 0.34,
+          "nopat_cny": 10492449177.6,
+          "reinvestment_cny": 527523840.0,
+          "fcff_cny": 9964925337.6,
+          "pv_fcff_cny": 5782287910.400884
+        }
+      ],
+      "terminal_fcff_cny": 9410415356.16,
+      "terminal_pv_cny": 60672507823.74881,
+      "enterprise_value_cny": 92205992777.70366,
+      "terminal_fraction_of_ev": 0.6580104610990104,
+      "equity_bridge_cny": 7934574000,
+      "equity_value_cny": 100140566777.70366,
+      "value_per_share_hkd": 87.69613450666925
+    },
+    {
+      "name": "bull",
+      "assumptions": {
+        "name": "bull",
+        "annual_revenue_anchor_cny": 36000000000.0,
+        "revenue_growth": [
+          0.12,
+          0.12,
+          0.1,
+          0.08,
+          0.06
+        ],
+        "operating_margins_after_cash_rent": [
+          0.36,
+          0.37,
+          0.38,
+          0.38,
+          0.38
+        ],
+        "discount_rate": 0.1,
+        "terminal_growth": 0.03,
+        "incremental_sales_to_capital": 4,
+        "terminal_roic": 0.25,
+        "tax_rate": 0.25
+      },
+      "projection": [
+        {
+          "year": 1,
+          "revenue_cny": 40320000000.00001,
+          "operating_margin_after_cash_rent": 0.36,
+          "nopat_cny": 10886400000.000002,
+          "reinvestment_cny": 1080000000.000002,
+          "fcff_cny": 9806400000.0,
+          "pv_fcff_cny": 8914909090.90909
+        },
+        {
+          "year": 2,
+          "revenue_cny": 45158400000.000015,
+          "operating_margin_after_cash_rent": 0.37,
+          "nopat_cny": 12531456000.000004,
+          "reinvestment_cny": 1209600000.000002,
+          "fcff_cny": 11321856000.000002,
+          "pv_fcff_cny": 9356905785.123966
+        },
+        {
+          "year": 3,
+          "revenue_cny": 49674240000.00002,
+          "operating_margin_after_cash_rent": 0.38,
+          "nopat_cny": 14157158400.000006,
+          "reinvestment_cny": 1128960000.000002,
+          "fcff_cny": 13028198400.000004,
+          "pv_fcff_cny": 9788278287.002254
+        },
+        {
+          "year": 4,
+          "revenue_cny": 53648179200.00003,
+          "operating_margin_after_cash_rent": 0.38,
+          "nopat_cny": 15289731072.000008,
+          "reinvestment_cny": 993484800.0000019,
+          "fcff_cny": 14296246272.000006,
+          "pv_fcff_cny": 9764528564.988731
+        },
+        {
+          "year": 5,
+          "revenue_cny": 56867069952.00004,
+          "operating_margin_after_cash_rent": 0.38,
+          "nopat_cny": 16207114936.320011,
+          "reinvestment_cny": 804722688.0000019,
+          "fcff_cny": 15402392248.32001,
+          "pv_fcff_cny": 9563673773.102932
+        }
+      ],
+      "terminal_fcff_cny": 14690128978.280458,
+      "terminal_pv_cny": 130305918872.90762,
+      "enterprise_value_cny": 177694214374.0346,
+      "terminal_fraction_of_ev": 0.7333154843107174,
+      "equity_bridge_cny": 7934574000,
+      "equity_value_cny": 185628788374.0346,
+      "value_per_share_hkd": 162.56076550571206
+    }
+  ],
+  "sensitivity": [
+    {
+      "discount_rate": 0.1,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 101.1459732933433
+    },
+    {
+      "discount_rate": 0.1,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 103.90356904773103
+    },
+    {
+      "discount_rate": 0.1,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 107.03473072943733
+    },
+    {
+      "discount_rate": 0.105,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 95.53441729331276
+    },
+    {
+      "discount_rate": 0.105,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 97.8264017306752
+    },
+    {
+      "discount_rate": 0.105,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 100.40539258427516
+    },
+    {
+      "discount_rate": 0.11,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 90.54704340403374
+    },
+    {
+      "discount_rate": 0.11,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 92.46359879010134
+    },
+    {
+      "discount_rate": 0.11,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 94.60268309651778
+    },
+    {
+      "discount_rate": 0.115,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 86.08529507919552
+    },
+    {
+      "discount_rate": 0.115,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 87.69613450666925
+    },
+    {
+      "discount_rate": 0.115,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 89.48080272307436
+    },
+    {
+      "discount_rate": 0.12,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 82.07032674121736
+    },
+    {
+      "discount_rate": 0.12,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 83.43003966219986
+    },
+    {
+      "discount_rate": 0.12,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 84.92634892550775
+    },
+    {
+      "discount_rate": 0.125,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 78.43831071632688
+    },
+    {
+      "discount_rate": 0.125,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 79.59013748209546
+    },
+    {
+      "discount_rate": 0.125,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 80.84979076015773
+    },
+    {
+      "discount_rate": 0.13,
+      "terminal_growth": 0.02,
+      "value_per_share_hkd": 75.13702409517542
+    },
+    {
+      "discount_rate": 0.13,
+      "terminal_growth": 0.025,
+      "value_per_share_hkd": 76.11556930538208
+    },
+    {
+      "discount_rate": 0.13,
+      "terminal_growth": 0.03,
+      "value_per_share_hkd": 77.17950108605469
+    }
+  ],
+  "historical_cashflow": [
+    {
+      "period": "2025H1",
+      "cfo_rmb_million": 5977.473,
+      "cfo_to_consolidated_profit": 1.2767704897758578,
+      "cfo_less_capex_and_lease_proxy_rmb_million": 5339.358000000001,
+      "note": "Analytical post-lease proxy; not issuer-reported FCF or strict FCFF; excludes acquisitions and financial investment."
+    },
+    {
+      "period": "2026H1",
+      "cfo_rmb_million": 3637.324,
+      "cfo_to_consolidated_profit": 0.7131574355284286,
+      "cfo_less_capex_and_lease_proxy_rmb_million": 2410.296,
+      "note": "Analytical post-lease proxy; not issuer-reported FCF or strict FCFF; excludes acquisitions and financial investment."
+    }
+  ],
+  "pe_crosscheck": [
+    {
+      "parent_profit_cny": 7000000000,
+      "pe": 16,
+      "equity_value_cny": 112000000000,
+      "value_per_share_hkd": 98.08180022138463
+    },
+    {
+      "parent_profit_cny": 7000000000,
+      "pe": 18,
+      "equity_value_cny": 126000000000,
+      "value_per_share_hkd": 110.34202524905771
+    },
+    {
+      "parent_profit_cny": 8000000000,
+      "pe": 16,
+      "equity_value_cny": 128000000000,
+      "value_per_share_hkd": 112.09348596729671
+    },
+    {
+      "parent_profit_cny": 8000000000,
+      "pe": 18,
+      "equity_value_cny": 144000000000,
+      "value_per_share_hkd": 126.10517171320882
+    }
+  ],
+  "quote_reference": {
+    "price_hkd": 134,
+    "as_of": "2026-12-07",
+    "source": "quote"
+  },
+  "market_cap_hkd_using_nov_issued_shares": 178458413202,
+  "market_cap_cny_at_assumed_fx": 152760401700.912,
+  "ttm_parent_profit_through_2026_06_30_cny": 13239705000.0,
+  "reference_pe_on_latest_available_ttm": 11.53805176934924,
+  "normalised_pe_at_8bn_profit": 19.095050212613998,
+  "judgment_range_hkd": [
+    80,
+    110
+  ],
+  "fundamental_detail": {
+    "periods": [
+      "2025H1",
+      "2026H1"
+    ],
+    "money_unit": "RMB million",
+    "overseas_regions": [
+      {
+        "name": "asia_pacific_ex_PRC",
+        "prior_revenue_rmb_million": 2850.902,
+        "current_revenue_rmb_million": 2575.045,
+        "change_rmb_million": -275.85699999999997,
+        "growth_yoy": -0.09676130572008435
+      },
+      {
+        "name": "americas",
+        "prior_revenue_rmb_million": 2264.882,
+        "current_revenue_rmb_million": 1891.637,
+        "change_rmb_million": -373.2450000000001,
+        "growth_yoy": -0.16479666490351375
+      },
+      {
+        "name": "europe_other",
+        "prior_revenue_rmb_million": 477.68,
+        "current_revenue_rmb_million": 505.73,
+        "change_rmb_million": 28.05000000000001,
+        "growth_yoy": 0.05872131971194117
+      }
+    ],
+    "overseas_channels": [
+      {
+        "name": "retail_stores",
+        "prior_revenue_rmb_million": 2502.062,
+        "current_revenue_rmb_million": 3022.301,
+        "change_rmb_million": 520.239,
+        "growth_yoy": 0.20792410419885687
+      },
+      {
+        "name": "online",
+        "prior_revenue_rmb_million": 2560.742,
+        "current_revenue_rmb_million": 1433.325,
+        "change_rmb_million": -1127.4170000000001,
+        "growth_yoy": -0.4402696562168309
+      },
+      {
+        "name": "roboshops",
+        "prior_revenue_rmb_million": 142.443,
+        "current_revenue_rmb_million": 171.572,
+        "change_rmb_million": 29.12899999999999,
+        "growth_yoy": 0.20449583342108757
+      },
+      {
+        "name": "wholesale_other",
+        "prior_revenue_rmb_million": 388.217,
+        "current_revenue_rmb_million": 345.214,
+        "change_rmb_million": -43.002999999999986,
+        "growth_yoy": -0.11077052267159859
+      }
+    ],
+    "earnings_metrics": [
+      {
+        "metric": "revenue",
+        "prior_rmb_million": 13876.276,
+        "current_rmb_million": 17172.921,
+        "growth_yoy": 0.23757418777199302,
+        "prior_to_revenue": 1.0,
+        "current_to_revenue": 1.0
+      },
+      {
+        "metric": "gross_profit",
+        "prior_rmb_million": 9761.064,
+        "current_rmb_million": 11965.74,
+        "growth_yoy": 0.22586431151358077,
+        "prior_to_revenue": 0.7034354173987315,
+        "current_to_revenue": 0.6967795403006862
+      },
+      {
+        "metric": "operating_profit",
+        "prior_rmb_million": 6043.741,
+        "current_rmb_million": 6724.746,
+        "growth_yoy": 0.1126793818596794,
+        "prior_to_revenue": 0.43554488250305773,
+        "current_to_revenue": 0.3915901086367311
+      },
+      {
+        "metric": "parent_profit",
+        "prior_rmb_million": 4574.368,
+        "current_rmb_million": 5038.384,
+        "growth_yoy": 0.10143827518905324,
+        "prior_to_revenue": 0.32965386390411955,
+        "current_to_revenue": 0.2933912058408701
+      },
+      {
+        "metric": "selling_expense",
+        "prior_rmb_million": 3192.59,
+        "current_rmb_million": 3931.123,
+        "growth_yoy": 0.23132722961607977,
+        "prior_to_revenue": 0.23007541792913316,
+        "current_to_revenue": 0.2289140560304214
+      },
+      {
+        "metric": "administrative_expense",
+        "prior_rmb_million": 770.405,
+        "current_rmb_million": 926.526,
+        "growth_yoy": 0.20264795789227752,
+        "prior_to_revenue": 0.05551957888413289,
+        "current_to_revenue": 0.05395273174551959
+      }
+    ],
+    "operating_profit_bridge": [
+      {
+        "metric": "gross_profit",
+        "contribution_rmb_million": 2204.6759999999995
+      },
+      {
+        "metric": "selling_expense",
+        "contribution_rmb_million": -738.5329999999999
+      },
+      {
+        "metric": "administrative_expense",
+        "contribution_rmb_million": -156.12099999999998
+      },
+      {
+        "metric": "expected_credit_loss_reversal_net",
+        "contribution_rmb_million": 3.397
+      },
+      {
+        "metric": "other_income",
+        "contribution_rmb_million": 235.605
+      },
+      {
+        "metric": "other_gain_loss_net",
+        "contribution_rmb_million": -868.019
+      }
+    ],
+    "parent_profit_bridge": [
+      {
+        "metric": "operating_profit",
+        "contribution_rmb_million": 681.0050000000001
+      },
+      {
+        "metric": "finance_income_net",
+        "contribution_rmb_million": -54.027
+      },
+      {
+        "metric": "equity_method_profit",
+        "contribution_rmb_million": -16.992
+      },
+      {
+        "metric": "income_tax_expense",
+        "contribution_rmb_million": -191.3889999999999
+      },
+      {
+        "metric": "noncontrolling_profit",
+        "contribution_rmb_million": 45.419
+      }
+    ],
+    "fx_comparison": {
+      "prior_gain_loss_rmb_million": 120.13,
+      "current_gain_loss_rmb_million": -720.27,
+      "adverse_change_rmb_million": 840.4,
+      "operating_profit_ex_fx_prior_rmb_million": 5923.611,
+      "operating_profit_ex_fx_current_rmb_million": 7445.016,
+      "operating_profit_ex_fx_growth": 0.25683742568511003,
+      "note": "Analytical pre-tax comparison only; not issuer-adjusted profit, a tax adjustment or a cash-flow measure."
+    },
+    "conclusions": [
+      "海外收入减少主要由线上下降驱动，门店增长抵消了部分跌幅；不能称各渠道全面收缩。",
+      "销售及管理费用增速均低于收入，费用率小幅下降；不能将利润增速较低主要归因为费用失控。",
+      "毛利率小幅下降，汇兑损益转差是上半年报表经营利润增速落后于收入的主要直接拖累。",
+      "门店扩张收入不等于同店增长；不能由收入数据单独拆出销量、定价与汇率贡献。"
+    ]
+  }
+}

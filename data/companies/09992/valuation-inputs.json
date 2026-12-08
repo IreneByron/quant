@@ -1,0 +1,133 @@
+{
+  "symbol": "09992",
+  "valuation_date": "2026-12-08",
+  "currency": "CNY",
+  "share_count_proxy": 1334000000,
+  "cny_per_hkd_assumption": 0.856,
+  "quote": {
+    "price_hkd": 134,
+    "as_of": "2026-12-07",
+    "source": "quote"
+  },
+  "equity_bridge": {
+    "cash_equivalents_cny": 12442065000,
+    "term_deposits_cny": 1721960000,
+    "operating_cash_reserve_cny": 5000000000,
+    "post_june_cash_use_uncertainty_reserve_cny": 1000000000,
+    "noncontrolling_equity_deduction_cny": 229451000,
+    "restricted_cash_added_cny": 0,
+    "note": "六月余额起算；50亿元营运预留及10亿元后续现金使用预留均为分析假设，后者不是已核实回购支出。未加限制现金和其他投资。未声称是12月实时净现金。"
+  },
+  "scenarios": [
+    {
+      "name": "bear",
+      "annual_revenue_anchor_cny": 28000000000.0,
+      "revenue_growth": [
+        -0.1,
+        0,
+        0.03,
+        0.03,
+        0.02
+      ],
+      "operating_margins_after_cash_rent": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "discount_rate": 0.14,
+      "terminal_growth": 0.015,
+      "incremental_sales_to_capital": 2.5,
+      "terminal_roic": 0.15,
+      "tax_rate": 0.25
+    },
+    {
+      "name": "base",
+      "annual_revenue_anchor_cny": 32000000000.0,
+      "revenue_growth": [
+        0,
+        0.08,
+        0.08,
+        0.06,
+        0.04
+      ],
+      "operating_margins_after_cash_rent": [
+        0.33,
+        0.34,
+        0.34,
+        0.34,
+        0.34
+      ],
+      "discount_rate": 0.115,
+      "terminal_growth": 0.025,
+      "incremental_sales_to_capital": 3,
+      "terminal_roic": 0.2,
+      "tax_rate": 0.25
+    },
+    {
+      "name": "bull",
+      "annual_revenue_anchor_cny": 36000000000.0,
+      "revenue_growth": [
+        0.12,
+        0.12,
+        0.1,
+        0.08,
+        0.06
+      ],
+      "operating_margins_after_cash_rent": [
+        0.36,
+        0.37,
+        0.38,
+        0.38,
+        0.38
+      ],
+      "discount_rate": 0.1,
+      "terminal_growth": 0.03,
+      "incremental_sales_to_capital": 4,
+      "terminal_roic": 0.25,
+      "tax_rate": 0.25
+    }
+  ],
+  "method": "5个未来滚动年度、年末折现FCFF+永续终值；利润率为扣现金租金后的正常经营利润率。终值另扣长期增长再投资；不释放衰退期资本，不加回SBC，不再扣租赁负债。",
+  "cashflow_convention": "正常经营利润已扣现金租金；NOPAT按25%正常税率。维护性资本开支假设等于非租赁折旧摊销，另以增量销售/资本周转率扣净增长投资；并非历史FCF简单外推。",
+  "forecast_anchor_note": "收入280/320/360亿元均为恢复期正常年度分析锚点，不是已披露2026收入、管理层指引或精确2027财年预测。",
+  "sensitivity": {
+    "discount_rates": [
+      0.1,
+      0.105,
+      0.11,
+      0.115,
+      0.12,
+      0.125,
+      0.13
+    ],
+    "terminal_growth_rates": [
+      0.02,
+      0.025,
+      0.03
+    ]
+  },
+  "pe_crosscheck": {
+    "normalised_parent_profit_cny": [
+      7000000000,
+      8000000000
+    ],
+    "multiples": [
+      16,
+      18
+    ],
+    "note": "分析假设而非可比公司统计；PE直接产生股权价值，不额外再加现金。"
+  },
+  "judgment_range_hkd": [
+    80,
+    110
+  ],
+  "judgment_note": "DCF为主的审慎核心判断区间；不代表所有情景范围，也不代表统计置信区间。",
+  "limitations": [
+    "最新完整资产负债数据仍为6月底，后续现金及回购/注销未完整滚动核实。",
+    "净非经营资产与少数股东索偿采用近似；未来少数股东分配风险由折现率和利润率吸收，非分子公司SOTP。",
+    "股数代理与汇率均为估值假设；无额外回购提升EPS假设。",
+    "折现率并非实时CAPM估计，永续经营取决于公司能持续孵化IP；终值可能高估短命爆款业务。"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "document_id": "2025_Q1_quarterly_update",
+  "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0422/2025042200953.pdf",
+  "source_sha256": "ab4519b5766077c4550487e2c1aa96273acae9948d363fbc9d5c78340d8e6338",
+  "report_year": 2025,
+  "report_period": "Q1",
+  "published_at": "2025-04-22",
+  "page_count": 2,
+  "extraction_engine": "pypdfium2.get_text_bounded",
+  "unit_policy": "Original table headings are authoritative. Numeric tokens may include note references, years, ratios, shares, USD/HKD and RMB amounts. Never treat the raw numeric array as a uniform money series.",
+  "dash_policy": "Raw dash preserved; numeric null does not automatically mean zero.",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "section": "business_update",
+      "text": "1\nHong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility \nfor the contents of this announcement, make no representation as to its accuracy or completeness and expressly \ndisclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the \ncontents of this announcement.\nPOP MART INTERNATIONAL GROUP LIMITED\n泡泡瑪特國際集團有限公司\n(Incorporated in the Cayman Islands with limited liability)\n(Stock Code: 9992)\nLATEST BUSINESS UPDATE FOR THE FIRST QUARTER OF 2025\nThis announcement is made by the board of directors (the “Board”) of Pop Mart International \nGroup Limited (the “Company”, together with its subsidiaries and consolidated affiliated entities, \nthe “Group”) on a voluntary basis to inform the shareholders of the Company and potential \ninvestors about the latest business update of the Group.\nOverall Revenue Performance in the First Quarter of 2025\nOverall revenue (unaudited) for the first quarter of 2025 recorded a period-on-period increase \nof 165%-170% as compared to the first quarter of 2024, among which, revenue attributed from \noperations in the PRC recorded a period-on-period increase of 95%-100% and revenue attributed \nfrom operations overseas1\n recorded a period-on-period increase of 475%-480%.\nRevenue Performance by Each Respective Channel of Operations in the PRC in the First \nQuarter of 2025\nThe revenue (unaudited) attributed from each respective channel of the operations in the PRC for \nthe first quarter of 2025 as compared to the first quarter of 2024 is as follows:\n(1) for offline channels, a period-on-period increase of 85%-90% was recorded; and\n(2) for online channels, a period-on-period increase of 140%-145% was recorded.\n1\n Refers to countries and regions other than the Mainland China, Hong Kong, Macau and Taiwan",
+      "rows": []
+    },
+    {
+      "pdf_page": 2,
+      "section": "business_update",
+      "text": "2\nRevenue Performance by Each Respective Region of Operations Overseas in the First \nQuarter of 2025\nThe revenue (unaudited) attributed from each respective region of the operations overseas for the \nfirst quarter of 2025 as compared to the first quarter of 2024 is as follows:\n(1) for Asia Pacific2\n, a period-on-period increase of 345%-350% was recorded;\n(2) for America, a period-on-period increase of 895%-900% was recorded; and\n(3) for Europe, a period-on-period increase of 600%-605% was recorded.\nThis announcement is based on the Board’s preliminary review of the relevant management \naccounts of the Group and the information currently available to the Board, and it is not \nbased on any figures and information which have been audited or reviewed by the Group’s \nauditors. The information contained in this announcement may be subject to change and \nadjustment. Shareholders of the Company and potential investors are advised to exercise \ncaution when dealing in the Company’s securities.\nBy order of the Board\nPOP MART INTERNATIONAL GROUP LIMITED\nWang Ning\nExecutive Director, Chairman of the Board and Chief Executive Officer\nHong Kong, April 22, 2025\nAs at the date of this announcement, the executive Directors are Mr. Wang Ning, Ms. Liu Ran, Mr. \nSi De and Mr. Moon Duk Il, the non-executive Directors are Mr. Tu Zheng and Mr. He Yu, and \nthe independent non-executive Directors are Mr. Zhang Jianjun, Mr. Wu Liansheng and Mr. Ngan \nKing Leung Gary.\n2\n Refers to other countries and regions in Asia and Oceania other than the PRC.",
+      "rows": [
+        {
+          "line": 20,
+          "label_raw": "Hong Kong, April",
+          "numeric_tokens_raw": [
+            "22,",
+            "2025"
+          ],
+          "numeric_values": [
+            22,
+            2025
+          ],
+          "raw_line": "Hong Kong, April 22, 2025",
+          "preceding_context": [
+            "POP MART INTERNATIONAL GROUP LIMITED",
+            "Wang Ning",
+            "Executive Director, Chairman of the Board and Chief Executive Officer"
+          ],
+          "status": "raw_extraction_column_semantics_not_inferred"
+        }
+      ]
+    }
+  ]
+}

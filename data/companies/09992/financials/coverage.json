@@ -1,0 +1,63 @@
+{
+  "listing_date": "2020-12-11",
+  "as_of": "2026-12-08",
+  "years": [
+    {
+      "year": 2020,
+      "annual_report": true,
+      "interim_report": false,
+      "q1_update": false,
+      "q3_update": false
+    },
+    {
+      "year": 2021,
+      "annual_report": true,
+      "interim_report": true,
+      "q1_update": false,
+      "q3_update": true
+    },
+    {
+      "year": 2022,
+      "annual_report": true,
+      "interim_report": true,
+      "q1_update": true,
+      "q3_update": true
+    },
+    {
+      "year": 2023,
+      "annual_report": true,
+      "interim_report": true,
+      "q1_update": true,
+      "q3_update": true
+    },
+    {
+      "year": 2024,
+      "annual_report": true,
+      "interim_report": true,
+      "q1_update": true,
+      "q3_update": true
+    },
+    {
+      "year": 2025,
+      "annual_report": true,
+      "interim_report": true,
+      "q1_update": true,
+      "q3_update": true
+    },
+    {
+      "year": 2026,
+      "annual_report": false,
+      "interim_report": true,
+      "q1_update": true,
+      "q3_update": true
+    }
+  ],
+  "notes": [
+    "2020年报覆盖全年，其中大部分期间在上市之前；比较列中的2019及更早数据不作为上市后独立报告。",
+    "2020H1、Q1、Q3早于上市日，不属于上市后独立定期披露。",
+    "2021Q1未在指定港交所公告目录检索到独立业务更新；这不是零收入，也未由H1反推。",
+    "2026全年与2026Q4尚未发布；Q1/Q3更新不等同完整财务报表。",
+    "港澳台曾归海外、后纳入中国口径，历年地区分类须读原表，不能直接拼接。",
+    "所有数值行均保留表头与页码，但原始提取不等于每张附注表已完成统一字段映射和逐项审计。"
+  ]
+}

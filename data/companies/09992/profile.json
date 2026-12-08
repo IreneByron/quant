@@ -1,0 +1,257 @@
+{
+  "symbol": "09992",
+  "name": "泡泡玛特",
+  "research_date": "2026-12-08",
+  "currency": "CNY",
+  "fact_unit": "RMB million unless specified",
+  "sources": {
+    "interim_report": {
+      "title": "2026中期报告，现金流PDF第70–71页、IP第26页、库存第33页",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400545_c.pdf"
+    },
+    "interim_release": {
+      "title": "2026中期业绩公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000353.pdf"
+    },
+    "q3": {
+      "title": "2026Q3业务更新，非完整季度财报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700268.pdf"
+    },
+    "q1": {
+      "title": "2026Q1业务更新",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0512/2026051200579.pdf"
+    },
+    "annual": {
+      "title": "2025全年业绩",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500285.pdf"
+    },
+    "shares": {
+      "title": "截至2026-11-30月报表，第2页",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120101468.pdf"
+    },
+    "quote": {
+      "title": "2026-12-07已完成收盘134港元，非实时价",
+      "url": "https://stockanalysis.com/quote/hkg/9992/history/"
+    }
+  },
+  "historical": {
+    "2025FY": {
+      "revenue": 37120.052,
+      "parent_profit": 12775.689,
+      "source": "annual"
+    },
+    "2025H1": {
+      "revenue": 13876.276,
+      "gross_profit": 9761.064,
+      "operating_profit": 6043.741,
+      "consolidated_profit": 4681.713,
+      "parent_profit": 4574.368,
+      "cfo": 5977.473,
+      "cash_tax_paid": 1189.626,
+      "cash_generated_before_interest_and_tax": 6975.42,
+      "capex_ppe": 353.623,
+      "capex_intangibles": 20.9,
+      "lease_cash_payments": 263.592,
+      "source": "interim_report",
+      "selling_expense": 3192.59,
+      "administrative_expense": 770.405,
+      "expected_credit_loss_reversal_net": -0.746,
+      "other_income": 67.232,
+      "other_gain_loss_net": 179.186,
+      "exchange_gain_loss": 120.13,
+      "finance_income_net": 65.506,
+      "equity_method_profit": 47.625,
+      "income_tax_expense": 1475.159,
+      "noncontrolling_profit": 107.345
+    },
+    "2026H1": {
+      "revenue": 17172.921,
+      "gross_profit": 11965.74,
+      "operating_profit": 6724.746,
+      "consolidated_profit": 5100.31,
+      "parent_profit": 5038.384,
+      "cfo": 3637.324,
+      "cash_tax_paid": 3219.674,
+      "cash_generated_before_interest_and_tax": 6764.282,
+      "capex_ppe": 673.56,
+      "capex_intangibles": 50.579,
+      "lease_cash_payments": 502.889,
+      "rou_depreciation": 451.934,
+      "exchange_loss": 720.27,
+      "source": "interim_report",
+      "selling_expense": 3931.123,
+      "administrative_expense": 926.526,
+      "expected_credit_loss_reversal_net": 2.651,
+      "other_income": 302.837,
+      "other_gain_loss_net": -688.833,
+      "exchange_gain_loss": -720.27,
+      "finance_income_net": 11.479,
+      "equity_method_profit": 30.633,
+      "income_tax_expense": 1666.548,
+      "noncontrolling_profit": 61.926
+    }
+  },
+  "ip_2026H1": {
+    "THE_MONSTERS": {
+      "revenue": 4454.361,
+      "prior_revenue": 4814.017,
+      "share": 0.26
+    },
+    "Twinkle_Twinkle": {
+      "revenue": 2649.969,
+      "prior_revenue": 389.363,
+      "share": 0.154
+    },
+    "source": "interim_report"
+  },
+  "region_2026H1": {
+    "PRC": {
+      "revenue": 12200.509,
+      "prior_revenue": 8282.812
+    },
+    "overseas": {
+      "revenue": 4972.412,
+      "prior_revenue": 5593.464
+    },
+    "source": "interim_release",
+    "asia_pacific_ex_PRC": {
+      "revenue": 2575.045,
+      "prior_revenue": 2850.902
+    },
+    "americas": {
+      "revenue": 1891.637,
+      "prior_revenue": 2264.882
+    },
+    "europe_other": {
+      "revenue": 505.73,
+      "prior_revenue": 477.68
+    },
+    "source_detail": {
+      "source": "interim_report",
+      "pdf_page": 17,
+      "printed_page": 16,
+      "note": "中国口径包括港澳台；海外为亚太（中国以外）、美洲、欧洲及其他。"
+    }
+  },
+  "2026Q3_revenue_yoy_ranges": {
+    "group": [
+      -0.5,
+      -0.45
+    ],
+    "PRC": [
+      -0.3,
+      -0.25
+    ],
+    "asia_pacific_ex_PRC": [
+      -0.7,
+      -0.65
+    ],
+    "america": [
+      -0.75,
+      -0.7
+    ],
+    "europe_other": [
+      -0.55,
+      -0.5
+    ],
+    "source": "q3",
+    "status": "未经审计或核阅的管理账目初步区间，不是已披露季度收入绝对值或净利润"
+  },
+  "inventory": {
+    "2025-12-31": 5472.839,
+    "2026-06-30": 6101.53,
+    "turnover_days_2025FY": 123,
+    "turnover_days_2026H1": 201,
+    "source": "interim_report",
+    "note": "周转天数比较基准为全年对半年，且有季节性；管理层称为海外扩张备货，不直接等同滞销"
+  },
+  "balance_2026_06_30": {
+    "cash_equivalents": 12442.065,
+    "term_deposits": 1721.96,
+    "restricted_cash": 227.402,
+    "noncontrolling_equity": 229.451,
+    "lease_liabilities": 3727.572,
+    "source": "interim_release"
+  },
+  "share_facts": {
+    "issued_shares_2026_11_30": 1331779203,
+    "h1_weighted_diluted": 1327866000,
+    "h1_restricted_share_dilution": 1876000,
+    "note": "最新月报发行股数不等于扣回购待注销股、奖励计划持股后的经济股数。估值使用13.34亿股保守代理，非精确12月8日稀释股数。"
+  },
+  "limitations": [
+    "最新完整财务截止2026-06-30；Q3只有收入变动区间，未披露净利润、库存及现金流。",
+    "高基数可以解释同比幅度，不能证明需求未下降；未核实同店及销量，不能定量拆分。",
+    "经营现金流、减资本开支代理、估值FCFF三者不是同一口径。",
+    "现金流含利息收入，租赁付款列融资活动；租后代理需再扣租赁现金支付，未扣并购及金融投资。"
+  ],
+  "overseas_channels_2026H1": {
+    "retail_stores": {
+      "revenue": 3022.301,
+      "prior_revenue": 2502.062
+    },
+    "online": {
+      "revenue": 1433.325,
+      "prior_revenue": 2560.742
+    },
+    "roboshops": {
+      "revenue": 171.572,
+      "prior_revenue": 142.443
+    },
+    "wholesale_other": {
+      "revenue": 345.214,
+      "prior_revenue": 388.217
+    },
+    "source": "interim_release",
+    "pdf_page": 9,
+    "note": "金额人民币百万元；零售门店与机器人商店分别列示，不重复计入线下合计。"
+  },
+  "americas_channel_context_2026H1": {
+    "offline": {
+      "revenue": 1007.0,
+      "prior_revenue": 842.4
+    },
+    "online": {
+      "revenue": 722.1,
+      "prior_revenue": 1326.6
+    },
+    "retail_store_count": {
+      "current": 86,
+      "prior": 41
+    },
+    "source": "interim_report",
+    "pdf_page": 24,
+    "printed_page": 23,
+    "note": "该处金额为管理层讨论中四舍五入值，不能替代千元明细；新增门店可能贡献线下增长，无法推断同店增长。",
+    "management_explanation": "公司称核心IP热度回归常态，线上流量及获客能力仍在建设；拟强化用户运营和转化。"
+  },
+  "earnings_detail_provenance": {
+    "source": "interim_release",
+    "income_statement_pdf_page": 2,
+    "fx_note_pdf_page": 11,
+    "normalisation_note": "exchange_gain_loss为有符号损益；剔除汇兑只作税前经营利润机械比较，不作公司官方调整纯利，不假定税后金额或现金影响。",
+    "gross_margin_management_explanation": "公司称高毛利海外销售占比下降及原材料采购成本上升。"
+  },
+  "research_files": {
+    "report": "report.html",
+    "facts": "profile.json",
+    "valuation_assumptions": "valuation-inputs.json",
+    "derived_analysis_and_valuation": "valuation.json",
+    "reproduce_command": "python3 scripts/value_popmart.py"
+  },
+  "financial_archive": {
+    "listing_date": "2020-12-11",
+    "as_of": "2026-12-08",
+    "index": "financials/index.html",
+    "manifest": "financials/manifest.json",
+    "main_statements": "financials/main-statements.json",
+    "coverage": "financials/coverage.json",
+    "validation": "financials/validation.json",
+    "documents_count": 35,
+    "full_annual_reports": 6,
+    "full_interim_reports": 6,
+    "results_announcements": 12,
+    "quarterly_updates": 11,
+    "note": "原始PDF完整保存，主报表按年度/半年度分别结构化；复杂附注保留表头、上下文及原始数值行，不假定已统一口径。"
+  }
+}

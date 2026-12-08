@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "document_id": "2023_Q1_quarterly_update",
+  "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0419/2023041900486.pdf",
+  "source_sha256": "aadefe53e0ff89fd29ccf4424c1a76c162a829defecdd3db9e95d934b0726a17",
+  "report_year": 2023,
+  "report_period": "Q1",
+  "published_at": "2023-04-19",
+  "page_count": 2,
+  "extraction_engine": "pypdfium2.get_text_bounded",
+  "unit_policy": "Original table headings are authoritative. Numeric tokens may include note references, years, ratios, shares, USD/HKD and RMB amounts. Never treat the raw numeric array as a uniform money series.",
+  "dash_policy": "Raw dash preserved; numeric null does not automatically mean zero.",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "section": "business_update",
+      "text": "1\nHong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility \nfor the contents of this announcement, make no representation as to its accuracy or completeness and expressly \ndisclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the \ncontents of this announcement.\nPOP MART INTERNATIONAL GROUP LIMITED\n泡泡瑪特國際集團有限公司\n(Incorporated in the Cayman Islands with limited liability)\n(Stock Code: 9992)\nLATEST BUSINESS UPDATE\nFOR THE FIRST QUARTER OF 2023\nThis announcement is made by the board of of directors (the “Board”) of Pop Mart International \nGroup Limited (the “Company”, together with its subsidiaries and consolidated affiliated entities, \nthe “Group”) on a voluntary basis to inform the shareholders of the Company and potential \ninvestors about the latest business update of the Group.\nOverall Revenue Performance in the First Quarter of 2023\nOverall revenue (unaudited) for the first quarter of 2023 recorded a period-on-period increase of \n0%-5% as compared to the first quarter of 2022, among which, revenue attributed from operations \nin Mainland China recorded a period-on-period decrease of 5%-10% and revenue attributed from \noperations in Hong Kong, Macao, Taiwan and overseas recorded a period-on-period increase of \n160%-165%.\nRevenue Performance by Channel of Mainland China in the First Quarter of 2023\nThe revenue (unaudited) attributed from each respective channel of the operations in the Mainland \nChina for the first quarter of 2023 as compared to the first quarter of 2022 is as follows:\n(i) for retail stores operations, a period-on-period increase of 5%-10% was recorded;\n(ii) for roboshops operations, a period-on-period increase of 15%-20% was recorded;\n(iii) for Pop Draw operations, a period-on-period decrease of 40%-45% was recorded;\n(iv) for the operations of e-commerce platforms and other online platforms, a period-on-period \ndecrease of 5%-10% was recorded, of which the operations for Tik-Tok flagship store \nrecorded a period-on-period increase of 305%-310% and the operations for Tmall flagship \nstore recorded a period-on-period decrease of 40%-45%; and\n(v) for the operations in wholesales and other channels, a period-on-period increase of 5%-10% \nwas recorded.",
+      "rows": []
+    },
+    {
+      "pdf_page": 2,
+      "section": "business_update",
+      "text": "2\nThis announcement is based on the Board’s preliminary review of the relevant management \naccounts of the Group and the information currently available to the Board, and it is not \nbased on any figures and information which have been audited or reviewed by the Group’s \nauditors. The information contained in this announcement may be subject to change and \nadjustment. Shareholders of the Company and potential investors are advised to exercise \ncaution when dealing in the Company’s securities.\nBy order of the Board\nPOP MART INTERNATIONAL GROUP LIMITED\nWang Ning\nExecutive Director, Chairman of the Board and Chief Executive Officer\nHong Kong, 19 April 2023\nAs at the date of this announcement, the executive Directors are Mr. Wang Ning, Ms. Yang Tao, \nMs. Liu Ran and Mr. Si De, the non-executive Directors are Mr. Tu Zheng and Mr. He Yu, and \nthe independent non-executive Directors are Mr. Zhang Jianjun, Mr. Wu Liansheng and Mr. Ngan \nKing Leung Gary.",
+      "rows": []
+    }
+  ]
+}

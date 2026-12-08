@@ -1,0 +1,1566 @@
+PDF PAGE 1
+1
+Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility
+for the contents of this announcement, make no representation as to its accuracy or completeness and expressly
+disclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the
+contents of this announcement.
+POP MART INTERNATIONAL GROUP LIMITED
+泡泡瑪特國際集團有限公司
+(Incorporated in the Cayman Islands with limited liability)
+(Stock Code: 9992)
+INTERIM RESULTS ANNOUNCEMENT
+FOR THE SIX MONTHS ENDED 30 JUNE 2025
+INTERIM RESULTS HIGHLIGHTS
+Six months ended 30 June
+(Unaudited) (Unaudited)
+2025 2024 Change
+RMB’000 RMB’000 (%)
+Revenue 13,876,276 4,557,831 204.4%
+Gross profit 9,761,064 2,919,105 234.4%
+Operating profit 6,043,741 1,126,417 436.5%
+Profit before income tax 6,156,872 1,228,438 401.2%
+Profit for the period 4,681,713 964,142 385.6%
+Profit attributable to owners of
+ the Company 4,574,368 921,333 396.5%
+Non-IFRS adjusted net profit 4,709,630 1,017,625 362.8%
+Basic earnings per share (RMB cents) 344.17 69.49 395.3%
+Diluted earnings per share (RMB cents) 342.95 69.22 395.4%
+The board (the “Board”) of directors (the “Directors”) of Pop Mart International Group Limited
+(the “Company”) is pleased to announce the unaudited consolidated results of the Company, its
+subsidiaries and consolidated affiliated entities (the “Group”) for the six months ended 30 June
+2025 (the “Reporting Period”). The contents of this interim results announcement have been
+prepared in accordance with applicable disclosure requirements under the Rules Governing the
+Listing of Securities on The Stock Exchange of Hong Kong Limited (the “Listing Rules”) in
+relation to preliminary announcements of interim results.
+
+PDF PAGE 2
+2
+INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS AND
+OTHER COMPREHENSIVE INCOME
+Six months ended 30 June
+Note 2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Revenue 3 13,876,276 4,557,831
+Cost of sales 4 (4,115,212) (1,638,726)
+Gross profit 9,761,064 2,919,105
+Distribution and selling expenses 4 (3,192,590) (1,353,206)
+General and administrative expenses 4 (770,405) (434,410)
+Provision for impairment losses on financial assets (746) (2,589)
+Other income 5 67,232 31,586
+Other gains/(losses)-net 6 179,186 (34,069)
+Operating profit 6,043,741 1,126,417
+Finance income 7 93,870 105,993
+Finance expenses 7 (28,364) (22,218)
+Finance income-net 7 65,506 83,775
+Share of profit of investments accounted for
+using the equity method 11 47,625 18,246
+Profit before income tax 6,156,872 1,228,438
+Income tax expense 8 (1,475,159) (264,296)
+Profit for the period 4,681,713 964,142
+Profit for the period attributable to:
+Owners of the Company 4,574,368 921,333
+Non-controlling interests 107,345 42,809
+4,681,713 964,142
+
+PDF PAGE 3
+3
+Six months ended 30 June
+Note 2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Other comprehensive (loss)/income
+Items that may be reclassified to profit or loss
+– Currency translation differences 31,511 2,368
+Items that will not be reclassified to profit or loss
+– Currency translation differences (54,847) 103,338
+Other comprehensive (loss)/income
+for the period, net of tax (23,336) 105,706
+Total comprehensive income for the period 4,658,377 1,069,848
+Total comprehensive income for the period
+attributable to:
+– Owners of the Company 4,545,123 1,026,682
+– Non-controlling interests 113,254 43,166
+4,658,377 1,069,848
+Earnings per share for profit attributable to
+owners of the Company
+Basic (expressed in RMB cents per share) 10 344.17 69.49
+Diluted (expressed in RMB cents per share) 10 342.95 69.22
+
+PDF PAGE 4
+4
+INTERIM CONDENSED CONSOLIDATED BALANCE SHEET
+As at
+30 June
+As at
+31 December
+Note 2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Assets
+Non-current assets
+Property, plant and equipment 941,575 739,378
+Intangible assets 207,473 135,400
+Right-of-use assets 1,366,773 927,558
+Investments accounted for using the equity method 11 107,024 136,783
+Financial assets at fair value through profit or loss 421,934 411,880
+Prepayments and other receivables 127,886 136,563
+Deferred income tax assets 333,432 147,029
+Total non-current assets 3,506,097 2,634,591
+Current assets
+Trade receivables 12 971,579 477,723
+Inventories 2,273,691 1,524,521
+Prepayments and other receivables 748,214 576,594
+Financial assets at fair value through profit or loss 11,393 11,434
+Restricted cash 79,994 25,649
+Term deposits with initial term over three months and
+within one year 1,843,017 3,511,143
+Cash and cash equivalents 11,922,694 6,109,017
+Total current assets 17,850,582 12,236,081
+Total assets 21,356,679 14,870,672
+
+PDF PAGE 5
+5
+As at
+30 June
+As at
+31 December
+Note 2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Equity
+Share capital 13 882 882
+Shares held for share award scheme (8) (9)
+Other reserves 3,213,856 4,280,527
+Retained earnings 10,969,312 6,402,105
+Equity attributable to owners of the Company 14,184,042 10,683,505
+Non-controlling interests in equity 245,532 201,134
+Total equity 14,429,574 10,884,639
+Liabilities
+Non-current liabilities
+License fees payables 15 7,647 14,536
+Lease liabilities 996,260 601,469
+Total non-current liabilities 1,003,907 616,005
+Current liabilities
+Trade payables 14 1,627,664 1,010,109
+License fees payables 15 546,245 341,835
+Other payables 1,445,057 904,274
+Contract liabilities 855,216 188,577
+Lease liabilities 414,939 363,092
+Current income tax liabilities 1,034,077 562,141
+Total current liabilities 5,923,198 3,370,028
+Total liabilities 6,927,105 3,986,033
+Total equity and liabilities 21,356,679 14,870,672
+
+PDF PAGE 6
+6
+NOTES TO THE INTERIM CONDENSED CONSOLIDATED FINANCIAL INFORMATION
+1 GENERAL INFORMATION
+Pop Mart International Group Limited (the “Company”) was incorporated in the Cayman Islands on 9 May
+2019 as an exempted company with limited liability under the Companies Law (Cap. 22, Law 3 of 1961 as
+consolidated and revised) of the Cayman Islands. The address of the Company’s registered office is P O Box
+309, Ugland House, Grand Cayman, KY1-1104, Cayman Islands.
+The Company is an investment holding company. The Company and its subsidiaries (together, the “Group”)
+are principally engaged in the product design and development and sale of pop toys in the People’s Republic of
+China, including the regions of Hong Kong, Macau and Taiwan of the People’s Republic of China (the “PRC”)
+and certain overseas countries and regions. The ultimate holding company of the Company is GWF Holding
+Limited (formerly known as Grant Wang Holding Limited), which is controlled by Mr. Wang Ning and his
+spouse, Ms. Yang Tao.
+The Company’s shares have been listed on the Main Board of The Stock Exchange of Hong Kong Limited
+(“Hong Kong Stock Exchange”) since 11 December 2020 (the “Listing date”).
+This interim condensed consolidated financial information is presented in Renminbi (“RMB”), unless otherwise
+stated. This interim condensed consolidated financial information was approved for issue by the board of
+directors of the Company on 19 August 2025.
+This interim condensed consolidated financial information for the six months ended 30 June 2025 has not been
+audited.
+2 BASIS OF PREPARATION
+This interim condensed consolidated financial information for the six months ended 30 June 2025 has been
+prepared in accordance with International Accounting Standard 34 “Interim Financial Reporting” (“IAS 34”).
+The interim condensed consolidated financial information does not include all of the notes normally included in
+annual consolidated financial statements. Accordingly, this interim condensed consolidated financial information
+is to be read in conjunction with the Group’s annual consolidated financial statements for the year ended 31
+December 2024, which have been prepared in accordance with IFRS Accounting Standards.
+2.1 Accounting policies
+The accounting policies applied to the preparation of this interim condensed consolidated financial
+information are consistent with those applied in the annual financial statements for the year ended 31
+December 2024, except for the adoption of amended standards as set out below:
+Amended standards adopted by the Group
+The Group has applied the following amendments for the first time from 1 January 2025:
+Amendments to IAS 21 Lack of Exchangeability
+The amendments listed above did not have any impact on the amounts recognised in prior periods and are
+not expected to significantly affect the current or future periods.
+
+PDF PAGE 7
+7
+New or amended accounting standards and annual improvements not yet adopted
+Certain new or amended accounting standards and annual improvements have been published but are
+not mandatory for reporting period commencing 1 January 2025 and have not been early adopted by the
+Group.
+Amendments and interpretations Effective date
+Amendments to IFRS 9
+and IFRS 7
+Amendments to the Classification and Measurement of
+Financial Instruments
+1 January 2026
+Annual improvements Annual improvements to IFRS Accounting Standards –
+Volume 11
+1 January 2026
+IFRS 18 Presentation and Disclosure in Financial Statements 1 January 2027
+IFRS 19 Subsidiaries without Public Accountability: Disclosures 1 January 2027
+These new or amended accounting standards and annual improvements are not expected to have a material
+impact on the Group in the current or future reporting periods and on foreseeable future transactions,
+except that the adoption of IFRS 18 upon its effective date is expected to have certain pervasive impact
+on the presentation and disclosures of the Group’s consolidated financial statements as described in the
+Group’s annual consolidated financial statements for the year ended 31 December 2024.
+3 SEGMENT AND REVENUE INFORMATION
+The Group is principally engaged in brand development, design and sales of toys in the PRC and certain
+overseas countries and regions. The chief operating decision makers (“CODM”, being the executive directors
+of the Group) reviews the Group’s internal reporting in order to assess performance and allocate resources.
+Management has determined the operating segments based on these reports.
+In line with the Group’s organizational upgrades during the six months ended 30 June 2025, certain measures
+in relation to the financial performance of the PRC operations (the “PRC operations”) and overseas operations
+(the “Overseas operations”, which refers to countries and regions other than the Mainland China, Hong Kong,
+Macau and Taiwan) are reported to the CODM on a separate basis. As a result, there has been a change in the
+composition of the reportable segments of the Group during the current reporting period and the comparative
+segment and revenue information for the six months ended 30 June 2024 has been re-presented to conform
+with the current presentation. As at 30 June 2025 and for the period then ended, the Group had two reportable
+segments:
+• The PRC operations; and
+• The Overseas operations.
+The CODM assesses the performance of the operating segments mainly based on revenue and segment results.
+The revenue from external customers reported to CODM is measured as segment revenue, which is the revenue
+derived from customers in each segment. Segment results represent the operating profit earned by each segment
+excluding certain unallocated items which mainly include certain expenses attributable to certain corporate
+functional centres and backoffice functions of the Group.
+There were no separate segment assets and segment liabilities information provided to the CODM as CODM
+does not use this information to allocate resources to or evaluate the performance of the operating segments.
+
+PDF PAGE 8
+8
+The segment results and other items included in the interim condensed consolidated statement of profit or loss
+and other comprehensive income provided to the CODM for the reportable segments for the period ended 30
+June 2025 and 2024, respectively are as follows:
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+The PRC
+operations
+The Overseas
+operations Total
+The PRC
+operations
+The Overseas
+operations Total
+(Unaudited) (Unaudited) (Unaudited) (Unaudited) (Unaudited) (Unaudited)
+Revenue from external customers 8,282,812 5,593,464 13,876,276 3,521,231 1,036,600 4,557,831
+Segment results 4,049,193 2,469,468 6,518,661 1,262,004 350,899 1,612,903
+Unallocated expenses and
+other gains/losses (474,920) (486,486)
+Finance income-net 65,506 83,775
+Share of profit of investments
+accounted for using the
+equity method 47,625 18,246
+Profit before income tax 6,156,872 1,228,438
+Income tax expense (1,475,159) (264,296)
+Profit for the period 4,681,713 964,142
+Significant non-cash expenses
+Depreciation on property,
+plant and equipment 143,592 33,979 177,571 137,108 10,048 147,156
+Depreciation of right-of-use assets 179,215 74,969 254,184 188,758 24,983 213,741
+Amortisation of intangible assets 66,535 11,102 77,637 47,801 5,937 53,738
+As at 30 June 2025 and 31 December 2024, information about the Group’s non-current assets (other than
+financial assets at fair value through profit or loss and deferred income tax assets) which is presented based on
+geographical location of the assets, is as follow:
+As at
+30 June
+As at 31
+December
+2025 2024
+RMB’000 RMB’000
+The PRC operations 1,853,138 1,653,212
+The Overseas operations 897,593 422,470
+
+PDF PAGE 9
+9
+Breakdown of revenue by business lines is as follows:
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Revenue from the PRC operations
+Revenue from retail store sales 4,405,948 2,004,054
+Revenue from online sales 2,937,255 940,718
+Revenue from roboshop sales 678,298 337,575
+Revenue from wholesales and others 261,311 238,884
+Subtotal 8,282,812 3,521,231
+Revenue from the Overseas operations
+Revenue from retail store sales 2,502,062 613,082
+Revenue from online sales 2,560,742 240,490
+Revenue from roboshop sales 142,443 30,582
+Revenue from wholesales and others 388,217 152,446
+Subtotal 5,593,464 1,036,600
+Total 13,876,276 4,557,831
+During the six months ended 30 June 2025 and 2024, no revenue derived from transactions with a single
+customer represent 10% or more of the Group’s total revenue.
+
+PDF PAGE 10
+10
+4 EXPENSES BY NATURE
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Cost of inventories included in cost of sales 3,272,871 1,282,095
+Employee benefit expenses 992,685 657,748
+Transportation and logistics expenses 784,667 121,931
+Commissions and E-commerce platform service charges 642,451 206,785
+Expenses relating to short-term leases and variable leases
+not included in lease liabilities 513,331 162,848
+Design and license fees 451,171 192,352
+Advertising and marketing expenses 400,899 198,592
+Depreciation of right-of-use assets 254,184 213,741
+Depreciation on property, plant and equipment 177,571 147,156
+Taxes and surcharges 142,314 45,243
+Amortisation of intangible assets 77,637 53,738
+Impairment of inventory 4,302 1,185
+Auditor’s remuneration 1,700 1,500
+Others 362,424 141,428
+Total 8,078,207 3,426,342
+5 OTHER INCOME
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Government grants (i) 37,810 10,301
+Income from license fee and other services 25,769 18,949
+Others 3,653 2,336
+Total 67,232 31,586
+(i) The amounts represent government grants related to income which are received from the local government
+for the contribution to the local economic growth. There are no unfulfilled conditions or contingencies
+relating to these grants.
+
+PDF PAGE 11
+11
+6 OTHER GAINS/(LOSSES) – NET
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Changes in fair value of financial instruments at fair value
+through profit or loss 23,696 (33,305)
+Exchange gain or loss 120,130 (9,868)
+Gain on remeasuring existing 50% interests in a former joint
+venture upon business combination (i) 42,165 –
+Donation (3,351) (131)
+Others (3,454) 9,235
+Total 179,186 (34,069)
+(i) In June 2025, the Group acquired 50% equity interests of Pop Mart South Asia Pte. Ltd. (“Pop Mart
+South Asia”, a joint venture of the Group which is incorporated in Singapore and engaged in the sale
+of pop toys in Singapore) for a total consideration of SGD20,000,000 (equivalent to approximately
+RMB111,678,000). The Group recognised a gain of approximately RMB42,165,000 as a result of
+remeasuring at fair value of its 50% equity interests in Pop Mart South Asia held before the acquisition.
+7 FINANCE INCOME – NET
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Finance income
+– Interest income on cash and bank deposits 93,870 105,993
+Finance expenses
+– Interest expenses on lease liabilities (28,275) (19,766)
+– Others (89) (2,452)
+(28,364) (22,218)
+Finance income - net 65,506 83,775
+8 INCOME TAX EXPENSE
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Current income tax 1,661,562 275,915
+Deferred income tax credit (186,403) (11,619)
+Income tax expense 1,475,159 264,296
+Income tax expense is recognised based on management’s estimate of the weighted average effective annual
+income tax rate expected for the full financial year. The estimated average annual tax rate used for the six
+months ended 30 June 2025 is approximately 24.0% (six months ended 30 June 2024: 21.5%).
+
+PDF PAGE 12
+12
+9 DIVIDENDS
+During the six months ended 30 June 2025, the total dividends paid amounted to RMB1,083,288,000 or
+RMB81.46 cents per share (six months ended 30 June 2024: RMB373,025,000 or RMB28.21 cents per share),
+which are net of the dividend of RMB10,834,000 (six months ended 30 June 2024: RMB4,763,000) attributable
+to the shares held for the Post-IPO share award scheme (the “Share Award Scheme”).
+The Board did not recommend the payment of an interim dividend for the six months ended 30 June 2025.
+10 EARNINGS PER SHARE
+(a) Basic earnings per share
+Basic earnings per share is calculated by dividing the profit attributable to owners of the Company by the
+weighted average number of ordinary shares in issue less shares held for Share Award Scheme and shares
+repurchased by the Company for cancellation during the six months ended 30 June 2025 and 2024.
+Six months ended 30 June
+2025 2024
+(Unaudited) (Unaudited)
+Profit attributable to owners of the Company (RMB’000) 4,574,368 921,333
+Weighted average number of ordinary shares in issue less shares
+held for Share Award Scheme and shares repurchased by the
+Company for cancellation (in thousands) 1,329,096 1,325,920
+Basic earnings per share (expressed in RMB cents per share) 344.17 69.49
+(b) Dilute earnings per share
+The calculation of diluted earnings per share for the six months ended 30 June 2025 is set out below:
+Six months ended 30 June
+2025 2024
+(Unaudited) (Unaudited)
+Profit attributable to owners of the Company (RMB’000) 4,574,368 921,333
+Profit used to determine diluted earnings per share (RMB’000) 4,574,368 921,333
+Weighted average number of ordinary shares in issue less shares
+held for Share Award Scheme and shares repurchased by the
+Company for cancellation (in thousands) 1,329,096 1,325,920
+Adjustment for
+– Restricted Shares granted and assumed vested (in thousands) 4,721 5,181
+Weighted average number of shares for diluted earnings
+per shares (in thousands) 1,333,817 1,331,101
+Diluted earnings per share (expressed in RMB cents per share) 342.95 69.22
+For the six months ended 30 June 2025 and 2024, diluted earnings per share is calculated by adjusting the
+weighted average number of ordinary shares outstanding to assume conversion of all dilutive potential
+ordinary shares. The Company’s potentially dilutive ordinary shares comprised shares which may be
+granted and assumed vested under the Share Award Scheme. A calculation is done to determine the
+number of shares that could have been acquired at fair value (determined as the average market price
+of the Company’s ordinary shares during the reporting period) based on the monetary value of the
+subscription rights attached to the outstanding shares granted under the Share Award Scheme (defined
+as the “Restricted Shares”). The number of shares calculated as above is compared with the number of
+shares that would have been issued assuming the exercise of the Restricted Shares.
+
+PDF PAGE 13
+13
+11 INVESTMENTS ACCOUNTED FOR USING THE EQUITY METHOD
+The carrying amount of equity-accounted investments has changed as follows in the six months ended 30 June
+2025 and 2024:
+As at 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+Opening balance 136,783 107,001
+Share of profit for the period 47,625 18,246
+Dividends from joint ventures – (15,623)
+Transfer to a subsidiary (Note 6(i)) (74,527) –
+Currency translation difference (2,857) 3,304
+Ending balance 107,024 112,928
+12 TRADE RECEIVABLES
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Trade receivables (a)
+– Third parties 969,945 442,605
+– Related parties 12,468 44,033
+Subtotal 982,413 486,638
+Less: provision for impairment (b) (10,834) (8,915)
+Total trade receivables 971,579 477,723
+(a) For trade receivables from retail store sales, roboshop sales and online sales, the amounts are usually
+settled in cash, by credit/debit cards or through online payment platforms. For wholesale transactions,
+trade receivables are settled within the credit terms as agreed in sales contracts. The majority of these
+wholesalers are with credit terms of 30 to 90 days. Certain customers with good history and long-term
+relationship are extended preferential credit terms of up to 180 days.
+An aging analysis of the trade receivables based on invoice date is as follows:
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Within 3 months 905,163 472,557
+3 months to 6 months 70,351 9,752
+Over 6 months 6,899 4,329
+Total 982,413 486,638
+
+PDF PAGE 14
+14
+(b) The Group applies the IFRS 9 simplified approach to measure expected credit losses which use a lifetime
+expected loss allowance for all trade receivables.
+Movements in impairment of trade receivables is as follows:
+Six months ended 30 June
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Unaudited)
+As at 1 January 8,915 7,319
+Provision for impairment allowance of trade receivables 1,919 2,019
+As at 30 June 10,834 9,338
+13 SHARE CAPITAL AND TREASURY SHARES
+Authorised:
+Number of
+ordinary shares
+Nominal value of
+ordinary shares
+USD’000
+Ordinary shares of US$0.0001 each
+On 1 January 2024, 30 June 2024, 31 December 2024 and 30 June 2025 5,000,000,000 500
+Issued and fully paid ordinary shares:
+Number of
+ordinary
+shares
+Nominal
+value of
+ordinary
+shares
+Nominal
+value of
+ordinary
+shares
+Number of
+treasury
+shares
+Carrying
+value of
+treasury
+shares
+USD’000 RMB’000 RMB’000
+At 1 January 2024 1,348,243,150 136 885 (600,000) (10,468)
+Purchase of own shares (i) – – – (4,700,000) (78,031)
+Cancellation of repurchased shares (ii) (5,300,000) (1) (3) 5,300,000 88,499
+At 30 June 2024, 1 January 2025 and 30 June 2025 1,342,943,150 135 882 – –
+(i) During the six months ended 30 June 2024, the Company acquired 4,700,000 ordinary shares of the
+Company through purchases on the open market. The total amount paid to acquire the shares during the
+six months ended 30 June 2024 was HKD85,827,000 (equivalent to approximately RMB78,031,000). The
+highest price per share and the lowest per share paid for such repurchases during the six months ended 30
+June 2024 are HK$17.00 and HK$19.96, respectively.
+(ii) During the six months ended 30 June 2024, the Company cancelled 5,300,000 repurchased shares. As a
+result, the Company recognised a debit to share capital of USD530 (equivalent to RMB3,766), a debit to
+share premium of RMB88,495,000 and a credit to treasury shares of RMB88,499,000.
+14 TRADE PAYABLES
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Merchandise payables 1,627,664 1,010,109
+
+PDF PAGE 15
+15
+The credit terms of merchandise payables granted by the suppliers are usually current to 180 days. As at 30
+June 2025 and 31 December 2024, the aging analysis of the merchandise payables based on invoice date were as
+follow:
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+Within 30 days 1,520,105 589,043
+30 to 90 days 45,435 370,583
+90 to 180 days 22,698 18,452
+Over 180 days 39,426 32,031
+1,627,664 1,010,109
+15 LICENSE FEES PAYABLES
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+License fees payables 553,892 356,371
+Less: non-current portion (7,647) (14,536)
+Current portion 546,245 341,835
+The Group entered into various license agreements with artists to obtain exclusive and non-exclusive Licensed
+IPs. Pursuant to the license agreements, fixed minimum payments are payable in tranches during the contracted
+term while variable payments that depend on sales are payable in the period in which the condition that triggers
+those payments occurs.
+Analysis of license fees payables:
+As at
+30 June
+As at
+31 December
+2025 2024
+RMB’000 RMB’000
+(Unaudited) (Audited)
+1-2 year 4,096 11,703
+2-5 year 1,422 2,382
+More than 5 years 2,129 451
+Non-current 7,647 14,536
+Current 546,245 341,835
+
+PDF PAGE 16
+16
+MANAGEMENT DISCUSSION AND ANALYSIS
+BUSINESS REVIEW
+Aspiring to become the world’s Pop Mart, we are committed to building a new generation of
+world-class consumer brands, advancing our corporatization and internationalization strategy
+unwaveringly. Benefiting from the close cooperation among various departments of the Company
+and leveraging our outstanding IP operation capabilities and product research and development
+capabilities, we have launched a number of new IPs and new product series that gained popularity
+among consumers while providing quality services to consumers, which further enhanced the
+global recognition of Pop Mart’s brand and its IP, and achieved excellent sales performance.
+Notably, we were selected into the “100 Most Influential Companies 2025” published by the Time
+magazine for the first time.
+In the first half of 2025, the Company recorded a revenue of RMB13,876.3 million, representing
+a year-on-year increase of 204.4%. We drove sales growth across various channels in the PRC
+by catering to the customer’s needs of diversified categories and IPs, refining our operational
+efficiency, and recorded a revenue of RMB8,282.8 million, representing a year-on-year increase
+of 135.2%. By deeply promoting the localized operation, our business in Asia Pacific1
+ recorded a
+revenue of RMB2,850.9 million, representing a year-on-year increase of 257.8%. By stepping up
+the expansion of the international market and differentiating our channel positioning, our business
+in Americas recorded a revenue of RMB2,264.9 million, representing a year-on-year increase of
+1,142.3%. With unique product design and enhanced shopping experience, our business in Europe
+and other regions recorded a revenue of RMB477.7 million, representing a year-on-year increase
+of 729.2%.
+IP Incubation and Operation
+IP operation and creative design constitute key drivers for Pop Mart’s sustained and healthy growth.
+As a global leading platform for pop toy IPs, we explore highly-potential artists and designers
+worldwide. Leveraging our established IP operation ecosystem, we have consistently cultivated
+multiple popular pop cultural IP icons. Meanwhile, we continue to enhance innovation in product
+design and diversify our product portfolio to meet diverse demands of different fan groups, thereby
+creating more joy and surprises for consumers around the world.
+Based on the unique expression and design of each IP, we implemented differentiated operational
+strategies to continuously enhance IP popularity, advance the commercialization of IP, and
+ultimately strengthen IP vitality, driving robust sales performance. In the first half of 2025, a total
+of 13 artist IPs generated revenue exceeding RMB100 million. Among these, THE MONSTERS,
+MOLLY, SKULLPANDA, CRYBABY, and DIMOO generated revenues of RMB4,814.0 million,
+RMB1,357.2 million, RMB1,220.5 million, RMB1,218.2 million, and RMB1,105.1 million,
+respectively, during the Reporting Period.
+LABUBU, a member of THE MONSTERS family, ascended to global IP prominence through
+its distinctive artistic appeal, emerging as one of the world’s most sought-after IPs in the first
+half of 2025. Marking the 10th anniversary of THE MONSTERS, our sustained IP cultivation
+and careful operation as well as product refinement and innovation culminated in the launch of
+the third generation of LABUBU Vinyl Plush “Big into Energy” series, which ignited a global
+phenomenon across major countries and regions and captivated fans worldwide. Concurrently, the
+“Wacky Mart” series figure toys extended the “Almost Hidden” aesthetic, authentically embodying
+LABUBU’s persona and resonating deeply with fans. We remain committed to refining operations,
+launching superior designs, and unlocking the value of IPs, propelling LABUBU toward enduring
+global IP stature.
+1. Refer to other Asian and Oceanian countries and regions except the PRC
+
+PDF PAGE 17
+17
+MOLLY, our most iconic classic IP, continues to showcase strong vitality through diversified
+commercialized operation. ANGRY MOLLY, which we created based on emotional expression
+and expression changes, is well received by the wider society with a more groundbreaking style,
+and kept MOLLY refreshed. In the first half of this year, we continued to deepen our operations,
+launching BABY MOLLY’s “Pocket Friends” rotocast plush accessories which emphasized
+companionship and emotional healing for fans; and ROYAL MOLLY and SPACE MOLLY
+adopted premium positioning, further elevating their cultural symbolism and market influence via
+cross-sector collaborations and content innovation.
+SKULLPANDA continued to take a diversified design approach to relentlessly generate fresh
+creativity and transcend stylistic boundaries. In the first half of the year, the brand launched
+the “L’impressionnisme” series plush doll, inspired by Impressionist color palettes, offering a
+therapeutic experience that resonates with nature and inner emotions. “The Paradox” series figure
+toys explores the interplay between internal and external conflicts, articulated through six thematic
+dimensions – life, emotion, direction, wealth, rules, and exploration. Combining sculptural
+forms, mineral-inspired textures, and gradient hues, the series showcases the allure of artistic
+craftsmanship, delivering a multifaceted art and collectible experience for fans.
+CRYBABY, grounded in its philosophy that “Everybody Cries Sometimes! ”, unveiled the “Crying
+for Love” series figure toys. Transforming into the God of Love, the series interprets diverse
+narratives through tears, conveying the essence of love and empowering fans. Simultaneously,
+CRYBABY continuously explored and pushed creative boundaries with the launch of its “Wild but
+Cutie” rotocast plush accessories – a rule-defying accessory that encourages wearers to embrace
+their true selves and celebrate individuality.
+DIMOO continues to grow with more possibilities. The “DIMOO WORLD × Disney” series,
+based on the unified theme, has developed a full range of products that captivated fans globally.
+Meanwhile, we launched the world’s first DIMOO Earth Day figure toys with 55% recycled
+materials, innovating the path of biological protection and calling on fans worldwide to become
+guardians of the Earth together with DIMOO.
+HIRONO cultivates a distinctive spiritual universe through its iconically soothing design language,
+becoming a spiritual sanctuary for many fans. On 21 February 2025, we inaugurated Hirono’s first
+store in Shanghai, which fully showcases HIRONO’s world, with categories spanning pop toys,
+clothing, artistic household, sculptures and more, striving to create a unique lifestyle exclusively
+for Hirono.
+Twinkle Twinkle (星星人), one of our emerging IPs with the most rapid growth, touches hearts
+with stories of courage, longing, and love, wishing every fan with a reflection of themselves in
+different Twinkle Twinkle. The “Be a little Star” figure toys and plush products, launched in the
+first half of this year and inspired by Twinkle Twinkle’s unique iconic slogan, capture the moment
+of courage into tangible warmth. They awaken people’s childlike innocence, silently guarding and
+continually inspiring every fan. The interactive performances with POP LAND’s star friends have
+made the image of Twinkle Twinkle more vivid and lively, which not only narrowed the distance
+with fans, but also strengthened their emotional bonds. Through multi-dimensional operational
+initiatives, Twinkle Twinkle has quickly gained popularity and recognition.
+
+PDF PAGE 18
+18
+We continued to explore and expand the scope of licensed IPs by launching a series of pop garage
+kits and co-branded products in different types and diversified styles to meet the needs and
+interests of different consumers. Through cooperation with various copyright owners of anime,
+games and movies, we brought more choices and surprises to our fans. During the Spring Festival,
+the “NeZha 2 Born Bonds” Series figure toys were released simultaneously with the movie. With
+their exquisite design, they were well-received and praised by the majority of audiences. At the
+same time, we continued to expand the territories of IP licensing, and already obtained global
+licenses for most of our licensed IPs, bringing a more unique pop toy experience to consumers
+around the world.
+In the first half of 2025, plush products achieved a revenue of RMB6,139.2 million, representing
+a year-on-year increase of 1,276.2% and accounting for 44.2% of our revenue. With a focus on IP
+as the core, we tailor plush product lines that are style-consistent and significantly differentiated
+by accurately grasping the personality traits and spiritual essence of different IPs. In addition,
+relying on the product experience of LABUBU rotocast plush, we take rotocast craftsmanship
+as the foundation, combined with spray-painting technology and fashion fabrics to present the
+characteristics of different IPs and endow them with stronger vitality and recognition, thereby
+enhancing our product competitiveness.
+In the first half of the year, we launched nearly 20 plush products for 10 IPs, covering both
+soft-faced and hard-faced styles in various sizes and materials. The upgrade of plush fabrics
+has enriched the soft texture of the products, with interactive features achieved through
+different crafting techniques, which has transformed soft plush products from merely providing
+companionship to offering enhanced playability. For instance, LABUBU “Big into Energy” series
+offers both visual beauty and tactile experience based on a combination of rotocast plush with
+tie-dye crafting; SKULLPANDA “L’impressionnisme” series vividly portrays facial make-up
+through PVC injection molding, with movable eyes adding an exquisite and lively touch; BABY
+MOLLY, transformed into a palm-sized kitten, has become “Pocket Friends” for fans; CRYBABY
+“Wild but Cutie” series of rotocast plush toys, featuring long, slender, and small-sized plush, has
+become a popular accessory for fashion ensembles; PUCKY “BEANIE BUBBLE UP” series of
+plush accessories incorporates built-in airbags that can blow out colorful bubbles; and HACIPUPU
+“Gummy Bear” series of rotocast plush accessories infuses a sweet gummy bear scent. Thanks
+to the outstanding display and styling capabilities of such products, these initiatives have not
+only deepened emotional connections with existing fans but also attracted more young fans from
+different countries and regions for the brand and IPs, solidifying the advantageous position for our
+plush products among young consumers.
+2025 is the fifth year since we launched MEGA COLLECTION, and the brand operation
+has gradually entered a mature stage. During the period, we have opened one POP MART
+COLLECTION boutique store each in Chengdu SKP and Beijing SKP-S. MEGA COLLECTION
+focuses on trends, art, and IP content, using trendy collectible toys as a medium to explore
+aesthetic expressions, capture the inspirations of the era, and empower young people to become
+collectors of contemporary culture. In the first half of 2025, MEGA COLLECTION achieved a
+total revenue of RMB1,007.1 million, accounting for 7.3% of our revenue.
+
+PDF PAGE 19
+19
+Consumer Access
+– Offline channels
+As of 30 June 2025, we operated 571 stores in 18 countries globally, with a net increase of
+40 stores in the first half of this year. We operated 2,597 roboshops, with a net increase of
+105 roboshops in the first half of this year.
+In the PRC, we focused on enhancing the brand experience for customers, continuously
+improving service quality and channel operational efficiency through precision management.
+During the Reporting Period, there was a net increase of 12 physical stores, increasing
+the number of stores from 431 as of 31 December 2024 to 443 as of 30 June 2025. In
+Asia Pacific, we strengthened refined operations, effectively implemented tourism retail
+strategy, and opened stores in globally renowned tourist destinations and airports. During
+the Reporting Period, there was a net increase of 5 physical stores, increasing the number of
+stores from 64 as of 31 December 2024 to 69 as of 30 June 2025. In Americas, we focused on
+the U.S. market, rapidly expanding our market coverage to strengthen brand and IP influence.
+During the Reporting Period, there was a net increase of 19 physical stores, increasing the
+number of stores from 22 as of 31 December 2024 to 41 as of 30 June 2025. In Europe, we
+deepened the development of regional headquarters and established a presence in globally
+renowned landmarks in advance to lay a solid foundation for efficient development in the
+future. During the Reporting Period, there was a net increase of 4 physical stores, increasing
+the number of stores from 14 as of 31 December 2024 to 18 as of 30 June 2025.
+– Online channels
+In the first half of 2025, Pop Draw continued to leverage channel advantages in delivering
+immersive and entertaining purchase experiences. By focusing on refined audience operations,
+we effectively managed rapidly growing new customer traffic, further boosting transaction
+conversion rates and optimizing marketing efficiency while ensuring omni-channel
+alignment to achieve rapid breakthroughs in new customer acquisition scale. In contentbased e-commerce channel, we prioritized the improvement of product performance while
+placing importance on consumer usage scenarios to cater to diverse needs, which brought
+a substantial increase in high-traffic, high-engagement livestream sessions. Flagship stores
+on e-commerce platforms experienced explosive traffic growth through multiple channels,
+ranking the first in the platform industry visitor ranking. Such success was benefited from the
+strengthening of precision marketing and the diversification of consumer interaction forms,
+driving the growth of potential IP and categories and enhancing cross-IP and cross-category
+experiences for both new and existing customers. During the 6.18 mid-year shopping festival,
+we ranked first in the industry sales ranking of Tmall, DouYin and JD platforms.
+With the steady expansion of our global business, our official website has covered 37
+countries, with self-developed APP simultaneously launched in 34 of these countries.
+As a key gateway to international markets, our official website adheres to a user-centric
+philosophy. We continuously optimize the user browsing path, interface design, product
+presentation, and after-sales service, systematically enhancing the user experience and
+building a strong brand image. Our self-developed “POP NOW” feature is seamlessly
+integrated into both the website and APP. This unique brand experience creates an interesting,
+enjoyable, and convenient shopping environment for consumers, significantly boosting
+fan engagement and loyalty. The promotion of our official website and APP has enabled a
+growing number of international consumers to recognize, understand, and ultimately love
+POP MART.
+
+PDF PAGE 20
+20
+Furthermore, we implemented differentiated strategies tailored to each market’s
+characteristics and local third-party platform ecosystems. In Southeast Asia, we reached
+out to local consumers through Shopee and Lazada. Coupled with precision marketing and
+localized services, we execute targeted product promotions, earning a sound reputation. In
+Europe and the US, leveraging Amazon’s scale and logistics capabilities, complemented by
+integrated on-platform and off-platform advertising, we achieve broad user reach and steadily
+improve our local influence. Meanwhile, we actively embrace the content-based e-commerce
+trend by establishing a presence on TikTok in multiple countries. We seek to build a highquality content ecosystem by utilizing creative livestream campaigns to attract younger users,
+driving sales with compelling content while expanding brand exposure and engagement.
+– Member operation
+With the high-quality development across all channels and the continuous enrichment of
+IP and product variety, we have achieved rapid growth in membership scale and sustained
+improvement in member value by continuously improving membership operation mechanisms
+and upgrading consumer experiences. As of 30 June 2025, the total number of registered
+members in Mainland China increased from 46.08 million as at 31 December 2024 to 59.12
+million, with 13.04 million new registered members. In the first half of 2025, the sales
+contributed by our members represented 91.2% of total sales, with repeat purchase rate of our
+members of 50.8%2
+.
+Theme Park and IP Experience and Innovative Business Incubation
+POP LAND was officially opened in Beijing in September 2023. Since the opening, we have
+continuously optimized the service experience of the park, enriched the types of performance with
+more wonderful theme activities, and collaborated with other business to create immersive theme
+scenes.
+In April 2025, certain areas of the park enhanced equipment, which would bring more theme zones
+and amusement facilities, further enhancing the park experience. In June, the park launched the
+“Starlight Summer” theme activity and the “Meet and Greet POP MART Friends” of Twinkle
+Twinkle. The event instantly attracted massive attention, with interactive moments going viral
+across social platforms and IP popularity continued to rise. The previously popular “Cheer LABU”
+returned within a limited time. ZIMOMO and LABUBU danced again, attracting fans from all over
+the world to watch and take photos.
+THE MONSTERS has been invited to participate in fashion shows, TV programs and other
+activities for many times, strengthening interaction with fans, and its performances continued to
+receive extensive attention. DIMOO was officially awarded the honorary title of “Special Friend
+of the China-Thailand Golden Jubilee” at the reception celebrating 50th anniversary of ChinaThailand diplomatic ties, and a limited-edition character and animated short film integrating
+Chinese and Thai cultures were released. Through trend toys as medium and IP as connective
+bonds, we witness the deepening Sino-Thai exchanges across cultural, emotional, and youthengagement dimensions.
+In the first half of 2025, we held a number of large-scale offline themed exhibitions, covering
+several core cities around the world, continuously deepening IP operations and global influence.
+The “Wacky Mart” exhibition of THE MONSTERS made a high-profile debut, bringing diversified
+offline IP interactions and shopping experience across multiple cities in the PRC. Tapping into
+local cultural and tourism sectors, we integrate SKULLPANDA, Zsiga, Nyota and other IP images
+into urban landscape, providing consumers with brand-new scene-based experience through diverse
+forms such as art installations, merchandise retail and innovative activities.
+2. Percentage of members who made two or more purchases during the Reporting Period
+
+PDF PAGE 21
+21
+In the first half of 2025, we opened a “popop” accessory boutique in Beijing and Shanghai
+respectively. Through deconstructing and extending IPs with diverse materials and techniques,
+we create works that are both pioneering and exquisite to shape styles and express personality.
+We focus on the inner expression of IPs, so that each accessory becomes an artistic symbol that
+consumers can wear.
+Going forward, we will continue to focus on IP and constantly explore other possibilities for
+extension, so that each IP can release enduring value, forging profound connections with fans.
+FINANCIAL REVIEW
+Sales revenue
+Revenue of the Company increased from RMB4,557.8 million for the first half of 2024 to
+RMB13,876.3 million for the first half of 2025, representing a year-on-year increase of 204.4%.
+Revenue by regions
+The revenue of the Company is broken down by region into: (1) the PRC, (2) Asia Pacific, (3)
+Americas, and (4) Europe and other regions. The following table sets forth the revenue of the
+Company by region for the first half of 2025 and the first half of 2024:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change in
+revenue
+RMB’000 RMB’000
+The PRC 8,282,812 59.7% 3,521,231 77.2% 135.2%
+Asia Pacific 2,850,902 20.6% 796,678 17.5% 257.8%
+Americas 2,264,882 16.3% 182,317 4.0% 1,142.3%
+Europe and other regions 477,680 3.4% 57,605 1.3% 729.2%
+Total 13,876,276 100.0% 4,557,831 100.0% 204.4%
+
+PDF PAGE 22
+22
+(1) The PRC
+Revenue from the PRC increased by 135.2% year-on-year from RMB3,521.2 million for the
+first half of 2024 to RMB8,282.8 million for the first half of 2025. The table below sets forth
+a breakdown of revenue by channels:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change in
+revenue
+RMB’000 RMB’000
+Offline channels 5,084,246 61.4% 2,341,629 66.5% 117.1%
+Retail stores 4,405,948 53.2% 2,004,054 56.9% 119.9%
+Roboshops 678,298 8.2% 337,575 9.6% 100.9%
+Online channels 2,937,255 35.5% 940,718 26.7% 212.2%
+Pop Draw 1,125,227 13.6% 399,197 11.3% 181.9%
+Tmall flagship store 657,503 7.9% 198,841 5.7% 230.7%
+DouYin platform 561,138 6.8% 208,877 5.9% 168.6%
+Other online channels 593,387 7.2% 133,803 3.8% 343.5%
+Wholesales and others 261,311 3.1% 238,884 6.8% 9.4%
+Total 8,282,812 100.0% 3,521,231 100.0% 135.2%
+Offline channels in the PRC. Revenue increased by 117.1% from RMB2,341.6 million
+for the first half of 2024 to RMB5,084.2 million for the first half of 2025. The PRC offline
+channels are divided into retail stores and roboshops.
+Retail stores Roboshops
+For the six months ended For the six months ended
+2025 2024 2025 2024
+By region Number Revenue Number Revenue Number Revenue Number Revenue
+(RMB’000) (RMB’000) (RMB’000) (RMB’000)
+Mainland China 409 3,648,359 374 1,723,631 2,396 643,440 2,189 314,974
+Hong Kong, Macao and Taiwan 34 757,589 25 280,423 41 34,858 35 22,601
+Total 443 4,405,948 399 2,004,054 2,437 678,298 2,224 337,575
+– Retail stores. Revenue from retail store sales increased by 119.9% year-on-year from
+RMB2,004.1 million for the first half of 2024 to RMB4,405.9 million for the first half
+of 2025. This growth was attributable to, on one hand, the increase in store traffic,
+with diversified product categories and unique product design being well received by
+customers. On the other hand, it was attributable to the increase in the number of stores,
+with the number of stores increased by 44 in the first half of 2025 as compared to the
+same period last year.
+
+PDF PAGE 23
+23
+– Roboshops. Revenue from roboshop sales increased by 100.9% year-on-year from
+RMB337.6 million for the first half of 2024 to RMB678.3 million for the first half of
+2025. This growth was driven, on one hand, by the continuous popularity of products
+in the first half of 2025, along with the launch of the “home delivery” service by
+roboshops, which provided consumers with more convenient purchasing options. On the
+other hand, it benefited from the increase in number of roboshops, which increased by
+213 in the first half of 2025 as compared to the same period last year.
+Online channels in the PRC. Revenue from online sales increased by 212.2% from
+RMB940.7 million for the first half of 2024 to RMB2,937.3 million for the first half of 2025.
+Revenue from online channels in the PRC includes those generated from Pop Draw, Tmall
+flagship store, DouYin platform and other online channels. By continuously optimizing
+platform gameplay, expanding the reach of its mini-program, and enhancing traffic
+conversion, revenue from Pop Draw increased by 181.9% to RMB1,125.2 million for the first
+half of 2025. Other online platforms operated in a differentiated manner, precisely aligning
+platform offerings with user needs to improve operational efficiency and drive revenue
+growth.
+Wholesales and others in the PRC. Revenue increased by 9.4% from RMB238.9 million for
+the first half of 2024 to RMB261.3 million for the first half of 2025.
+
+PDF PAGE 24
+24
+(2) Asia Pacific
+Revenue from Asia Pacific increased by 257.8% from RMB796.7 million for the first half
+of 2024 to RMB2,850.9 million for the first half of 2025. The table below sets forth a
+breakdown of revenue by channels:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change
+in revenue
+RMB’000 RMB’000
+Offline channels 1,525,588 53.5% 502,585 63.1% 203.5%
+Retail stores 1,492,991 52.4% 485,310 60.9% 207.6%
+Roboshops 32,597 1.1% 17,275 2.2% 88.7%
+Online channels 1,069,214 37.5% 165,325 20.8% 546.7%
+Pop Mart official website 312,968 11.0% 39,600 5.0% 690.3%
+Shopee 280,778 9.8% 41,014 5.2% 584.6%
+Other online channels 475,468 16.7% 84,711 10.6% 461.3%
+Wholesales and others 256,100 9.0% 128,768 16.1% 98.9%
+Total 2,850,902 100.0% 796,678 100.0% 257.8%
+Offline channels in Asia Pacific. Revenue increased by 203.5% from RMB502.6 million for
+the first half of 2024 to RMB1,525.6 million for the first half of 2025. Revenue from retail
+stores accounted for 52.4% of revenue from Asia Pacific and the number of retail stores
+increased from 39 for the first half of 2024 to 69 for the first half of 2025. We continuously
+enhanced brand influence, strengthened localized refined operation and achieved rapid
+business expansion.
+Online channels in Asia Pacific. Revenue from online sales increased by 546.7% from
+RMB165.3 million for the first half of 2024 to RMB1,069.2 million for the first half of 2025.
+Revenue from online channels in Asia Pacific includes the revenue generated from Pop
+Mart official website, Shopee and other online channels. Asia Pacific matches e-commerce
+platforms and adopts differentiated operational strategies based on the market characteristics
+of different countries, and expands more platform channels to strengthen localized operations.
+As brand influence grows, the efficiency of traffic acquisition and conversion is further
+enhanced, thereby boosting the revenue from different platforms.
+Wholesales and others in Asia Pacific. Revenue increased by 98.9% from RMB128.8
+million for the first half of 2024 to RMB256.1 million for the first half of 2025.
+
+PDF PAGE 25
+25
+(3) Americas
+Revenue from Americas increased by 1,142.3% from RMB182.3 million for the first half
+of 2024 to RMB2,264.9 million for the first half of 2025. The table below sets forth a
+breakdown of revenue by channels:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change
+in revenue
+RMB’000 RMB’000
+Offline channels 842,390 37.2% 99,779 54.7% 744.3%
+Retail stores 736,961 32.5% 87,254 47.9% 744.6%
+Roboshops 105,429 4.7% 12,525 6.8% 741.7%
+Online channels 1,326,565 58.6% 63,857 35.1% 1,977.4%
+Pop Mart official website 886,501 39.2% 28,743 15.8% 2,984.2%
+TikTok platform 315,025 13.9% 14,770 8.1% 2,032.9%
+Other online channels 125,039 5.5% 20,344 11.2% 514.6%
+Wholesales and others 95,927 4.2% 18,681 10.2% 413.5%
+Total 2,264,882 100.0% 182,317 100.0% 1,142.3%
+Offline channels in Americas. Offline revenue increased by 744.3% from RMB99.8 million
+for the first half of 2024 to RMB842.4 million for the first half of 2025, primarily due to the
+rapid expansion of our business and the growth in single-store revenue. The number of retail
+stores in Americas increased from 10 in the first half of 2024 to 41 in the first half of 2025.
+Online channels in Americas. Online revenue increased by 1,977.4% from RMB63.9 million
+in the first half of 2024 to RMB1,326.6 million in the first half of 2025. Revenue from online
+channels in Americas includes Pop Mart official website, TikTok platform, and other online
+channels. We continued to advance the development and optimization of our brand’s official
+website and closely followed the trend of live-streaming e-commerce. With a focus on user
+needs, we enhanced the user experience to deepen brand influence.
+Wholesales and others in Americas. Revenue increased by 413.5% from RMB18.7 million
+in the first half of 2024 to RMB95.9 million in the first half of 2025.
+
+PDF PAGE 26
+26
+(4) Europe and other regions
+Revenue from Europe and other regions increased by 729.2% from RMB57.6 million for the
+first half of 2024 to RMB477.7 million for the first half of 2025. The table below sets forth a
+breakdown of revenue by channels:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change
+in revenue
+RMB’000 RMB’000
+Offline channels 276,527 57.9% 41,300 71.7% 569.6%
+Retail stores 272,110 57.0% 40,518 70.3% 571.6%
+Roboshops 4,417 0.9% 782 1.4% 464.8%
+Online channels 164,963 34.5% 11,309 19.6% 1,358.7%
+Pop Mart official website 84,694 17.7% 1,305 2.3% 6,390.0%
+Other online channels 80,269 16.8% 10,004 17.3% 702.4%
+Wholesales and others 36,190 7.6% 4,996 8.7% 624.4%
+Total 477,680 100.0% 57,605 100.0% 729.2%
+Offline channels in Europe and other regions. Revenue increased from RMB41.3 million
+in the first half of 2024 to RMB276.5 million in the first half of 2025, representing a growth
+of 569.6%. This was primarily driven by our expansion into more countries, growth in the
+number of retail stores and higher revenue per store. The number of retail stores in Europe
+and other regions increased from 9 in the first half of 2024 to 18 in the first half of 2025.
+Online channels in Europe and other regions. Revenue increased from RMB11.3 million
+in the first half of 2024 to RMB165.0 million in the first half of 2025, representing a growth
+of 1,358.7%. As a new market for the online channels in European region, we have deepened
+our localized presence while accelerating the development of multiple online platforms,
+increasing the brand’s local influence to drive revenue growth.
+
+PDF PAGE 27
+27
+Revenue by IPs
+Pop Mart proprietary products are our major product type. In the first half of 2025, revenue from
+proprietary products contributed 99.1% of our total revenue. Revenue from proprietary products
+increased by 213.8% from RMB4,382.7 million for the first half of 2024 to RMB13,753.4 million
+for the first half of 2025.
+Proprietary products of Pop Mart are mainly divided into: artist IPs and licensed IPs, and the table
+below sets forth a breakdown of revenue by IPs:
+For the six months ended
+2025 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+RMB’000 RMB’000
+Proprietary products 13,753,405 99.1% 4,382,741 96.2%
+Artist IPs 12,228,565 88.1% 3,687,803 81.0%
+ THE MONSTERS 4,814,017 34.7% 626,806 13.7%
+ MOLLY 1,357,248 9.8% 782,160 17.2%
+ SKULLPANDA 1,220,504 8.8% 574,562 12.6%
+ CRYBABY 1,218,170 8.8% 349,382 7.7%
+ DIMOO 1,105,135 8.0% 377,838 8.3%
+ HIRONO 728,420 5.2% 245,247 5.4%
+ Twinkle Twinkle 389,363 2.8% – –
+ HACIPUPU 332,122 2.4% 94,991 2.1%
+ Other artist IPs 1,063,586 7.6% 636,817 14.0%
+Licensed IP 1,524,840 11.0% 694,938 15.2%
+External procurement and
+others 122,871 0.9% 175,090 3.8%
+Total 13,876,276 100.0% 4,557,831 100.0%
+
+PDF PAGE 28
+28
+– Artist IPs. Artist IPs are the major product type of the Company, primarily including THE
+MONSTERS, MOLLY, SKULLPANDA and CRYBABY. The proportion of revenue from
+artist IPs increased from 81.0% for the first half of 2024 to 88.1% for the first half of 2025.
+Revenue from artist IPs increased by 231.6% from RMB3,687.8 million for the first half
+of 2024 to RMB12,228.6 million for the first half of 2025, of which THE MONSTERS
+generated revenue of RMB4,814.0 million in the first half of 2025, representing a year-onyear increase of 668.0%, primarily because we kept improving product design and innovation
+capabilities to meet the diversified needs of various consumers.
+– Licensed IPs. Revenue from licensed IPs increased by 119.4% from RMB694.9 million
+for the first half of 2024 to RMB1,524.8 million for the first half of 2025, mainly because
+we constantly deepened our cooperation with more copyright owners, continued to expand
+the geographical coverage of licensed IP while introducing a wide range of products with
+different styles, bringing fun of pop toys to global consumers.
+Revenue by product category
+The Company’s products are mainly categorized into plush toys, figure toys, MEGA and other IPrelated products and others by category. The following sets forth the breakdown of revenue by
+product category:
+For the six months ended
+30 June 2025
+For the six months ended
+30 June 2024
+Revenue
+Proportion
+of revenue Revenue
+Proportion
+of revenue
+Change
+in revenue
+RMB’000 RMB’000
+Plush toys 6,139,236 44.2% 446,105 9.8% 1,276.2%
+Figure toys 5,175,875 37.3% 2,656,781 58.3% 94.8%
+MEGA 1,007,147 7.3% 586,130 12.9% 71.8%
+Other IP-related products and others 1,554,018 11.2% 868,815 19.0% 78.9%
+Total 13,876,276 100.0% 4,557,831 100.0% 204.4%
+At the product level, we kept introducing new products, enriching product offerings and enhancing
+product design capability. Revenue from plush products increased by 1,276.2% from RMB446.1
+million for the first half of 2024 to RMB6,139.2 million for the first half of 2025 and revenue from
+plush toys accounted for 44.2% of total revenue. Benefiting from the excellent presentation and
+unique soft touch of the plush material, the plush products emerged as a phenomenal bestseller.
+
+PDF PAGE 29
+29
+Costs of sales
+Our costs of sales increased by 151.1% from RMB1,638.7 million for the first half of 2024 to
+RMB4,115.2 million for the first half of 2025. The increase was primarily due to (1) the increase
+in costs of inventories from RMB1,282.1 million for the first half of 2024 to RMB3,272.9 million
+for the first half of 2025, which was mainly due to the increase in sales; and (2) the increase in
+design and licensing costs from RMB240.6 million in the first half of 2024 to RMB524.1 million
+in the first half of 2025, which was mainly due to the increase in the proportion of proprietary
+products and the increase in co-branded products, which required the payment of more IP licensing
+fees and product design fees.
+Gross profit
+The Company’s gross profit increased by 234.4% from RMB2,919.1 million for the first half of
+2024 to RMB9,761.1 million for the first half of 2025, primarily due to the increase in revenue and
+the control of cost of sales. Our gross profit margin increased from 64.0% for the first half of 2024
+to 70.3% for the first half of 2025, primarily due to (1) the increase in the proportion of overseas
+sales, contributing to the growth of gross profit margin; (2) the optimization of product design, the
+strengthening of cost control and the enhancement of bargaining skills against suppliers by us; and
+(3) the gradual decrease in the proportion of externally procurement products.
+Distribution and selling expenses
+Our distribution and selling expenses increased by 135.9% from RMB1,353.2 million for the
+first half of 2024 to RMB3,192.6 million for the first half of 2025, of which, transportation and
+logistics expenses and employee benefit expenses accounted for a significant part.
+– Transportation and logistics expenses. Transportation and logistics expenses increased by
+546.7% from RMB104.7 million for the first half of 2024 to RMB677.1 million for the first
+half of 2025, mainly due to (1) increase in revenue from online channels and higher freight
+costs; and (2) rapid revenue growth in Asia Pacific, Americas, Europe and other regions, and
+higher overseas transportation costs.
+– Employee benefit expenses. Employee benefit expenses increased by 51.4% from RMB370.5
+million for the first half of 2024 to RMB560.8 million for the first half of 2025, mainly due
+to the increase in the number of sales personnel from 4,232 for the first half of 2024 to 6,219
+for the first half of 2025, mainly for supporting the expansion of our global business.
+
+PDF PAGE 30
+30
+General and administrative expenses
+Our general and administrative expenses increased by 77.3% from RMB434.4 million for the first
+half of 2024 to RMB770.4 million for the first half of 2025, of which, employee benefit expenses
+accounted for a significant part, and the number of our administrative and design and development
+personnel increased from 1,238 for the first half of 2024 to 1,830 for the first half of 2025.
+Other income
+Other income of the Company increased by 112.9% from RMB31.6 million for the first half of
+2024 to RMB67.2 million for the first half of 2025, among which, (1) government grants increased
+from RMB10.3 million for the first half of 2024 to RMB37.8 million for the first half of 2025; and
+(2) income from IP license fee and other services increased from RMB18.9 million in the first half
+of 2024 to RMB25.8 million in the first half of 2025.
+Operating profit
+In light of the above, the Company’s operating profit increased by 436.5% from RMB1,126.4
+million for the first half of 2024 to RMB6,043.7 million for the first half of 2025.
+Finance income – net
+Our finance income, net, decreased from net gains of RMB83.8 million for the first half of 2024
+to net gains of RMB65.5 million for the first half of 2025, primarily due to the decrease in our
+interest income and increase in financial cost.
+Income tax expense
+Our income tax expense increased from RMB264.3 million for the first half of 2024 to
+RMB1,475.2 million for the first half of 2025 as a result of the increase in profit before income
+tax. Our effective tax rate increased from 21.5% for the first half of 2024 to 24.0% for the first
+half of 2025.
+
+PDF PAGE 31
+31
+Profit for the period
+As a result of the above, our profit for the period increased from RMB964.1 million for the first
+half of 2024 to RMB4,681.7 million for the Reporting Period, representing an increase of 385.6%.
+Non-IFRS adjusted net profit
+The non-IFRS adjusted net profit has not been calculated in accordance with the IFRS Accounting
+Standards, thus it is deemed as a non-IFRS financial indicator. The non-IFRS adjusted net profit
+refers to the net profit after excluding share-based payment expenses, while the non-IFRS adjusted
+net profit margin refers to the non-IFRS adjusted net profit divided by revenue. We are of the view
+that such information is useful for investors to compare the results of the Group, provided that the
+results of operation or cash flows of the Group are not being affected, and enables investors to
+take into consideration of the indicators used by the management when assessing the results of the
+Group. Investors shall not treat non-IFRS financial indicator as an alternative or better version of
+the results of the Group prepared in accordance with IFRS Accounting Standards. In addition, not
+all companies will adopt the same way in calculating such non-IFRS financial indicators. Hence,
+similar measurements made by other companies may not be comparable.
+The following table sets out the reconciliation of non-IFRS financial indicators of the Company for
+the respective periods.
+For the six
+months ended
+30 June 2025
+For the six
+months ended
+30 June 2024
+RMB’000 RMB’000
+Profit for the period 4,681,713 964,142
+Adjustments
+Share-based payment 27,917 53,483
+Non-IFRS adjusted net profit 4,709,630 1,017,625
+Non-IFRS adjusted net profit margin 33.9% 22.3%
+Share-based payment expenses are non-cash items, which do not directly reflect our business
+operation. Hence, through eliminating the effects of such items on calculation of non-IFRS
+adjusted net profit, relevant operating performance can be better reflected, and it would be more
+convenient to compare operating performance in different periods.
+Current Assets, Financial Resources and Capital Expenditures
+For the six months ended 30 June 2025, the Company and its subsidiaries adopted conservative
+and stable fund management and financial policies in their overall business operations. The Group
+maintained the following resources to meet its working capital requirements:
+
+PDF PAGE 32
+32
+Current assets and current liabilities
+Our net current assets increased from RMB8,866.1 million as of 31 December 2024 to
+RMB11,927.4 million as of 30 June 2025.
+Trade receivables
+Trade receivables represent outstanding amounts receivable by us from our customers in the
+ordinary course of business. Our trade receivables increased from RMB477.7 million as of
+31 December 2024 to RMB971.6 million as of 30 June 2025, primarily due to the increase in
+receivables from online channels as a result of business expansion. Trade receivables turnover days
+decreased from 11 days in 2024 to 10 days for the six months ended 30 June 2025.
+Inventories
+Our inventories comprise finished goods. Our inventories increased from RMB1,524.5 million
+as of 31 December 2024 to RMB2,273.7 million as of 30 June 2025. This was mainly due to the
+higher proportion of revenue from overseas and long transportation lead times, which prompted us
+to increase inventories to meet sales demand. Inventory turnover days decreased from 102 days in
+2024 to 83 days for the six months ended 30 June 2025.
+Cash and cash equivalents
+Our cash and cash equivalents primarily comprise cash at bank. Cash and cash equivalents
+increased from RMB6,109.0 million as of 31 December 2024 to RMB11,922.7 million as of
+30 June 2025, primarily due to (1) the increase in cash generated from operating activities and
+(2) the decrease in some fixed-term deposits.
+Trade payables
+Trade payables primarily represent our obligation to pay for merchandise from suppliers in
+the ordinary course of business. Trade payables increased from RMB1,010.1 million as of 31
+December 2024 to RMB1,627.7 million as of 30 June 2025, primarily due to the increase in
+procurement amount as a result of our business growth, which in turns resulted in the increase in
+balance of payables to suppliers. Trade payable turnover days decreased from 74 days for 2024 to
+73 days for the six months ended 30 June 2025.
+
+PDF PAGE 33
+33
+Bank borrowings
+The Group did not have any bank borrowings as of 30 June 2025.
+Pledge of Assets
+The Group did not have any pledged assets as of 30 June 2025.
+Gearing Ratio
+The gearing ratio is calculated by dividing total liabilities by total assets and then multiplying by
+100%. As at 30 June 2025, the gearing ratio of the Group was 32.4% as compared with the gearing
+ratio of 26.8% as at 31 December 2024.
+Contingency
+We are not currently involved in any material legal proceedings, nor are we aware of any pending
+or potential material legal proceedings involving us. If we are involved in such material legal
+proceedings, we would record any loss or contingent liabilities when, based on information then
+available, it is likely that a loss has been incurred and the amount of the loss can be reasonably
+estimated.
+Foreign Exchange Risk Management
+As the Company’s subsidiaries operate in the PRC, Asia Pacific, Americas and Europe and other
+regions, they are exposed to foreign exchange risk arising from certain currency exposure (mainly
+related to US dollar, Thai Baht, Singapore dollar and Hong Kong dollar). Our management
+considers that the business is not exposed to any significant foreign exchange risk as the financial
+assets and liabilities of our Group denominated in currencies other than the respective functional
+currencies of our operating entities are insignificant. Although the Group does not hedge against
+foreign currency fluctuation, we will keep a close eye on relevant developments and take measures
+when it is necessary to ensure the foreign exchange risk is under control.
+Capital Expenditures
+The Company’s capital expenditures consist of purchases of property, plant and equipment and
+purchases of intangible assets. The table below sets out the Company’s capital expenditures for the
+first half of 2024 and the first half of 2025:
+For the six
+months ended
+30 June 2025
+For the six
+months ended
+30 June 2024
+RMB’000 RMB’000
+Purchases of property, plant and equipment 353,623 157,858
+Purchase of intangible assets 20,900 28,587
+Total 374,523 186,445
+
+PDF PAGE 34
+34
+Human Resources
+As of 30 June 2025, we had a total of 8,049 employees, including 6,219 sales personnel and 1,830
+administrative and development personnel. For the six months ended 30 June 2025, we incurred
+staff costs (including remuneration, payrolls, allowances and benefits) of RMB992.7 million in
+total.
+Future Plans on Significant Investments
+As of 30 June 2025, we did not hold any significant investment.
+We will continue to seek for potential strategic investment opportunities, as well as potential
+quality target operations and assets that can create synergy effect to the Group.
+Material Acquisitions and Disposals
+For the six months ended 30 June 2025, we had not conducted any material acquisition or disposal
+of subsidiaries, associates and joint ventures.
+SUBSEQUENT EVENT AFTER REPORTING PERIOD
+As at the date of this announcement, the Group has no significant events occurred after the
+Reporting Period which require additional disclosures or adjustments.
+OUTLOOK
+IP is at the core of our business. Through our innovative products, delicate design and quality
+services, we aim to offer consumers with joyful pop culture and artistic experience. At the same
+time, by continuously increasing our brand value, expanding product categories and innovating
+product models, we will enhance the brand loyalty of users on Pop Mart, thereby maintaining our
+strong market position and competitiveness.
+We will strive to enrich our IPs types, expand our IPs base, maintain high-quality design and
+innovation standards, introduce more products under the top series. Through continuous IPs
+incubation and operation, we will strengthen IPs essence, and deepen the emotional connection
+between fans and IPs. We will continuously expand the boundaries of pop toys, further explore
+the value of existing product categories, and relentlessly refine our craftsmanship, production and
+distribution processes. As we continue to carry out research and development and improve process,
+we will deploy the supply chain globally, and seek more suitable and efficient partners including
+manufacturers and suppliers, so as to meet market demand and ensure efficient production supply.
+We will also pay attention to the philosophy of sustainable development and environmental
+protection, launch more products and packaging made of environmentally friendly materials,
+providing global consumers with more safe and assured product choices.
+
+PDF PAGE 35
+35
+We will continue to expand our global business footprint by establishing offline channels in
+major global landmarks, enhancing consumer experiences and boosting brand recognition.
+Simultaneously, we will step up our investment in the official website and self-developed APPs
+to accelerate promotion and the iteration and optimization of functions, providing consumers
+with better pop culture experiences in more countries and regions. We aim to leverage our brand
+influence to collaborate with more global brands and artists, so as to enrich product lines while
+boosting brand awareness, thereby enhancing the global impact of pop culture.
+We remain focused on the enhancement of consumer experience. By continuously strengthening
+differentiated channel positioning and product management capabilities, we meet diverse consumer
+needs across various scenarios while steadily enhancing operational efficiency. We also bolstered
+our refined membership operations. Through consistently enriching content, interactions, and
+experiences, we enhance service quality, forging stronger bonds between our membership base and
+the brand.
+Through ever more diverse forms and channels, we will continue to experience and share pop toy
+culture, shaping the entire industry while continuously elevating consumers’ brand awareness and
+value recognition.
+While further engaging in the pop toy business, we will facilitate the establishment of amusement
+parks and other new businesses to construct a more sophisticated and comprehensive business
+ecosystem with IP at its core.
+USE OF NET PROCEEDS FROM LISTING
+The shares of the Company were listed on the Main Board of The Stock Exchange of Hong Kong
+Limited (the “Stock Exchange”) on 11 December 2020 by way of global offering, and the total net
+proceeds (the “Net Proceeds”) received by the Company from the global offering (including the
+full exercise of the over-allotment option) amounted to approximately HK$5,781.7 million after
+deducting professional fees, underwriting commissions and other related listing expenses.
+
+PDF PAGE 36
+36
+As stated in the prospectus of the Company dated 1 December 2020 (the “Prospectus”), the
+intended uses and the balance of the Net Proceeds are set out below:
+Intended use of Net Proceeds
+Allocation of
+Net Proceeds
+Percentage
+of total Net
+Proceeds
+Amount of
+Net Proceeds
+unutilized up to
+31 December 2024
+Amount of
+Net Proceeds
+utilized during
+6 months ended
+30 June 2025
+Amount of
+Net Proceeds
+utilized up to
+30 June 2025
+Balance of
+Net Proceeds
+unutilized as at
+30 June 2025
+Intended timetable
+for use of the
+unutilized Net
+Proceeds
+(i) To finance part of our expansion
+plans of consumer access
+channels and overseas markets
+HK$1,734.5 million 30.0% － － HK$1,734.5 million －
+(a) for opening new retail
+stores
+HK$954.0 million 16.5% － － HK$954.0 million － －
+(b) for opening new roboshops HK$346.9 million 6.0% － － HK$346.9 million － －
+(c) for expanding our business
+into overseas markets
+HK$433.6 million 7.5% － － HK$433.6 million － －
+(ii) To fund our potential
+investments in, acquisitions
+of and strategic alliance with
+companies along the value chain
+of our industry
+HK$1,561.1 million 27.0% HK$1,249.3 million － HK$311.8 million HK$1,249.3 million Before 31 December
+ 2025
+(iii) To invest in technology
+initiatives to strengthen our
+marketing and fan engagement
+efforts, and to enhance the
+digitalization of our business
+HK$867.2 million 15.0% HK$193.5 million HK$29.4 million HK$703.1 million HK$164.1 million
+(a) for talent recruitment HK$173.5 million 3.0% － － HK$173.5 million － －
+(b) for acquiring relevant
+software and hardware
+to enhance digitalization
+and establish information
+systems for digital
+marketing, customer
+services, logistics,
+products, supply chain,
+warehousing, membership,
+transactions and store
+management and marketing
+HK$346.9 million 6.0% HK$193.5 million HK$29.4 million HK$182.8 million HK$164.1 million Before 31 December
+ 2025
+(c) for optimizing our
+online marketing efforts,
+which primarily consist
+of strategically placed
+advertisement, icons,
+links and notifications on
+third party promotional
+platforms
+HK$346.8 million 6.0% － － HK$346.8 million － －
+
+PDF PAGE 37
+37
+Intended use of Net Proceeds
+Allocation of
+Net Proceeds
+Percentage
+of total Net
+Proceeds
+Amount of
+Net Proceeds
+unutilized up to
+31 December 2024
+Amount of
+Net Proceeds
+utilized during
+6 months ended
+30 June 2025
+Amount of
+Net Proceeds
+utilized up to
+30 June 2025
+Balance of
+Net Proceeds
+unutilized as at
+30 June 2025
+Intended timetable
+for use of the
+unutilized Net
+Proceeds
+(iv) To expand our IP pool HK$1,040.7 million 18.0% HK$676.3 million － HK$364.3 million HK$676.3 million
+(a) for enhancing our ability to
+identify outstanding artists
+HK$260.3 million 4.5% － － HK$260.3 million － －
+(b) for recruiting talented
+designers to join our inhouse design team to
+enhance our in-house
+original IP development
+capability by providing
+competitive salary
+HK$86.6 million 1.5% － － HK$86.6 million － －
+(c) for acquisitions of popular
+IPs from to expand our IP
+pool
+HK$693.8 million 12.0% HK$676.3 million － HK$17.5 million HK$676.3 million Before 31 December
+ 2025
+(v) Working capital and general
+corporate purposes
+HK$578.2 million 10.0% － － HK$578.2 million － －
+The Group will utilise the Net Proceeds of the initial public offering in accordance with the
+intended purposes as set out in the Prospectus.
+INTERIM DIVIDEND
+The Board did not recommend the payment of an interim dividend for the six months ended 30
+June 2025.
+CORPORATE GOVERNANCE
+The Group is committed to maintaining high standards of corporate governance to safeguard the
+interests of the shareholders of the Company and to enhance corporate value and accountability.
+The Company has adopted the Corporate Governance Code (the “CG Code”) as set out in
+Appendix C1 to the Listing Rules as its own code of corporate governance. The Company has
+complied with all applicable code provisions of the CG Code during the six months ended 30 June
+2025, except for deviation from code provision C.2.1 as explained under the paragraph headed
+“Chairman and Chief Executive Officer” below.
+
+PDF PAGE 38
+38
+Chairman and Chief Executive Officer
+Code provision C.2.1 of the CG Code stipulates that the roles of Chairman and Chief Executive
+should be segregated and should not be performed by the same individual. According to the current
+structure of the Board, the positions of the Chairman and Chief Executive Officer of the Company
+are held by Mr. Wang Ning.
+The Board believes that this structure will not impair the balance of power and authority between
+the Board and the management of the Company, given that: (i) decision to be made by the
+Board requires approval by at least a majority of the Directors and that the Board comprises
+three independent non-executive Directors out of nine Directors, and the Board believes there is
+sufficient check and balance on the Board; (ii) Mr. Wang Ning and other Directors are aware of
+and undertake to fulfil their fiduciary duties as Directors, which require, among other things, that
+they act for the benefit and in the best interests of the Company and will make decisions of the
+Group accordingly; and (iii) the balance of power and authority is ensured by the operations of the
+Board which comprises experienced and high caliber individuals who meet regularly to discuss
+issues affecting the operations of the Group. Moreover, the overall strategic and other key business,
+financial and operational policies of the Group are made collectively after thorough discussion at
+both the Board and senior management levels. Finally, as Mr. Wang Ning is our principal founder,
+the Board believes that vesting the roles of both chairman and Chief Executive Officer in the
+same person has the benefit of ensuring consistent leadership within the Group and enables more
+effective and efficient overall strategic planning for the Group. The Board will continue to review
+the effectiveness of the corporate governance structure of the Group in order to assess whether
+separation of the roles of chairman and chief executive officer is necessary.
+MODEL CODE FOR SECURITIES TRANSACTIONS
+The Company has adopted the Model Code for Securities Transactions by Directors of Listed
+Issuers (the “Model Code”) as set out in Appendix C3 to the Listing Rules as its own code
+of conduct regarding directors’ securities transactions. Having made specific enquiries of all
+Directors, each of the Directors has confirmed that he/she has complied with the required standards
+as set out in the Model Code during the six months ended 30 June 2025.
+
+PDF PAGE 39
+39
+PURCHASE, SALE OR REDEMPTION OF LISTED SECURITIES OR SALE OF
+TREASURY SHARES
+During the six months ended 30 June 2025, neither the Company nor any of its subsidiaries has
+purchased, sold or redeemed any of the Company’s listed securities or sold any treasury Shares
+(as defined under the Listing Rules). As at 30 June 2025, the Company did not hold any treasury
+Shares (as defined under the Listing Rules).
+AUDIT COMMITTEE
+The audit committee of the Board (“Audit Committee”) comprises two independent non-executive
+Directors and one non-executive Director, namely, Mr. Wu Liansheng, Mr. Ngan King Leung
+Gary and Mr. Tu Zheng. The chairman of the Audit Committee is Mr. Wu Liansheng, and Mr.
+Ngan King Leung Gary, a member of the Audit Committee, has a professional qualification in
+accountancy.
+The Audit Committee has reviewed with management the accounting principles and practices
+adopted by the Group, and discussed internal controls and financial reporting matters, including a
+review of the interim financial information for the six months ended 30 June 2025.
+The Company’s external auditor, PricewaterhouseCoopers, has performed a review of the Group’s
+interim financial information for the six months ended 30 June 2025 in accordance with the
+International Standard on Review Engagements 2410 “Review of Interim Financial Information
+Performed by the Independent Auditor of the Entity”. Based on their review, nothing has come to
+their attention that causes them to believe that the interim financial information is not prepared, in
+all material respects, in accordance with International Accounting Standard 34 “Interim Financial
+Reporting”.
+
+PDF PAGE 40
+40
+PUBLICATION OF THE INTERIM RESULTS AND 2025 INTERIM REPORT ON THE
+WEBSITES OF THE STOCK EXCHANGE AND THE COMPANY
+This interim results announcement is published on the websites of the Stock Exchange
+(www.hkexnews.hk) and the Company (www.popmart.com), and the interim report of the Company
+for the six months ended 30 June 2025 containing all the information required by the Listing
+Rules will be published on the respective websites of the Stock Exchange and the Company in due
+course.
+By order of the Board
+POP MART INTERNATIONAL GROUP LIMITED
+Wang Ning
+Executive Director, Chairman of the Board and Chief Executive Officer
+Hong Kong, 19 August 2025
+As at the date of this announcement, the executive Directors are Mr. Wang Ning, Ms. Liu Ran, Mr.
+Si De and Mr. Moon Duk Il, the non-executive Directors are Mr. Tu Zheng and Mr. He Yu, and
+the independent non-executive Directors are Mr. Zhang Jianjun, Mr. Wu Liansheng and Mr. Ngan
+King Leung Gary.
