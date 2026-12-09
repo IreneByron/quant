@@ -1,0 +1,103 @@
+{
+  "symbol": "00700",
+  "valuation_date": "2026-12-09",
+  "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf",
+  "equity_bridge_components": {
+    "listed_equity_fair_value_cny": 505400000000.0,
+    "listed_haircut": 0.2,
+    "unlisted_equity_book_value_cny": 397200000000.0,
+    "unlisted_haircut": 0.5,
+    "company_net_debt_cny": 13702000000.0,
+    "additional_operating_liquidity_reserve_cny": 50000000000.0,
+    "net_equity_bridge_cny": 539218000000.0
+  },
+  "share_count_proxy": 9125000000.0,
+  "cny_per_hkd_assumption": 0.856,
+  "scenarios": [
+    {
+      "name": "bear",
+      "valuation_date": "2026-12-09",
+      "cashflow_currency": "CNY",
+      "fcff": [
+        -30000000000.0,
+        0.0,
+        50000000000.0,
+        90000000000.0,
+        130000000000.0
+      ],
+      "discount_rate": 0.12,
+      "terminal_growth": 0.02,
+      "net_equity_bridge_cny": 539218000000.0,
+      "rationale": "分析预测的经营FCFF，未扣融资利息、已计税款、现金租金、媒体内容、AI现金费用、资本开支、营运资本及SBC经济成本；剔除投资组合收益/股息和少数股东归属贡献。非公司FCF的自动外推，非严格逐子公司SOTP。",
+      "diluted_shares": 9125000000.0,
+      "hkd_per_cny": 1.1682242990654206
+    },
+    {
+      "name": "base",
+      "valuation_date": "2026-12-09",
+      "cashflow_currency": "CNY",
+      "fcff": [
+        90000000000.0,
+        120000000000.0,
+        160000000000.0,
+        190000000000.0,
+        215000000000.0
+      ],
+      "discount_rate": 0.105,
+      "terminal_growth": 0.025,
+      "net_equity_bridge_cny": 539218000000.0,
+      "rationale": "分析预测的经营FCFF，未扣融资利息、已计税款、现金租金、媒体内容、AI现金费用、资本开支、营运资本及SBC经济成本；剔除投资组合收益/股息和少数股东归属贡献。非公司FCF的自动外推，非严格逐子公司SOTP。",
+      "diluted_shares": 9125000000.0,
+      "hkd_per_cny": 1.1682242990654206
+    },
+    {
+      "name": "bull",
+      "valuation_date": "2026-12-09",
+      "cashflow_currency": "CNY",
+      "fcff": [
+        130000000000.0,
+        180000000000.0,
+        220000000000.0,
+        260000000000.0,
+        300000000000.0
+      ],
+      "discount_rate": 0.095,
+      "terminal_growth": 0.03,
+      "net_equity_bridge_cny": 539218000000.0,
+      "rationale": "分析预测的经营FCFF，未扣融资利息、已计税款、现金租金、媒体内容、AI现金费用、资本开支、营运资本及SBC经济成本；剔除投资组合收益/股息和少数股东归属贡献。非公司FCF的自动外推，非严格逐子公司SOTP。",
+      "diluted_shares": 9125000000.0,
+      "hkd_per_cny": 1.1682242990654206
+    }
+  ],
+  "cashflow_definition": "分析预测的经营FCFF，未扣融资利息、已计税款、现金租金、媒体内容、AI现金费用、资本开支、营运资本及SBC经济成本；剔除投资组合收益/股息和少数股东归属贡献。非公司FCF的自动外推，非严格逐子公司SOTP。",
+  "forecast_conventions": [
+    "按未来5个滚动年度年末折现，随后FCFF永续增长；不是精确公司财年目标价。",
+    "未来现金流为分析假设，不是公司指引；不把当前负FCF永久外推，也不把AI投资无条件全部加回。",
+    "已付算力预付款已反映在9月底净现金/债务，不在未来现金流再扣同一笔现金；未来新增采购和运营支出仍计入预测。",
+    "终值FCFF为维护及增长再投资后的现金流；无额外AI产品或微信隐含价值再叠加。",
+    "现金租金已计入FCFF，不再从资产调整扣租赁负债。未来少数股东贡献先从FCFF扣除，不再扣少数股东账面权益。",
+    "SBC作为经济成本保留；股数使用固定加权稀释代理，不另计假定未来回购。",
+    "投资资产单独折价，因此核心现金流及经营倍数检查排除联营利润、投资股息和估值收益，避免双计。"
+  ],
+  "core_operating_multiple_crosscheck": {
+    "normalised_operating_nopat_cny_range": [
+      180000000000.0,
+      200000000000.0
+    ],
+    "assumed_multiples": [
+      12,
+      16
+    ],
+    "note": "经营业务NOPAT代理与假定倍数，不是普通净利润PE、公司披露分部净利润或核实的同行倍数；加同一资产调整。"
+  },
+  "judgment_range_hkd": [
+    320,
+    420
+  ],
+  "limitations": [
+    "长期现金流尚未由AI业务回报验证，终值敏感，合理区间不是置信区间。",
+    "未来FCFF曲线缺少逐业务收入、毛利、费用、税和营运资本驱动的三张表预测，属于情景估值，不声称精确预估。",
+    "投资资产、净债务截至9月底；额外500亿元营运预留以及资产折价均为分析判断。",
+    "分部独立税后利润未披露，交叉检查采用经营业务与投资资产分项，未编造游戏/广告/金融业务净利润。"
+  ]
+}

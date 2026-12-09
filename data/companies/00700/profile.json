@@ -1,0 +1,93 @@
+{
+  "symbol": "00700",
+  "name": "腾讯控股",
+  "research_date": "2026-12-09",
+  "financial_period_end": "2026-09-30",
+  "money_unit": "RMB million unless specified",
+  "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf",
+  "financial_status": "未经审计、已由审计师按ISRE2410审阅的季度及九个月财务资料",
+  "q3": {
+    "revenue": 207336,
+    "prior_revenue": 192869,
+    "gross_profit": 115911,
+    "ifrs_operating_profit": 59147,
+    "non_ifrs_operating_profit": 68073,
+    "non_ifrs_operating_profit_ex_new_AI": 83300,
+    "parent_profit": 63612,
+    "non_ifrs_parent_profit": 66519,
+    "non_ifrs_parent_profit_yoy": -0.06,
+    "domestic_games_revenue": 47600,
+    "domestic_games_yoy": 0.11,
+    "international_games_revenue": 18900,
+    "international_games_yoy": -0.09,
+    "marketing_revenue": 43049,
+    "marketing_yoy": 0.19,
+    "fintech_business_revenue": 63655,
+    "fintech_business_yoy": 0.09,
+    "cloud_yoy": 0.35,
+    "weixin_wechat_mau_million": 1449
+  },
+  "q3_cashflow_rounded": {
+    "cfo": 2600,
+    "capital_expenditure_cash_payments": 65100,
+    "capex_accounting_statistic": 81433,
+    "media_content_payments": 4600,
+    "lease_liability_payments": 2000,
+    "company_reported_fcf": -69100,
+    "company_fcf_ex_compute_prepayments": 16900,
+    "inferred_prepayment_effect_from_rounded_fcf": 86000,
+    "note": "86,000百万元是两项四舍五入FCF之差，不视作额外披露的精确预付款明细；资本开支现金支付65,100与资本开支统计81,433口径不同。"
+  },
+  "nine_months": {
+    "revenue": 608579,
+    "parent_profit": 177727,
+    "non_ifrs_parent_profit": 202839,
+    "cfo": 156713,
+    "prior_cfo": 236577
+  },
+  "assets_2026_09_30": {
+    "cash_equivalents": 231717,
+    "term_deposits_and_other_liquid_products": 294010,
+    "borrowings": 380101,
+    "notes_payable": 159328,
+    "company_net_cash_debt": -13702,
+    "listed_investee_equity_fair_value_ex_subsidiaries": 505400,
+    "unlisted_investee_equity_book_value_ex_subsidiaries": 397200
+  },
+  "shares": {
+    "q3_weighted_basic_million": 9011,
+    "q3_weighted_diluted_million": 9125,
+    "source_pdf_page": 33,
+    "note": "Q3加权稀释股数代理，不是12月9日实时发行或稀释股数。"
+  },
+  "quote": {
+    "price_hkd": 349.4,
+    "as_of": "2026-12-08",
+    "source": "https://8dinvest.com/stocks/hk/dayclose",
+    "crosscheck": "https://tradzy.net/markets/hong-kong-hkse/0700/",
+    "note": "已完成交易日历史参考，非实时价"
+  },
+  "source_pages": {
+    "financial_highlights": [
+      1,
+      2
+    ],
+    "segments": [
+      6,
+      7
+    ],
+    "cashflow_and_investments": [
+      17
+    ],
+    "shares": [
+      33
+    ]
+  },
+  "limitations": [
+    "投资资产披露为9月30日估值/账面价值，未逐项按12月9日市场价格重估。",
+    "财报给出收入与毛利分部，未披露完整独立分部税后利润；不虚构各业务净利或将毛利当净利。",
+    "公司排除新AI产品后的利润不是全部业务真实利润，不把所有AI投入当一次性费用。",
+    "算力预付款已经消耗现金，后续会影响使用成本；剔除预付款FCF只是辅助口径。",
+    "公司FCF与本模型预测的未扣融资利息经营FCFF不是同一口径。"
+  ]
+}
