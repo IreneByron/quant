@@ -22,7 +22,36 @@ def estimate(inputs):
         units = scenario.get("annual_jewelry_units_per_existing_store")
         unit_price = scenario.get("jewelry_net_revenue_per_unit_cny")
         jewelry_share = scenario.get("jewelry_share_of_store_revenue")
-        if any(value is not None for value in (units, unit_price, jewelry_share)):
+        regional_results = {}
+        if "regions" in scenario:
+            counts = anchor["existing_stores_by_region_proxy"]
+            if counts.keys() != scenario["regions"].keys() or sum(counts.values()) != store_count:
+                raise ValueError("Regional starting stores must reconcile to the total")
+            new_store_factor = scenario["new_store_open_fraction"] * scenario["new_store_productivity"]
+            for region, assumptions in scenario["regions"].items():
+                count = counts[region]
+                new = assumptions["new_stores"]
+                regional_units = assumptions["annual_jewelry_units"]
+                regional_price = assumptions["jewelry_net_revenue_per_unit_cny"]
+                if count <= 0 or new < 0 or regional_units <= 0 or regional_price <= 0 or not 0 < jewelry_share <= 1:
+                    raise ValueError("Invalid regional unit economics")
+                per_store = regional_units * regional_price / jewelry_share / 1e8
+                regional_results[region] = dict(
+                    existing_stores=count, new_stores=new, year_end_stores=count + new,
+                    jewelry_units_per_store=regional_units,
+                    jewelry_units_per_calendar_day=regional_units / 365,
+                    jewelry_net_revenue_per_unit_cny=regional_price,
+                    revenue_per_store_cny_100m=per_store,
+                    allocated_profit_per_store_cny_100m=per_store * scenario["net_margin"],
+                    existing_revenue_cny_100m=count * per_store,
+                    new_revenue_cny_100m=new * per_store * new_store_factor,
+                )
+            new_count = sum(row["new_stores"] for row in regional_results.values())
+            if new_count != scenario["new_stores"]:
+                raise ValueError("Regional new stores must reconcile to the total")
+            existing_per_store = sum(row["existing_revenue_cny_100m"] for row in regional_results.values()) / store_count
+            new_per_store = sum(row["new_revenue_cny_100m"] for row in regional_results.values()) / new_count if new_count else 0
+        elif any(value is not None for value in (units, unit_price, jewelry_share)):
             if not (units and units > 0 and unit_price and unit_price > 0
                     and jewelry_share and 0 < jewelry_share <= 1):
                 raise ValueError("Require positive units, net unit price and jewelry revenue share")
@@ -44,6 +73,7 @@ def estimate(inputs):
         owner_cash = profit * scenario["owner_cash_conversion"]
         scenarios.append(dict(
             assumptions=scenario, revenue_cny_100m=revenue, profit_cny_100m=profit,
+            regional_stores=regional_results,
             existing_store_revenue_cny_100m=existing_store_revenue,
             new_store_revenue_cny_100m=new_store_revenue,
             online_revenue_cny_100m=online_revenue,

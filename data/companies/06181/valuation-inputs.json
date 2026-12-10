@@ -26,9 +26,19 @@
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
       "online_growth": 0,
-      "annual_jewelry_units_per_existing_store": 11000,
-      "jewelry_net_revenue_per_unit_cny": 22000,
-      "jewelry_share_of_store_revenue": 0.95
+      "jewelry_share_of_store_revenue": 0.95,
+      "regions": {
+        "mainland": {
+          "new_stores": 1,
+          "annual_jewelry_units": 11200,
+          "jewelry_net_revenue_per_unit_cny": 22000
+        },
+        "outside_mainland": {
+          "new_stores": 1,
+          "annual_jewelry_units": 9900,
+          "jewelry_net_revenue_per_unit_cny": 24000
+        }
+      }
     },
     {
       "name": "base",
@@ -42,9 +52,19 @@
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
       "online_growth": 0.25,
-      "annual_jewelry_units_per_existing_store": 11400,
-      "jewelry_net_revenue_per_unit_cny": 25000,
-      "jewelry_share_of_store_revenue": 0.95
+      "jewelry_share_of_store_revenue": 0.95,
+      "regions": {
+        "mainland": {
+          "new_stores": 1,
+          "annual_jewelry_units": 11400,
+          "jewelry_net_revenue_per_unit_cny": 24500
+        },
+        "outside_mainland": {
+          "new_stores": 4,
+          "annual_jewelry_units": 11400,
+          "jewelry_net_revenue_per_unit_cny": 28000
+        }
+      }
     },
     {
       "name": "bull",
@@ -57,9 +77,19 @@
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
       "online_growth": 0.5,
-      "annual_jewelry_units_per_existing_store": 11600,
-      "jewelry_net_revenue_per_unit_cny": 28000,
-      "jewelry_share_of_store_revenue": 0.95
+      "jewelry_share_of_store_revenue": 0.95,
+      "regions": {
+        "mainland": {
+          "new_stores": 2,
+          "annual_jewelry_units": 11800,
+          "jewelry_net_revenue_per_unit_cny": 27500
+        },
+        "outside_mainland": {
+          "new_stores": 5,
+          "annual_jewelry_units": 10800,
+          "jewelry_net_revenue_per_unit_cny": 31000
+        }
+      }
     }
   ],
   "sources": {
@@ -76,6 +106,10 @@
   "revenue_anchor": {
     "h226_revenue": 77,
     "online_share_proxy": 0.22,
-    "existing_stores_proxy": 45
+    "existing_stores_proxy": 45,
+    "existing_stores_by_region_proxy": {
+      "mainland": 38,
+      "outside_mainland": 7
+    }
   }
 }
