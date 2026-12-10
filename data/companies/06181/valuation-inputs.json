@@ -22,11 +22,13 @@
         9
       ],
       "owner_cash_conversion": 0.7,
-      "same_store_growth": -0.05,
       "new_stores": 2,
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
-      "online_growth": 0
+      "online_growth": 0,
+      "annual_jewelry_units_per_existing_store": 11000,
+      "jewelry_net_revenue_per_unit_cny": 22000,
+      "jewelry_share_of_store_revenue": 0.95
     },
     {
       "name": "base",
@@ -36,11 +38,13 @@
         12
       ],
       "owner_cash_conversion": 0.9,
-      "same_store_growth": 0.12,
       "new_stores": 5,
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
-      "online_growth": 0.25
+      "online_growth": 0.25,
+      "annual_jewelry_units_per_existing_store": 11400,
+      "jewelry_net_revenue_per_unit_cny": 25000,
+      "jewelry_share_of_store_revenue": 0.95
     },
     {
       "name": "bull",
@@ -49,11 +53,13 @@
         13
       ],
       "owner_cash_conversion": 1.0,
-      "same_store_growth": 0.28,
       "new_stores": 7,
       "new_store_open_fraction": 0.5,
       "new_store_productivity": 0.6,
-      "online_growth": 0.5
+      "online_growth": 0.5,
+      "annual_jewelry_units_per_existing_store": 11600,
+      "jewelry_net_revenue_per_unit_cny": 28000,
+      "jewelry_share_of_store_revenue": 0.95
     }
   ],
   "sources": {
