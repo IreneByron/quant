@@ -1,0 +1,26 @@
+{
+  "symbol": "06181",
+  "hkex_option_code": "LAO",
+  "as_of": "2026-12-09",
+  "expiry": "2026-12-30",
+  "source": "https://www.hkex.com.hk/eng/stat/dmstat/dayrpt/dqe261209.htm",
+  "currency": "HKD",
+  "kind": "put",
+  "strike": 250.0,
+  "spot": 265.6,
+  "multiplier": 100,
+  "settlement": 5.62,
+  "trade_open": 6.51,
+  "trade_high": 6.69,
+  "trade_low": 6.51,
+  "volume_contracts": 30,
+  "open_interest_contracts": 749,
+  "implied_volatility": 0.48,
+  "rate": 0.03,
+  "yield_rate": 0.0,
+  "annual_price_drift_scenarios": {
+    "bear": -0.30,
+    "flat": 0.0,
+    "bull": 0.30
+  }
+}
