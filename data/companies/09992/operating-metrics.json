@@ -1,0 +1,99 @@
+{
+  "symbol": "09992",
+  "name": "泡泡玛特",
+  "sources": {
+    "interim_report_2026": {
+      "type": "issuer_filing",
+      "title": "泡泡玛特 2026 年中期报告",
+      "published_on": "2026-09-24",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400545_c.pdf",
+      "local_pdf": "financials/raw/2026_H1_interim_report.pdf"
+    },
+    "jiuyangongshe_2026_11": {
+      "type": "third_party_tracking_repost",
+      "title": "泡泡玛特月跟踪（261130）【中泰传媒互联网|IP】",
+      "platform": "韭研公社",
+      "published_on": "2026-11-30",
+      "url": "https://www.jiuyangongshe.com/a/19f4b163ffc84078b7e8146fa8fc6571",
+      "note": "社区转载的第三方跟踪。原帖称数据来自官方旗舰店、官方媒体和官网，统计可能不完全。"
+    }
+  },
+  "stores": [
+    {
+      "as_of": "2026-06-30",
+      "collected_at": "2026-12-13T23:43:56+08:00",
+      "source": "interim_report_2026",
+      "source_pdf_pages": [12, 19],
+      "mainland_retail_stores": 419,
+      "mainland_roboshops": 2436,
+      "retail_stores_in_hong_kong_macao_taiwan": 36,
+      "retail_stores_outside_mainland_including_hong_kong_macao_taiwan": 257,
+      "retail_stores_outside_china_excluding_hong_kong_macao_taiwan": 221,
+      "global_retail_stores": 676,
+      "global_roboshops": 2827,
+      "note": "中报中国市场口径的 455 家包含港澳台 36 家。大陆以外的 257 家按 676 减 419 计算，海外不含港澳台的 221 家按 676 减 455 计算。"
+    },
+    {
+      "as_of": "2026-11-30",
+      "collected_at": "2026-12-13T23:43:56+08:00",
+      "source": "jiuyangongshe_2026_11",
+      "mainland_retail_stores": 454,
+      "mainland_roboshops": 2143,
+      "retail_stores_in_hong_kong_macao_taiwan": 34,
+      "retail_stores_outside_mainland_including_hong_kong_macao_taiwan": 313,
+      "retail_stores_outside_china_excluding_hong_kong_macao_taiwan": 279,
+      "global_retail_stores": 767,
+      "global_roboshops": null,
+      "note": "大陆门店不含快闪店。港澳台 34 家由 313 减 279 得出，全球 767 家按 454 加 313 估算。原帖仅提供大陆机器人商店数量。"
+    }
+  ],
+  "product_revenue": [
+    {
+      "period": "2025H1",
+      "period_end": "2025-06-30",
+      "collected_at": "2026-12-13T23:43:56+08:00",
+      "source": "interim_report_2026",
+      "source_pdf_pages": [27],
+      "unit": "CNY_thousand",
+      "categories": [
+        { "name": "毛绒", "revenue": 6139236, "share_pct": 44.2 },
+        { "name": "手办", "revenue": 5175875, "share_pct": 37.3 },
+        { "name": "衍生品及其他", "revenue": 2561165, "share_pct": 18.5 }
+      ],
+      "total_revenue": 13876276
+    },
+    {
+      "period": "2026H1",
+      "period_end": "2026-06-30",
+      "collected_at": "2026-12-13T23:43:56+08:00",
+      "source": "interim_report_2026",
+      "source_pdf_pages": [27],
+      "unit": "CNY_thousand",
+      "categories": [
+        { "name": "毛绒", "revenue": 9824944, "share_pct": 57.2 },
+        { "name": "手办", "revenue": 5192493, "share_pct": 30.2 },
+        { "name": "衍生品及其他", "revenue": 2155484, "share_pct": 12.6 }
+      ],
+      "total_revenue": 17172921
+    }
+  ],
+  "social_followers": [
+    {
+      "as_of": "2026-11-30",
+      "collected_at": "2026-12-13T23:43:56+08:00",
+      "source": "jiuyangongshe_2026_11",
+      "unit": "万人",
+      "domestic": {
+        "抖音": 697.2,
+        "B站": 22.5,
+        "小红书": 160.5
+      },
+      "overseas": {
+        "TikTok": 970,
+        "Instagram": 538,
+        "Facebook": 247,
+        "X": 37
+      }
+    }
+  ]
+}
