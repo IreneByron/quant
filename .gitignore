@@ -3,3 +3,7 @@ __pycache__/
 *.sqlite*
 output/
 .venv/
+/data/private/
+.env
+.env.local
+.DS_Store
