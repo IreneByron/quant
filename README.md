@@ -60,6 +60,10 @@ https://www.investor.gov/introduction-investing/general-resources/news-alerts/al
 
 财报、数据来源和估值假设按标的归档在 [公司资料目录](data/companies/)。具体研究见各标的目录中的说明或报告。
 
+## 金融知识库
+
+[金融知识库](docs/finance/README.md) 收录供研究和回测参考的金融概念。首篇是 [PCE 与美国通胀](docs/finance/pce.md)。
+
 ## 财报 HTML 的升降显示规则
 
 同比、环比和较上年末的差额及变动率统一使用 **红色 `+` 表示上升，绿色 `-` 表示下降**。持平用默认文字颜色显示 `0` 或 `0.00%`。颜色只用于变动列，原始报表金额保留原有正负号和默认颜色。
