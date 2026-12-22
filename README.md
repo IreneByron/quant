@@ -75,3 +75,5 @@ https://www.investor.gov/introduction-investing/general-resources/news-alerts/al
 `python3 -m quant.options <行情快照.json>` 用美式 CRR 二叉树估算每股和每张合约的理论权利金，并按不同股价漂移假设计算到期盈利及价内概率。可用 `--side long` 切换买方，`--premium` 输入每股实际成交权利金，`--fee-per-contract` 输入每张合约的总费用。标的示例及输入来源见公司资料目录。
 
 这是单腿分析工具，不接入实时行情或券商。到期概率假设股价服从对数正态分布且仓位留至到期，不模拟提前指派、报价滑点或资金占用。定价中的股息输入是连续股息率，不直接模拟离散派息。
+
+研究跨年期权时，可参考[圣诞老人行情的统计窗口](docs/finance/santa-claus-rally.md)。
