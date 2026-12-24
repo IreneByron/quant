@@ -16,6 +16,18 @@
       "published_on": "2026-11-30",
       "url": "https://www.jiuyangongshe.com/a/19f4b163ffc84078b7e8146fa8fc6571",
       "note": "社区转载的第三方跟踪。原帖称数据来自官方旗舰店、官方媒体和官网，统计可能不完全。"
+    },
+    "cctv_2027_gala_mascots": {
+      "type": "official_announcement",
+      "title": "总台羊年春晚吉祥物发布",
+      "published_on": "2026-12-17",
+      "url": "https://www.cctv.com/2026/12/17/ARTIDh7cYhaMfqNnAgc45Cg4261217.shtml"
+    },
+    "lanjing_shanmianmian_2026_12_24": {
+      "type": "media_reporting",
+      "title": "蓝鲸新闻走访总台文创渠道，核实善绵绵发售进展",
+      "published_on": "2026-12-24",
+      "url": "https://m.cls.cn/detail/2571100"
     }
   },
   "stores": [
@@ -99,6 +111,32 @@
         "Facebook": 247,
         "X": 37
       }
+    }
+  ],
+  "collaborations": [
+    {
+      "id": "shanmianmian_2027_spring_festival_gala",
+      "name": "善绵绵羊年春晚联名",
+      "ip": "星星人",
+      "partner": "中央广播电视总台",
+      "announced_on": "2026-12-17",
+      "announcement_source": "cctv_2027_gala_mascots",
+      "description": "星星人以善绵绵形象成为 2027 年羊年春晚吉祥物之一，为总台春晚首次与中国潮玩 IP 合作。",
+      "launch_updates": [
+        {
+          "as_of": "2026-12-24",
+          "collected_at": "2026-12-24T23:49:42+08:00",
+          "source": "lanjing_shanmianmian_2026_12_24",
+          "official_release_at": null,
+          "official_retail_price_cny": null,
+          "official_sales_channels": null,
+          "initial_supply_units": null,
+          "note": "截至核查时未见正式发售公告。媒体走访的总台文创门店尚未收到发售通知，售价也未确定。"
+        }
+      ],
+      "restocks": [],
+      "verified_sales": [],
+      "revenue_estimate": null
     }
   ]
 }
