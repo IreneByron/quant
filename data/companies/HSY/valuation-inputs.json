@@ -1,0 +1,111 @@
+{
+  "symbol": "HSY",
+  "research_date": "2026-12-22",
+  "currency": "USD",
+  "financial_status": "2025 年报、截至 2026-09-27 的三季报及 2026-12-03 公告。BUILT 按拟议交易单列。",
+  "sources": {
+    "fy2025": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "q3_2026": "https://www.sec.gov/Archives/edgar/data/47111/000162828026068136/hsy-20260927.htm",
+    "guidance": "https://www.sec.gov/Archives/edgar/data/47111/000162828026068046/exhibit991_2026xq3.htm",
+    "built": "https://investors.thehersheycompany.com/content/hershey-corporate-investors/en-us/home/news-and-events/press-release/press-release-detail.html?122950=",
+    "built_presentation": "https://hershey.gcs-web.com/static-files/eb5e9178-1668-4801-b319-68cf41ab6e9a#page=4",
+    "consensus_crosscheck": "https://stockanalysis.com/stocks/hsy/forecast/",
+    "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "quote": "https://qt.gtimg.cn/q=usHSY"
+  },
+  "reported_facts": {
+    "fy2025": {
+      "net_sales_usd": 11692576000,
+      "north_america_confectionery_sales_usd": 9479709000,
+      "north_america_salty_snacks_sales_usd": 1271299000,
+      "international_sales_usd": 941568000,
+      "north_america_confectionery_segment_income_usd": 2493800000,
+      "north_america_salty_snacks_segment_income_usd": 241800000,
+      "international_segment_income_usd": 3300000,
+      "operating_cash_flow_usd": 2277367000,
+      "capital_additions_usd": 454622000,
+      "adjusted_diluted_eps_usd": 6.31
+    },
+    "q3_2026": {
+      "balance_sheet_date": "2026-09-27",
+      "cash_usd": 676688000,
+      "short_term_debt_usd": 436012000,
+      "current_portion_of_long_term_debt_usd": 197843000,
+      "long_term_debt_usd": 4492634000,
+      "nine_month_operating_cash_flow_usd": 1638803000,
+      "nine_month_capital_additions_usd": 304986000,
+      "nine_month_net_interest_usd": 148500000,
+      "quarter_net_sales_usd": 3275500000,
+      "quarter_adjusted_operating_profit_usd": 754000000,
+      "quarter_north_america_confectionery_net_price_contribution": 0.13,
+      "quarter_north_america_confectionery_volume_contribution": -0.11
+    },
+    "fy2026_guidance": {
+      "reported_sales_growth_approx": 0.05,
+      "organic_sales_growth_approx": 0.03,
+      "adjusted_diluted_eps_growth_low": 0.36,
+      "adjusted_diluted_eps_growth_high": 0.385,
+      "adjusted_diluted_eps_low_usd": 8.58,
+      "adjusted_diluted_eps_high_usd": 8.74
+    }
+  },
+  "anchor": {
+    "annual_revenue_usd": 12277204800,
+    "method": "2025 实际销售额乘以 1.05，作为 2026 年收入基准，沿用公司约增长 5% 的全年指引。"
+  },
+  "share_count_proxy": {
+    "as_of": "2026-10-26",
+    "common_shares": 146366875,
+    "class_b_shares": 54613514,
+    "value": 200980389,
+    "note": "两类流通股按一比一可转换口径合计，作为股权估值分母。未另估 Class B 的投票权或股息差异，未预测回购或股权激励造成的未来股数变化。"
+  },
+  "equity_bridge": {
+    "cash_usd": 676688000,
+    "debt_usd": 5126489000,
+    "operating_cash_reserve_usd": 250000000,
+    "marketable_debt_securities_usd": 0,
+    "marketable_equity_usd": 0,
+    "marketable_equity_haircut": 0,
+    "nonmarketable_securities_usd": 0,
+    "nonmarketable_haircut": 0,
+    "other_equity_claims_usd": 0
+  },
+  "scenarios": [
+    {"name": "bear", "revenue_growth": [0.01, 0.015, 0.015, 0.015, 0.015], "gaap_operating_margins": [0.194, 0.195, 0.196, 0.198, 0.20], "discount_rate": 0.092, "terminal_growth": 0.016, "tax_rate": 0.23, "incremental_sales_to_capital": 1.6, "terminal_roic": 0.13},
+    {"name": "base", "revenue_growth": [0.023, 0.027, 0.027, 0.025, 0.025], "gaap_operating_margins": [0.211, 0.217, 0.22, 0.221, 0.221], "discount_rate": 0.081, "terminal_growth": 0.022, "tax_rate": 0.23, "incremental_sales_to_capital": 2, "terminal_roic": 0.18},
+    {"name": "bull", "revenue_growth": [0.035, 0.038, 0.038, 0.035, 0.032], "gaap_operating_margins": [0.224, 0.23, 0.233, 0.235, 0.235], "discount_rate": 0.075, "terminal_growth": 0.026, "tax_rate": 0.23, "incremental_sales_to_capital": 2.4, "terminal_roic": 0.22}
+  ],
+  "sensitivity": {
+    "discount_rates": [0.078, 0.081, 0.085],
+    "terminal_growth_rates": [0.02, 0.022, 0.025]
+  },
+  "pe_crosscheck": {
+    "net_interest_expense_pretax_usd": 200000000,
+    "multiples": [16, 18, 20],
+    "consensus_2027_eps_reference_usd": 9.44,
+    "note": "倍数为分析假设。用模型中原有业务的 2027 年经营利润减正常净利息后税化，外部一致预期仅交叉核对。"
+  },
+  "built_transaction": {
+    "announced_on": "2026-12-03",
+    "status": "已签协议，预计 2027 年一季度交割，仍须满足成交条件。",
+    "cash_consideration_usd": 2800000000,
+    "maximum_contingent_consideration_usd": 400000000,
+    "announced_tax_benefit_estimate_usd": 500000000,
+    "expected_2026_sales_usd": 500000000,
+    "expected_2026_adjusted_ebitda_margin_proxy": 0.35,
+    "scenarios": {
+      "bear": {"ev_to_ebitda": 11, "contingent_consideration_usd": 0, "tax_benefit_value_usd": 200000000},
+      "base": {"ev_to_ebitda": 14, "contingent_consideration_usd": 200000000, "tax_benefit_value_usd": 350000000},
+      "bull": {"ev_to_ebitda": 17, "contingent_consideration_usd": 400000000, "tax_benefit_value_usd": 500000000}
+    }
+  },
+  "quote": {"price_usd": 171.84, "as_of": "2026-12-22T10:40:00-05:00", "basis": "腾讯公开美股盘中报价"},
+  "limitations": [
+    "按 2026 年末近似估值，预测 2027–2031 年末现金流。收入、经营利润率、WACC 和再投资均为情景输入。",
+    "经营利润率为扣除股权激励后的经常性经营利润率假设，剔除非经常性关税退款与商品衍生品的阶段性估值噪声。模型字段沿用通用命名，不代表报告 GAAP 指引。",
+    "租金作为经营成本保留，股权桥不再扣经营租赁负债。保留 2.5 亿美元经营现金为分析假设，不假定非经营投资有额外价值。",
+    "BUILT 的价值与交易对价单独调整，未纳入原有业务收入、FCFF 或 9 月末借款，避免重复计入对价或融资。未单列协同、整合费、成交概率或一季度内对价折现。",
+    "P/E 为假设倍数交叉检查，不代表已验证同行估值。同一收购影响只加一次。"
+  ]
+}
