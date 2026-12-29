@@ -1,8 +1,31 @@
-# 美股日线量化系统 MVP
+# Q · 股票量化研究
 
 Python 3.9+，仅使用标准库，无需安装第三方依赖。
 
-## 立即运行
+## 海外股票日内研究
+
+用两份固定随机种子的合成五分钟行情，在北美和亚太时区分别重放同一策略。
+
+```bash
+python3 scripts/generate_intraday_demo.py output/intraday-demo
+python3 -m quant intraday --data output/intraday-demo/demo_na.csv --fast 4 --slow 12 --output output/intraday-na
+python3 -m quant intraday --data output/intraday-demo/demo_apac.csv --fast 4 --slow 12 --output output/intraday-apac
+```
+
+每份输入对应一个标的和一种计价货币。用有授权的历史行情替换合成文件时，保留以下字段。
+
+```csv
+timestamp,session,last_bar,open,high,low,close,volume
+2024-01-02T09:30:00-05:00,2024-01-02,0,100,102,99,101,10000
+```
+
+时间戳为 K 线开始时刻，使用交易所当地时间和 UTC 偏移。每个交易日只在最后一根标记 `last_bar=1`，该标记应来自事先可知的交易时段。数据须覆盖完整交易日，并按时间严格递增。交易所日历、半日市、午休和缺失 K 线由数据准备阶段核对。
+
+每个交易日重新预热均线，只用已完成的日内 K 线产生信号，在下一根开盘模拟成交。最后一根开盘退出持仓，当日结束时为空仓。默认手续费 1 bp、滑点 5 bp，可经命令行修改。模型使用整数股、仅做多，未模拟盘口、排队、部分成交、容量或市场专属税费。
+
+每次运行输出 `summary.json`、逐根净值 `curve.csv` 和模拟成交 `trades.csv`。最大回撤和 Sharpe 使用每日结束净值，Sharpe 按 252 交易日年化。两个市场分别记账，无汇率换算或组合汇总。合成样本仅用于流程验证，尚无真实市场样本外结果或券商实盘记录。
+
+## 美股日线快速开始
 
 在此目录执行：
 

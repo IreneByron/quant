@@ -27,18 +27,23 @@ class Config:
             raise ValueError('Invalid cash, allocation or costs')
 
 
+def parse_ohlcv(row, label):
+    values = {k: float(row[k]) for k in ('open', 'high', 'low', 'close', 'volume')}
+    if not all(math.isfinite(v) for v in values.values()):
+        raise ValueError('Non-finite data: ' + label)
+    o, h, l, c, v = (values[k] for k in ('open', 'high', 'low', 'close', 'volume'))
+    if min(o, h, l, c) <= 0 or v < 0 or not l <= min(o, c) <= max(o, c) <= h:
+        raise ValueError('Invalid OHLCV: ' + label)
+    return values
+
+
 def read_bars(path):
     with open(path, newline='') as f:
         rows = list(csv.DictReader(f))
     bars = []
     for row in rows:
         d = date.fromisoformat(row['date']).isoformat()
-        values = {k: float(row[k]) for k in ('open', 'high', 'low', 'close', 'volume')}
-        if not all(math.isfinite(v) for v in values.values()):
-            raise ValueError('Non-finite data: ' + d)
-        o, h, l, c, v = (values[k] for k in ('open', 'high', 'low', 'close', 'volume'))
-        if min(o, h, l, c) <= 0 or v < 0 or not l <= min(o, c) <= max(o, c) <= h:
-            raise ValueError('Invalid OHLCV: ' + d)
+        values = parse_ohlcv(row, d)
         if bars and d <= bars[-1]['date']:
             raise ValueError('Dates must be unique and increasing')
         bars.append(dict(date=d, **values))

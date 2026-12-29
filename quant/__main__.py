@@ -6,13 +6,14 @@ import random
 from datetime import date, timedelta
 from pathlib import Path
 from .core import Config, backtest, export, paper, read_bars
+from .intraday import backtest_sessions, export_intraday, read_sessions
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Daily stock backtest and local paper replay')
-    parser.add_argument('command', choices=['demo-data', 'backtest', 'paper'])
-    parser.add_argument('--data', default='data/demo.csv')
-    parser.add_argument('--output', default='output')
+    parser = argparse.ArgumentParser(description='Stock strategy research and local paper replay')
+    parser.add_argument('command', choices=['demo-data', 'backtest', 'paper', 'intraday'])
+    parser.add_argument('--data', default=None)
+    parser.add_argument('--output', default=None)
     parser.add_argument('--db', default='paper.sqlite')
     parser.add_argument('--symbol', default='DEMO')
     parser.add_argument('--fast', type=int, default=20)
@@ -24,7 +25,7 @@ def main():
     args = parser.parse_args()
     try:
         if args.command == 'demo-data':
-            path = Path(args.data)
+            path = Path(args.data or 'data/demo.csv')
             path.parent.mkdir(parents=True, exist_ok=True)
             rng, price, day = random.Random(42), 100, date(2020, 1, 1)
             with path.open('w', newline='') as f:
@@ -40,10 +41,17 @@ def main():
             print('Synthetic demo data: ' + str(path))
             return
         cfg = Config(args.fast, args.slow, args.cash, args.allocation, args.fee_bps, args.slippage_bps)
-        bars = read_bars(args.data)
+        if args.command == 'intraday':
+            if not args.data:
+                raise ValueError('intraday requires --data')
+            result = backtest_sessions(read_sessions(args.data), cfg)
+            export_intraday(result, args.output or 'output/intraday')
+            print(json.dumps(result['metrics'], indent=2))
+            return
+        bars = read_bars(args.data or 'data/demo.csv')
         if args.command == 'backtest':
             result = backtest(bars, cfg)
-            export(result, args.output)
+            export(result, args.output or 'output')
             print(json.dumps(result['metrics'], indent=2))
         else:
             print(json.dumps(paper(bars, cfg, args.db, args.symbol), indent=2))
