@@ -2,6 +2,8 @@
 
 Python 3.9+，仅使用标准库，无需安装第三方依赖。
 
+[量化学习计划与进度打卡](docs/learning/README.md) · [第 1 课：读懂日线 CSV](docs/learning/01-market-data.md)
+
 ## 海外股票日内研究
 
 用两份固定随机种子的合成五分钟行情，在北美和亚太时区分别重放同一策略。
